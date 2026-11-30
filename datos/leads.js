@@ -1,17 +1,5 @@
 const window_leads_data = [
   {
-    "titulo": "FGV garantiza el servicio de Metrovalencia con el proceso de contrataciones temporales - Comunica GVA",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IUC1jLTlDWm5sb3pqdENuWHZnNERmM3ZsOUE0MEZXT0ZXOFlWazh4bTk2eHV4Zm5Ockc1RW1teTdpRjVCdWtjTjlJaUdZQ0I3X3JLUUdIaGY0R0E5MzRWWUtzcEM2WUlZVzEzUUszUQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5IUC1jLTlDWm5sb3pqdENuWHZnNERmM3ZsOUE0MEZXT0ZXOFlWazh4bTk2eHV4Zm5Ockc1RW1teTdpRjVCdWtjTjlJaUdZQ0I3X3JLUUdIaGY0R0E5MzRWWUtzcEM2WUlZVzEzUUszUQ?oc=5\" target=\"_blank\">FGV garantiza el servicio de Metrovalencia con el proceso de contrataciones temporales</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Comunica GVA</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-20T11:28:17Z",
-    "fuente": "Contratación Directa",
-    "categoria": "Contratacion",
-    "empresa": "Desconocida",
-    "ubicacion": "FGV"
-  },
-  {
     "titulo": "Todas las ofertas de empleo público, en el boletín semanal del Ministerio para la Transformación Digital y de la Función Pública (del 25 de noviembre al 1 de diciembre de 2026) - La Administración al Día",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40dzEwMXU5dS1pWkltTHAxQlpreHdUWXJqUHBieW1CQXI5NGlwZWxFWjVVa3lWZUROS3czNFRwYURJVUdYaUpJTzNERC0yeVp3dzFzTmpRSFM5RkYzd3JDZEJHTGsyZVNuX2Y4Mw?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE40dzEwMXU5dS1pWkltTHAxQlpreHdUWXJqUHBieW1CQXI5NGlwZWxFWjVVa3lWZUROS3czNFRwYURJVUdYaUpJTzNERC0yeVp3dzFzTmpRSFM5RkYzd3JDZEJHTGsyZVNuX2Y4Mw?oc=5\" target=\"_blank\">Todas las ofertas de empleo público, en el boletín semanal del Ministerio para la Transformación Digital y de la Función Pública (del 25 de noviembre al 1 de diciembre de 2026)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">La Administración al Día</font>",
@@ -33,6 +21,18 @@ const window_leads_data = [
     "fuente": "Contratación Directa",
     "categoria": "Contratacion",
     "empresa": "Telemadrid",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Andalucía fortalece la investigación en salud con 175 nuevas contrataciones - Junta de Andalucía",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaXVZRFVpazNLYTJnbkZpUjJxaGRHTnc0XzRmb2Zfd3RxajFZNTMzY2k3R2Y5VFBzaFlBZzFiU2dydmRRT28wazdBYmQxR2xFU0N2d2l0dXF3Y0Q5VE9KUjVub0J0dEtNZjY2dWlMcE5zcGtmay1lbjlzSEhWanFLd3loVy05a1VqVGxpZ0kweGR3YVNvYWNaZ0N3OEg?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPaXVZRFVpazNLYTJnbkZpUjJxaGRHTnc0XzRmb2Zfd3RxajFZNTMzY2k3R2Y5VFBzaFlBZzFiU2dydmRRT28wazdBYmQxR2xFU0N2d2l0dXF3Y0Q5VE9KUjVub0J0dEtNZjY2dWlMcE5zcGtmay1lbjlzSEhWanFLd3loVy05a1VqVGxpZ0kweGR3YVNvYWNaZ0N3OEg?oc=5\" target=\"_blank\">Andalucía fortalece la investigación en salud con 175 nuevas contrataciones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Junta de Andalucía</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-11-30T13:17:27Z",
+    "fuente": "Contratación Directa",
+    "categoria": "Contratacion",
+    "empresa": "Desconocida",
     "ubicacion": "Nacional"
   },
   {
@@ -60,27 +60,39 @@ const window_leads_data = [
     "ubicacion": "UGT Castilla-La Mancha"
   },
   {
-    "titulo": "El Foro Alcalá Desarrollo 2026 se presenta con más de 500 ofertas de empleo - Dream Alcalá",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM1MXFjMGFaeHJfdUR3SDZBemlHZ2l3WFZRZFh1TUhJSGYtMTBnTW4xamhyUmpnVWdZN2tjUFl2ZkdwRDN0ZTMweU5qbDBaOG9kT0w1OVF0YUlxVEVSVllxOTM1b2tnV182ZlY0VTV5R051VmJqT2lpcnBramF6NFhiOGN5dHpRT2Z3Wmd0dFJlT1NSa1FGeFUyXy04Qmphak9wdXQ3M0M?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM1MXFjMGFaeHJfdUR3SDZBemlHZ2l3WFZRZFh1TUhJSGYtMTBnTW4xamhyUmpnVWdZN2tjUFl2ZkdwRDN0ZTMweU5qbDBaOG9kT0w1OVF0YUlxVEVSVllxOTM1b2tnV182ZlY0VTV5R051VmJqT2lpcnBramF6NFhiOGN5dHpRT2Z3Wmd0dFJlT1NSa1FGeFUyXy04Qmphak9wdXQ3M0M?oc=5\" target=\"_blank\">El Foro Alcalá Desarrollo 2026 se presenta con más de 500 ofertas de empleo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dream Alcalá</font>",
+    "titulo": "La actividad comercial y de ventas concentra una de cada cinco ofertas de empleo en Segovia - El Norte de Castilla",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHZYRG1jUk9XTHZUcjc0R1NxNGg3RFJiMHVzdFdSdjdNVXBuUGFDeFNiaUJ1RmZjY0ltTjRwMHVhS3RZMy0td09WeDNlc2ZMVWotZUNnTHpUZm93RndDZGdWNHVDRTFzQWg1YnZ1TC02Qmsydkp3NERVNzBOZHdicmc0NnhUQ25COUlhams1eHRSRWt1OWR1TTFpemJ6dXEyM1VBUzM3RVdlYTJsVkpfN0hTbWZlNFh4Skd3X0VR0gHDAUFVX3lxTE5rYkstcmdJbFlnSF9hUkY1VHRhRldjVWZiZnFmOVhnNWotcEFlT0poclJHNUs5bEJaSGVPTklsRFpNd0ZWY0UycVc5OWhNLWFZbXFTLUZ4MVp5Ri1qaXZXQTR6dlJUbzE4MHZQa2c3aUNETUE5NFNhQjBmdHRoSURSaElnS3kwaGdOSmxuR2M0R3AyQUVEY3AwdHBuM3laXzI4NmluMWc4cVE5SkdkV2pEM0NDZmdFaG9mSWZDdXk5TENRTQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxONHZYRG1jUk9XTHZUcjc0R1NxNGg3RFJiMHVzdFdSdjdNVXBuUGFDeFNiaUJ1RmZjY0ltTjRwMHVhS3RZMy0td09WeDNlc2ZMVWotZUNnTHpUZm93RndDZGdWNHVDRTFzQWg1YnZ1TC02Qmsydkp3NERVNzBOZHdicmc0NnhUQ25COUlhams1eHRSRWt1OWR1TTFpemJ6dXEyM1VBUzM3RVdlYTJsVkpfN0hTbWZlNFh4Skd3X0VR0gHDAUFVX3lxTE5rYkstcmdJbFlnSF9hUkY1VHRhRldjVWZiZnFmOVhnNWotcEFlT0poclJHNUs5bEJaSGVPTklsRFpNd0ZWY0UycVc5OWhNLWFZbXFTLUZ4MVp5Ri1qaXZXQTR6dlJUbzE4MHZQa2c3aUNETUE5NFNhQjBmdHRoSURSaElnS3kwaGdOSmxuR2M0R3AyQUVEY3AwdHBuM3laXzI4NmluMWc4cVE5SkdkV2pEM0NDZmdFaG9mSWZDdXk5TENRTQ?oc=5\" target=\"_blank\">La actividad comercial y de ventas concentra una de cada cinco ofertas de empleo en Segovia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Norte de Castilla</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-24T15:20:00Z",
+    "fecha": "2026-11-27T07:21:23Z",
     "fuente": "Contratación Directa",
     "categoria": "Contratacion",
-    "empresa": "Foro Alcalá Desarrollo 2026",
-    "ubicacion": "Nacional"
+    "empresa": "Desconocida",
+    "ubicacion": "Segovia"
   },
   {
-    "titulo": "Medio millar de ofertas de empleo y el reto de la inteligencia artificial en el Foro Alcalá Desarrollo - Alcalá Hoy",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRWtsd3pqeWF2QldwRDZJWjBLcnNvQ3U0OEVvRUFhN2FINlk3T0FrSnVxQ0RGZmhhMnJrVHE4ejA5eXR1WENPcGN6cFBfdWxYUUJzSm51TFk4M042SUlaVlZSb1IzUk4wVVEwZDEwZ0haVnNBRzFlSGdidXI4eWJDa3E5YW5tY29fMlN5X3NkM1dmQWxtSk1QQWVZUmhfVUdjUnJLQTRpR19kZjlMZk9VdENudEhqWjFRSXQ4MFE5OTlzRE5VWk1UZE5YQ2w0T2cwdUg2WlRB?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRWtsd3pqeWF2QldwRDZJWjBLcnNvQ3U0OEVvRUFhN2FINlk3T0FrSnVxQ0RGZmhhMnJrVHE4ejA5eXR1WENPcGN6cFBfdWxYUUJzSm51TFk4M042SUlaVlZSb1IzUk4wVVEwZDEwZ0haVnNBRzFlSGdidXI4eWJDa3E5YW5tY29fMlN5X3NkM1dmQWxtSk1QQWVZUmhfVUdjUnJLQTRpR19kZjlMZk9VdENudEhqWjFRSXQ4MFE5OTlzRE5VWk1UZE5YQ2w0T2cwdUg2WlRB?oc=5\" target=\"_blank\">Medio millar de ofertas de empleo y el reto de la inteligencia artificial en el Foro Alcalá Desarrollo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alcalá Hoy</font>",
+    "titulo": "ElPozo, Grupo UVESA, COVAP y Argal buscan personal: 18 nuevas ofertas de empleo en la industria cárnica - CdeComunicacion.es",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcjI3QXdlUWhpR1NCTVBkSHhWUW1XVEJHZURzNXJEY0VQNXJhLThiZnRtS29TS1RRWDkyRC1EX3BDeFhLbnlES1FSWThFVFZIVHZDdG01aEVRYUhCWldRazZFUzBQeHh6MTFZVzU5X2JKVWgxRDVSM3VMT1ZwX3JHLV9QcVVVeEZhb1VBSUtDNXQzeEdMcnFBUzRYdHczai1iUFo1amxIajFzOEpCSE0xbWtyNldlVmpsaXptTTdn?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPcjI3QXdlUWhpR1NCTVBkSHhWUW1XVEJHZURzNXJEY0VQNXJhLThiZnRtS29TS1RRWDkyRC1EX3BDeFhLbnlES1FSWThFVFZIVHZDdG01aEVRYUhCWldRazZFUzBQeHh6MTFZVzU5X2JKVWgxRDVSM3VMT1ZwX3JHLV9QcVVVeEZhb1VBSUtDNXQzeEdMcnFBUzRYdHczai1iUFo1amxIajFzOEpCSE0xbWtyNldlVmpsaXptTTdn?oc=5\" target=\"_blank\">ElPozo, Grupo UVESA, COVAP y Argal buscan personal: 18 nuevas ofertas de empleo en la industria cárnica</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CdeComunicacion.es</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-24T15:01:15Z",
+    "fecha": "2026-11-30T11:36:22Z",
     "fuente": "Contratación Directa",
     "categoria": "Contratacion",
-    "empresa": "Foro Alcalá Desarrollo",
+    "empresa": "ElPozo",
+    "ubicacion": "Argal"
+  },
+  {
+    "titulo": "Ofertas de empleo en la Región de Murcia - LasNoticiasRM",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT0ZYR3R3XzJmN1MxZkNlRE1fbUZLZFJPWC1yY3h2TFJSTzQ2VHdFWmpCQUVNUmMxQW82NUQ3Wm5xZUp2WnR6MkFaQjA0ZzVTZXlMMG1NOTFPZUFGQ2lLcDdkaENoaXNPSm9tSDEwN190OUdJS05TZG5Jc1dKNExhRHlBdWI?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPT0ZYR3R3XzJmN1MxZkNlRE1fbUZLZFJPWC1yY3h2TFJSTzQ2VHdFWmpCQUVNUmMxQW82NUQ3Wm5xZUp2WnR6MkFaQjA0ZzVTZXlMMG1NOTFPZUFGQ2lLcDdkaENoaXNPSm9tSDEwN190OUdJS05TZG5Jc1dKNExhRHlBdWI?oc=5\" target=\"_blank\">Ofertas de empleo en la Región de Murcia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LasNoticiasRM</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-11-30T10:00:00Z",
+    "fuente": "Contratación Directa",
+    "categoria": "Contratacion",
+    "empresa": "Desconocida",
     "ubicacion": "Nacional"
   },
   {
@@ -96,18 +108,6 @@ const window_leads_data = [
     "ubicacion": "Orduña"
   },
   {
-    "titulo": "Nuevas ofertas de empleo en el sector: Suministros Farell, Cofan, Ferri, De Futos… - CdeComunicacion.es",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZG51OTdndzk3NW9FTG1KSDVfck1WMl9OOHBFdTY5ZjBucVhTMjNtRU5sU3ZtZ2xzcUo2S1FTVnN4NmR3ZXFwRkdpZmlYUjA3VVBwYkN3TGo3LVhZWGtlMVdicDJwYlFEWmdJT0lHUVkwa2Juam16eUFULUl0dmNjbTRwc1YtMHZlUXU4X2pVRFotMENidVNxVjNqWFd4UnFYU1ljWXhPQ0Vxa2N5VXJOY0xFSTdsY09xV0xvWmZ0OXFRcVlleGpFc3hMTnRPVkIxTkZ5cTRn0gHWAUFVX3lxTE1kbnU5N2d3OTc1b0VMbUpINV9yTVYyX044cEV1NjlmMG5xWFMyM21FTmxTdm1nbHNxSjZLUVNWc3g2ZHdlcXBGR2lmaVhSMDdVUHBiQ3dMajctWFlYa2UxV2JwMnBiUURaZ0lPSUdRWTBrYm5qbXp5QVQtSXR2Y2NtNHBzVi0wdmVRdThfalVEWi0wQ2J1U3FWM2pYV3hScVhTWWNZeE9DRXFrY3lVck5jTEVJN2xjT3FXTG9aZnQ5cVFxWWV4akVzeExOdE9WQjFORnlxNGc?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZG51OTdndzk3NW9FTG1KSDVfck1WMl9OOHBFdTY5ZjBucVhTMjNtRU5sU3ZtZ2xzcUo2S1FTVnN4NmR3ZXFwRkdpZmlYUjA3VVBwYkN3TGo3LVhZWGtlMVdicDJwYlFEWmdJT0lHUVkwa2Juam16eUFULUl0dmNjbTRwc1YtMHZlUXU4X2pVRFotMENidVNxVjNqWFd4UnFYU1ljWXhPQ0Vxa2N5VXJOY0xFSTdsY09xV0xvWmZ0OXFRcVlleGpFc3hMTnRPVkIxTkZ5cTRn0gHWAUFVX3lxTE1kbnU5N2d3OTc1b0VMbUpINV9yTVYyX044cEV1NjlmMG5xWFMyM21FTmxTdm1nbHNxSjZLUVNWc3g2ZHdlcXBGR2lmaVhSMDdVUHBiQ3dMajctWFlYa2UxV2JwMnBiUURaZ0lPSUdRWTBrYm5qbXp5QVQtSXR2Y2NtNHBzVi0wdmVRdThfalVEWi0wQ2J1U3FWM2pYV3hScVhTWWNZeE9DRXFrY3lVck5jTEVJN2xjT3FXTG9aZnQ5cVFxWWV4akVzeExOdE9WQjFORnlxNGc?oc=5\" target=\"_blank\">Nuevas ofertas de empleo en el sector: Suministros Farell, Cofan, Ferri, De Futos…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CdeComunicacion.es</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-25T08:33:00Z",
-    "fuente": "Contratación Directa",
-    "categoria": "Contratacion",
-    "empresa": "Desconocida",
-    "ubicacion": "Cofan"
-  },
-  {
     "titulo": "El Black Friday y el Cyber Monday prevén generar 21.380 contrataciones en Catalunya, un 4,7% más que en 2025 - El Periódico",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSXlLbFY2YlZ0eTZtOEtHSkJwa2NuaHg5RFBmcl9icDhoYlp3YmZCdnByX1lPWWV5Y0FRMFJrY2puekZhelE3RzFkSFFrQnQ2dllRTEY5Z29nN1lBcXNHd19MTTdVbmRnVWZoVFVYd2dLUTc3bUZ5QU1GNzZMMFEwcDdFcUZJTlFudHdwcjhjc3drLUljdjg5OVk2WTdBUHpqLTl6TllaSk9FYkZ5MnhDbmQ5VXlha1l6eFRzYi1yUENrWm8tWV9ZUWRSMNIBywFBVV95cUxNM1ljMkVYMTdvVy1mWHJrOU9GX1R6S2Z5ZllOSmFhSUd6aURVRFNRODhvMlVOa19Eekh2TDZYaWRMUnJ5RHZyZG9yS0V6bkNES1l5NHZBVk82NkU3dFkxZlJBbEcxUzI5YlhZRkNzSUI0eUVmSEh2Y0QxY3JzR3hXWWUxRmNOemptS29iTW5VSlA1ckIyamxVM2NPbnhUcUxfcC1FYjd0cFlqTmNJaHdYdU14TlFsRmluSi1vVmpEMVZPbWpqUXVQR2hLZw?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNSXlLbFY2YlZ0eTZtOEtHSkJwa2NuaHg5RFBmcl9icDhoYlp3YmZCdnByX1lPWWV5Y0FRMFJrY2puekZhelE3RzFkSFFrQnQ2dllRTEY5Z29nN1lBcXNHd19MTTdVbmRnVWZoVFVYd2dLUTc3bUZ5QU1GNzZMMFEwcDdFcUZJTlFudHdwcjhjc3drLUljdjg5OVk2WTdBUHpqLTl6TllaSk9FYkZ5MnhDbmQ5VXlha1l6eFRzYi1yUENrWm8tWV9ZUWRSMNIBywFBVV95cUxNM1ljMkVYMTdvVy1mWHJrOU9GX1R6S2Z5ZllOSmFhSUd6aURVRFNRODhvMlVOa19Eekh2TDZYaWRMUnJ5RHZyZG9yS0V6bkNES1l5NHZBVk82NkU3dFkxZlJBbEcxUzI5YlhZRkNzSUI0eUVmSEh2Y0QxY3JzR3hXWWUxRmNOemptS29iTW5VSlA1ckIyamxVM2NPbnhUcUxfcC1FYjd0cFlqTmNJaHdYdU14TlFsRmluSi1vVmpEMVZPbWpqUXVQR2hLZw?oc=5\" target=\"_blank\">El Black Friday y el Cyber Monday prevén generar 21.380 contrataciones en Catalunya, un 4,7% más que en 2025</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Periódico</font>",
@@ -120,16 +120,28 @@ const window_leads_data = [
     "ubicacion": "Cyber"
   },
   {
-    "titulo": "El Ecyl publica nuevas ofertas de empleo público en Valladolid y actualiza vacantes para cocineros, electricistas o recepcionistas - Valladolid Plural",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNa0V3ZUhEZnlXdnNuTzRYQmdiQmNvTWRBdXhLd0lkWE1Bc1RSdVpZTkJ1SlBHcXdaUkxweGNjZHV3ODI1WE5sSFVmR3VaZFBVQXJSNlYwS2JiSjYtU1QyOTN5aWJTUnR5N29xaHhiczVJM2ZqSFlsQjh0R29VcTVPSHJsXzVvRWZDOHhqeWNndVgyWGwtbjlwRkFRR2F1djdvSnRFNmVrQTR5SDFuV19Yd0pkbktWckIwRlpDYzhQUkYzSVl0bmU0MnJMM3FwdXc4bTI5RGxPVWxOOHF3R05tbDN2ZGE1b05vRlM0RzBzQkZsNVdSMm9NNUh3Q1RXTnlEb3pVcGF0UEzSAY4CQVVfeXFMT3hyckdsZEdaSHY5VkdZVUdJeXpMVHVfVnR5dTNVclZqV3dpVGhNTFNBQTVRYmJLZUhCNW9id0F5YVNaRlg1TzVkZlBZZUVMYkJ5UnJhMHFHMWdKMXJrcGZvWG9pTm13Y0RDLWxaUks5TTF4N1dJalQwTE5fZGw3OTBHbklwTGJ4TFduMmYzUVhYVjJYLTM0eURFNjNkR0VtYVdfcm1GWkFvbmRmV0p4ZG1FU1A5QTJPVXh1ejd5SVE2c2JhSDhrajgzQ2lDOTkzV2tHNW40Sm1ZMWF3MzVfa2lCQnViQ0RNWmVXdkxkdERRTW5GSTkzTmRfeWxCbk9CTXNUTU45emw5b0hLTmV3?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxNa0V3ZUhEZnlXdnNuTzRYQmdiQmNvTWRBdXhLd0lkWE1Bc1RSdVpZTkJ1SlBHcXdaUkxweGNjZHV3ODI1WE5sSFVmR3VaZFBVQXJSNlYwS2JiSjYtU1QyOTN5aWJTUnR5N29xaHhiczVJM2ZqSFlsQjh0R29VcTVPSHJsXzVvRWZDOHhqeWNndVgyWGwtbjlwRkFRR2F1djdvSnRFNmVrQTR5SDFuV19Yd0pkbktWckIwRlpDYzhQUkYzSVl0bmU0MnJMM3FwdXc4bTI5RGxPVWxOOHF3R05tbDN2ZGE1b05vRlM0RzBzQkZsNVdSMm9NNUh3Q1RXTnlEb3pVcGF0UEzSAY4CQVVfeXFMT3hyckdsZEdaSHY5VkdZVUdJeXpMVHVfVnR5dTNVclZqV3dpVGhNTFNBQTVRYmJLZUhCNW9id0F5YVNaRlg1TzVkZlBZZUVMYkJ5UnJhMHFHMWdKMXJrcGZvWG9pTm13Y0RDLWxaUks5TTF4N1dJalQwTE5fZGw3OTBHbklwTGJ4TFduMmYzUVhYVjJYLTM0eURFNjNkR0VtYVdfcm1GWkFvbmRmV0p4ZG1FU1A5QTJPVXh1ejd5SVE2c2JhSDhrajgzQ2lDOTkzV2tHNW40Sm1ZMWF3MzVfa2lCQnViQ0RNWmVXdkxkdERRTW5GSTkzTmRfeWxCbk9CTXNUTU45emw5b0hLTmV3?oc=5\" target=\"_blank\">El Ecyl publica nuevas ofertas de empleo público en Valladolid y actualiza vacantes para cocineros, electricistas o recepcionistas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Valladolid Plural</font>",
+    "titulo": "Amorebieta-Etxano contratará a nueve personas desempleadas dentro de su Plan de Empleo - Deia",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0dCWHlhNGk1dW4wYzBWc3dneU1uWnFrZ2tYT2FBa05qUG16ZlRQcDBXN2Q4aHliZW5wcFVVNjdfN0tHR2w0TDF2T1BCRE9PeEpWdlVENXJNNXd4MDZvWHNrdHFoWHd4MDVQZW5uUldrcXllOFp1MEh2Vlo3d3NqV3duYTF1akJQQ1R1M2NuQVRFZktZazZEaVVUczg3Z9IBowFBVV95cUxORDJwb3NOSnRKbEJyNHNYUTB1SngtaXk0LXdtWXhxVnlaY1FfN01xOG5MbEw2WW83MVgwc1JPMHBHTlZKVWNOVHJDZmRERXZJbXhtN2lycWUyaTVtMlNLZlN6MlFOLWxwRVJwMjFWdmJLSmFVSVhBWnA1N3JjcTdyeWcxeVprZTFIVzJQbm9SR1hrZzNraFFFZ004cmRCNlJZWjNR?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT0dCWHlhNGk1dW4wYzBWc3dneU1uWnFrZ2tYT2FBa05qUG16ZlRQcDBXN2Q4aHliZW5wcFVVNjdfN0tHR2w0TDF2T1BCRE9PeEpWdlVENXJNNXd4MDZvWHNrdHFoWHd4MDVQZW5uUldrcXllOFp1MEh2Vlo3d3NqV3duYTF1akJQQ1R1M2NuQVRFZktZazZEaVVUczg3Z9IBowFBVV95cUxORDJwb3NOSnRKbEJyNHNYUTB1SngtaXk0LXdtWXhxVnlaY1FfN01xOG5MbEw2WW83MVgwc1JPMHBHTlZKVWNOVHJDZmRERXZJbXhtN2lycWUyaTVtMlNLZlN6MlFOLWxwRVJwMjFWdmJLSmFVSVhBWnA1N3JjcTdyeWcxeVprZTFIVzJQbm9SR1hrZzNraFFFZ004cmRCNlJZWjNR?oc=5\" target=\"_blank\">Amorebieta-Etxano contratará a nueve personas desempleadas dentro de su Plan de Empleo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deia</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-24T10:07:37Z",
+    "fecha": "2026-11-25T13:10:37Z",
     "fuente": "Contratación Directa",
     "categoria": "Contratacion",
     "empresa": "Desconocida",
-    "ubicacion": "Valladolid"
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Ofertas de empleo de Madrid Trabaja 24.11.2026 - Telemadrid",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1hEMExoZ3U0WTZRb29leG8zM0lyZWh6d1k2dkR5WkFTRWZZeFZtcmJIXzNFTzdMaUdtZTVJbGNEdEJ3Wl9UemVLcU80cmUtODJoQVpWd2UwejZ4bmY0X3lpQlBtYnJ3dnVVUWVKMkxCeXpCWVlPSlU5SGJCOUdaaWdKLWE5OWVjTWg4N0Z6OElIVFlCUEo3a1N4Z0VDV2vSAaQBQVVfeXFMTWRaOUFkY0JqNGl3Rk1SdUx2YkpFYWNoVFZ6WDQ4R1Y5enRxVG91cnk5cDBObjY3THR1S0gxQjZaN2JRVnFnOU1JTG91S2lyR2ZYa0VFT3UxS0J0MTNUZXJxcHV5eDdmZFNVc1p0QU0xOWJ5d1QyQ0NTUHNvRzlHaE51RW1GWUkwMlhQOExZWVgxS3JnWEZ4a3F4b1FaUDRPcXRWV0I?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1hEMExoZ3U0WTZRb29leG8zM0lyZWh6d1k2dkR5WkFTRWZZeFZtcmJIXzNFTzdMaUdtZTVJbGNEdEJ3Wl9UemVLcU80cmUtODJoQVpWd2UwejZ4bmY0X3lpQlBtYnJ3dnVVUWVKMkxCeXpCWVlPSlU5SGJCOUdaaWdKLWE5OWVjTWg4N0Z6OElIVFlCUEo3a1N4Z0VDV2vSAaQBQVVfeXFMTWRaOUFkY0JqNGl3Rk1SdUx2YkpFYWNoVFZ6WDQ4R1Y5enRxVG91cnk5cDBObjY3THR1S0gxQjZaN2JRVnFnOU1JTG91S2lyR2ZYa0VFT3UxS0J0MTNUZXJxcHV5eDdmZFNVc1p0QU0xOWJ5d1QyQ0NTUHNvRzlHaE51RW1GWUkwMlhQOExZWVgxS3JnWEZ4a3F4b1FaUDRPcXRWV0I?oc=5\" target=\"_blank\">Ofertas de empleo de Madrid Trabaja 24.11.2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telemadrid</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-11-24T10:24:00Z",
+    "fuente": "Contratación Directa",
+    "categoria": "Contratacion",
+    "empresa": "Telemadrid",
+    "ubicacion": "Nacional"
   },
   {
     "titulo": "Ofertas de empleo en la Región de Murcia - LasNoticiasRM",
@@ -144,219 +156,27 @@ const window_leads_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Transparencia salarial: sueldo en las ofertas de empleo y derecho a conocer la media de tu puesto - Cuestiones Laborales",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVXU1c2p5ajlubFRkRDhZRV81aTZaaHJ1WFcwcTYxRV93cVp3d21mVnpEYnYxZmdkRVZZV2hqN3NIOWxON2JCeDhLTmQzaWY0MldRS1VWczdXa1RBb1VqaUJiTTlLaUctVzl6UHdob0NBdnZyYVlfdFZFbjRWbndYeU1MelVlampnSjA5aGZaTQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNVXU1c2p5ajlubFRkRDhZRV81aTZaaHJ1WFcwcTYxRV93cVp3d21mVnpEYnYxZmdkRVZZV2hqN3NIOWxON2JCeDhLTmQzaWY0MldRS1VWczdXa1RBb1VqaUJiTTlLaUctVzl6UHdob0NBdnZyYVlfdFZFbjRWbndYeU1MelVlampnSjA5aGZaTQ?oc=5\" target=\"_blank\">Transparencia salarial: sueldo en las ofertas de empleo y derecho a conocer la media de tu puesto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cuestiones Laborales</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-23T04:40:52Z",
-    "fuente": "Contratación Directa",
-    "categoria": "Contratacion",
-    "empresa": "Desconocida",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Ofertas de empleo de Madrid Trabaja 26.11.2026 - Telemadrid",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUWdNeGJ2b25fbTNrREFROUV2aFpNSTU5QWhmY2tGbDdRRVN0Vl9JanFGZTRHaHI5YTVhVU8yTkhheEZRU0k3eU15ZHRoOFNncncyS3lrekVSR0UxdXRDcDVvZHlWMi1Rdl9XUzB6QTd3bUFidDlqRWJWVGc2b25feGVXNUJqWWg3X3hZVTVwMzFOSjFkU1lFNU5XUUVpSHfSAaQBQVVfeXFMTnBtV0c1aUhYbVB5b2xReFQ2dVk3R3hqZ01VSVRNRDM2QS15aDJ0SG4tc0Q3cVhWemduSFpLbWdaWjFkTm9tMGNDN3hKdllRTzk3Y2s4dHRGNTgtRkxBVmNXdTVJOVJTalk0ZWdtcmpsZnN1blhDZ0EzdUJCdE1pTXZUajJsTDZxd0RieGtsYW9JVm5nVEpsWE9zWmNzcFBzR2hhUWc?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQUWdNeGJ2b25fbTNrREFROUV2aFpNSTU5QWhmY2tGbDdRRVN0Vl9JanFGZTRHaHI5YTVhVU8yTkhheEZRU0k3eU15ZHRoOFNncncyS3lrekVSR0UxdXRDcDVvZHlWMi1Rdl9XUzB6QTd3bUFidDlqRWJWVGc2b25feGVXNUJqWWg3X3hZVTVwMzFOSjFkU1lFNU5XUUVpSHfSAaQBQVVfeXFMTnBtV0c1aUhYbVB5b2xReFQ2dVk3R3hqZ01VSVRNRDM2QS15aDJ0SG4tc0Q3cVhWemduSFpLbWdaWjFkTm9tMGNDN3hKdllRTzk3Y2s4dHRGNTgtRkxBVmNXdTVJOVJTalk0ZWdtcmpsZnN1blhDZ0EzdUJCdE1pTXZUajJsTDZxd0RieGtsYW9JVm5nVEpsWE9zWmNzcFBzR2hhUWc?oc=5\" target=\"_blank\">Ofertas de empleo de Madrid Trabaja 26.11.2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telemadrid</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T09:32:00Z",
-    "fuente": "Contratación Directa",
-    "categoria": "Contratacion",
-    "empresa": "Desconocida",
-    "ubicacion": "Nacional"
-  },
-  {
     "titulo": "Si buscas trabajo en Catalunya, atento a los cambios en las ofertas de empleo: salario inicial, lenguaje neutro y privacidad salarial - El Periódico",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcWw5LVN3LUY4M0JqRjhmdVN1TXNCeW5tMG0xYzNVazVZeFVrbjM0cFhRTE5PaGkxV0ZrM2dCSEJsRFpTS3BUU1RsUDd3dFhPd1lOSmkyOGw1b3dfV2tMMXhtOWdLUjItSGgtbXh5LU1zVVBLTjlVdEtBNUhEYzdvaUJOaWxQNnN3bkVHMTBMY0p4N3RZVWRtaGhqVEdoVUpLZ3hiNERaM2ZUSU9FbDBxZ0xEVUowX1NIenhPU1ZUT2V2YUNXYk5zaFlSS1Q0cEJBdnJj0gHTAUFVX3lxTE92NGlMU2lwZVRDWlpIam8wSVdLVUFVc0w2cGMtWmh2ZVpRR0d4eEZQbjZEWDlLSXRzajdxc3owV2dYY0YzSDZ0dGxrcHBIUGxNbDFJTWQ5VHYzendHajNOVmt0WDd6Q3JhWmdRQmlURVhPbjNyUnF2bmE1eUhlOFR5U0hLdDVvUTJfc3F0ZnNjZ3hzeUg5WmQwTTQzSUJhb2p4TU5UMlpoTkdRRXR2bXZyaC1KanFrLW8yVy1WT2gyVk9IV21aSVJRTVpDdEZubWNCdUU?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcWw5LVN3LUY4M0JqRjhmdVN1TXNCeW5tMG0xYzNVazVZeFVrbjM0cFhRTE5PaGkxV0ZrM2dCSEJsRFpTS3BUU1RsUDd3dFhPd1lOSmkyOGw1b3dfV2tMMXhtOWdLUjItSGgtbXh5LU1zVVBLTjlVdEtBNUhEYzdvaUJOaWxQNnN3bkVHMTBMY0p4N3RZVWRtaGhqVEdoVUpLZ3hiNERaM2ZUSU9FbDBxZ0xEVUowX1NIenhPU1ZUT2V2YUNXYk5zaFlSS1Q0cEJBdnJj0gHTAUFVX3lxTE92NGlMU2lwZVRDWlpIam8wSVdLVUFVc0w2cGMtWmh2ZVpRR0d4eEZQbjZEWDlLSXRzajdxc3owV2dYY0YzSDZ0dGxrcHBIUGxNbDFJTWQ5VHYzendHajNOVmt0WDd6Q3JhWmdRQmlURVhPbjNyUnF2bmE1eUhlOFR5U0hLdDVvUTJfc3F0ZnNjZ3hzeUg5WmQwTTQzSUJhb2p4TU5UMlpoTkdRRXR2bXZyaC1KanFrLW8yVy1WT2gyVk9IV21aSVJRTVpDdEZubWNCdUU?oc=5\" target=\"_blank\">Si buscas trabajo en Catalunya, atento a los cambios en las ofertas de empleo: salario inicial, lenguaje neutro y privacidad salarial</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Periódico</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-23T14:30:00Z",
+    "fecha": "2026-11-23T14:31:48Z",
     "fuente": "Contratación Directa",
     "categoria": "Contratacion",
     "empresa": "Desconocida",
     "ubicacion": "El Periódico"
   },
   {
-    "titulo": "Aragón vuelve al esquí este 4 de diciembre: empleo, actividad económica y futuro para el territorio - Aragón Hoy",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3ZGQk55YzlGRVlFYWRRdm1Vc3B6cEpwbnpIRFNXUEJNTHE1M05OQ0FmQWZEMFo2bW10S01rN2JVU3pRM3h5a25VYi1FQi1VTENwRnVaeGNVRW9qNWplbzhDZkhLUzAyT1NZV0V5OFg0NDdaLXVNLXZCbzVJc0hNeGhKcGFsNHNKR3pMcFpmRHhBU3REcGw2blZCZktCeTVZeUlSdGxMWWFKWDFDQlJ3LXBNaVJ3SGx3VXo3TWNpSkVaX0xQ0gHKAUFVX3lxTE13djd6UjcyRF94MmEwQnFWMEQxSUlESWNocVhvMnAzek03WVprVTVESW5RbUVMXy1wU2V5UmhOa0M2Z0xhM0RaRHVaS3VuTUFvby05cUh0bHRaamRfWW1CdUtkU2pRdnd5WmF6NlBqUnA0MmdoeTQ2a1hSaFRqNlBiY3cya19FZGpIaGFKbG51b3hpNDJKX3FZZWJITzN1MGN4NDhfanRSTW5SejlXS3NzNEJSZl9ESmNjYVVJak9JelI1SDNxNm9QM3c?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3ZGQk55YzlGRVlFYWRRdm1Vc3B6cEpwbnpIRFNXUEJNTHE1M05OQ0FmQWZEMFo2bW10S01rN2JVU3pRM3h5a25VYi1FQi1VTENwRnVaeGNVRW9qNWplbzhDZkhLUzAyT1NZV0V5OFg0NDdaLXVNLXZCbzVJc0hNeGhKcGFsNHNKR3pMcFpmRHhBU3REcGw2blZCZktCeTVZeUlSdGxMWWFKWDFDQlJ3LXBNaVJ3SGx3VXo3TWNpSkVaX0xQ0gHKAUFVX3lxTE13djd6UjcyRF94MmEwQnFWMEQxSUlESWNocVhvMnAzek03WVprVTVESW5RbUVMXy1wU2V5UmhOa0M2Z0xhM0RaRHVaS3VuTUFvby05cUh0bHRaamRfWW1CdUtkU2pRdnd5WmF6NlBqUnA0MmdoeTQ2a1hSaFRqNlBiY3cya19FZGpIaGFKbG51b3hpNDJKX3FZZWJITzN1MGN4NDhfanRSTW5SejlXS3NzNEJSZl9ESmNjYVVJak9JelI1SDNxNm9QM3c?oc=5\" target=\"_blank\">Aragón vuelve al esquí este 4 de diciembre: empleo, actividad económica y futuro para el territorio</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aragón Hoy</font>",
+    "titulo": "Ofertas de empleo de Madrid Trabaja 30.11.2026 - Telemadrid",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkVjTVZYc0pBRDdjLTBja3dwVnkzaEZla0k5UHROWUcxTi1UaGI2X0JxeG1TY3J3Q3VYUXEzLV95alE5MTc2Z2piTjkweGtJeWE5dnVZSUtqU0VFNDlWMWRBclpoOEZhSnVzXzI0V2o3ZWpjUEV1eDVnRVlhbDBaYnliWF9rM2JVVXlLeXJlUUpnQ0swcFFnbWRSUUl5NnPSAaQBQVVfeXFMTmdJbFFkeUd4VGN5UlJoV1pKeGxCSWVGNUZmaUViZUk0bXowWkV4QVRaemVrX2FoNnJCZTlUZEo4dmptbjJZNHhTZXhjYUNEUFNLZTFJUFNaeDlkTG9OaFdBdGx2Sk9USnc4UXpXazc0eDFndmEwWGJiRW1seDBsS0plaG1leUVWUkZXdjNwTlZDcUtQczRjbV92WFhCY0o4WVNmS2Q?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkVjTVZYc0pBRDdjLTBja3dwVnkzaEZla0k5UHROWUcxTi1UaGI2X0JxeG1TY3J3Q3VYUXEzLV95alE5MTc2Z2piTjkweGtJeWE5dnVZSUtqU0VFNDlWMWRBclpoOEZhSnVzXzI0V2o3ZWpjUEV1eDVnRVlhbDBaYnliWF9rM2JVVXlLeXJlUUpnQ0swcFFnbWRSUUl5NnPSAaQBQVVfeXFMTmdJbFFkeUd4VGN5UlJoV1pKeGxCSWVGNUZmaUViZUk0bXowWkV4QVRaemVrX2FoNnJCZTlUZEo4dmptbjJZNHhTZXhjYUNEUFNLZTFJUFNaeDlkTG9OaFdBdGx2Sk9USnc4UXpXazc0eDFndmEwWGJiRW1seDBsS0plaG1leUVWUkZXdjNwTlZDcUtQczRjbV92WFhCY0o4WVNmS2Q?oc=5\" target=\"_blank\">Ofertas de empleo de Madrid Trabaja 30.11.2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telemadrid</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-26T19:39:52Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Aragón",
-    "ubicacion": "Aragón"
-  },
-  {
-    "titulo": "Tres Cantos tendrá nuevo centro de empleo especializado en Biotecnología y Farma - es por madrid",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxN2szVkFsVkJsejZJNlY1d0FRQ2hXemx3QWE4aS03dnQzSXRjWkFRTF92UVhTaVBDT3lhNFMtR2tVSjl1MU5XS0hQdVVJQXFHQWFaczBrQVVIb2FJaDV0S1hyd2g4d0s0MHpmMGZDazd4cWRUOHNUUDZlbnYtbnM?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAxN2szVkFsVkJsejZJNlY1d0FRQ2hXemx3QWE4aS03dnQzSXRjWkFRTF92UVhTaVBDT3lhNFMtR2tVSjl1MU5XS0hQdVVJQXFHQWFaczBrQVVIb2FJaDV0S1hyd2g4d0s0MHpmMGZDazd4cWRUOHNUUDZlbnYtbnM?oc=5\" target=\"_blank\">Tres Cantos tendrá nuevo centro de empleo especializado en Biotecnología y Farma</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">es por madrid</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T11:00:00Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Desconocida",
-    "ubicacion": "Biotecnología"
-  },
-  {
-    "titulo": "Vox reclama más plantilla en Ingesa y la apertura de dos alas del hospital - El Faro de Ceuta",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXlnT3RBLWc1eGd1R0ZaeTl6WnY4bDJGaEhtRC1yRVZJaHRJaEREenNfdjhXODRudi1HWm85OVNFVWU0OHdPYlVKSG1ES1J6YWFFQjVXZDA4YVNSWjdSeDhmWFN4LUd3aE5rSUpmQmlBRjFtQXBJT1lRdVFTRllCLTB4RHZpaDZ5T0ExZlR5YjZoeG1GN0s3dUxYMmxBZUZWOUdYbmxTeFI?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXlnT3RBLWc1eGd1R0ZaeTl6WnY4bDJGaEhtRC1yRVZJaHRJaEREenNfdjhXODRudi1HWm85OVNFVWU0OHdPYlVKSG1ES1J6YWFFQjVXZDA4YVNSWjdSeDhmWFN4LUd3aE5rSUpmQmlBRjFtQXBJT1lRdVFTRllCLTB4RHZpaDZ5T0ExZlR5YjZoeG1GN0s3dUxYMmxBZUZWOUdYbmxTeFI?oc=5\" target=\"_blank\">Vox reclama más plantilla en Ingesa y la apertura de dos alas del hospital</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Faro de Ceuta</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-17T08:00:00Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Vox",
-    "ubicacion": "Ingesa"
-  },
-  {
-    "titulo": "Más Madrid denuncia que el nuevo centro de salud de Pozuelo abrirá sin aumentar suficientemente la plantilla sanitaria - PozueloIN",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORmRITjAtaHJjUUNlXzRKU2d5N1gzQWgzcURjYk1KVDV4UDdJY2xPc0M1Mkw5czFCcDBaaUlBQ29vV1pzZENwTnh3R3Q4RmpWcEJ3VXVZTjhDdjVCNko5OGRxR2xMUWtLMjZrb3ZoU0ItdXlUZmJNeHNXOU81QXAyNGZuU2NuVVNyS1RaTDlWdEFhV1dBSnZHbGVMZVlzcTFiMFhvTEd0TnZNdDBka0JJaEpibGI4ZUdueF9KUEdPY1paQkNPWFQxdF9BNnBpXzJOWFhkeGMzT0xOUjhraW54UE13aExWYnlhQXBCQ05R?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxORmRITjAtaHJjUUNlXzRKU2d5N1gzQWgzcURjYk1KVDV4UDdJY2xPc0M1Mkw5czFCcDBaaUlBQ29vV1pzZENwTnh3R3Q4RmpWcEJ3VXVZTjhDdjVCNko5OGRxR2xMUWtLMjZrb3ZoU0ItdXlUZmJNeHNXOU81QXAyNGZuU2NuVVNyS1RaTDlWdEFhV1dBSnZHbGVMZVlzcTFiMFhvTEd0TnZNdDBka0JJaEpibGI4ZUdueF9KUEdPY1paQkNPWFQxdF9BNnBpXzJOWFhkeGMzT0xOUjhraW54UE13aExWYnlhQXBCQ05R?oc=5\" target=\"_blank\">Más Madrid denuncia que el nuevo centro de salud de Pozuelo abrirá sin aumentar suficientemente la plantilla sanitaria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PozueloIN</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-19T12:01:00Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Más Madrid",
-    "ubicacion": "Pozuelo"
-  },
-  {
-    "titulo": "Los helados de Lucciano’s llegan a África con una apertura en Casablanca - Revista Emprendedores",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlRMcG0tbDFOdUJjTXhvX1I5MjVFTXNvUmJqbzYyN0hsYUNIRVUzTi14dnVld0JVRTV4cmc4dEpIbDlJNjZEME53Yzd0enA3czJ1NTFIa3h1eURacXg2QlI0aVNzMUV1dl9IdzJaOWR2S2JrRDliWmR4NnkxQVdLNXM1aFpxNThoSEh1TjlhRVEzQjNFa1NkZ3pocU00bWNGajJwVTlaSUltVE1SanY2YWtFWW5yU3UxZzNEbjdLNEJtcVBjMXYyMlNRcDQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlRMcG0tbDFOdUJjTXhvX1I5MjVFTXNvUmJqbzYyN0hsYUNIRVUzTi14dnVld0JVRTV4cmc4dEpIbDlJNjZEME53Yzd0enA3czJ1NTFIa3h1eURacXg2QlI0aVNzMUV1dl9IdzJaOWR2S2JrRDliWmR4NnkxQVdLNXM1aFpxNThoSEh1TjlhRVEzQjNFa1NkZ3pocU00bWNGajJwVTlaSUltVE1SanY2YWtFWW5yU3UxZzNEbjdLNEJtcVBjMXYyMlNRcDQ?oc=5\" target=\"_blank\">Los helados de Lucciano’s llegan a África con una apertura en Casablanca</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista Emprendedores</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T12:59:50Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Lucciano’s",
-    "ubicacion": "África"
-  },
-  {
-    "titulo": "Collado Villalba oferta doscientos puestos de trabajo en su feria navideña y anuncia la apertura de su nueva oficina de empleo - La Voz de la Sierra",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQc3M0WTRCSU1iR09hOGVuRTRQUmdYeGRsaWNUTEs5R1BEVmE2UmRtQVJJbmhHdjF2OEtaeUVRZGJ5ekRSVHpMcmtCQmdCM0FIRnNNQUZGU0ZiaTlyNlFGaDhiaS10b3FzdTRRejFXQ1BMTkljQ2lvWlVPc3dhM1BLckM2U0ZjenRGZWE3eGctZDNGTU9mRUFFNnRMY3VlTDl3R2c2QkdPb0pxOS1ZUDRrNW5QU1Q5a1A2aFFiSnVmV2RjY18xOVFDZV95dVV1d1Uxb0Y0Rk9yTjVnUnlTWUZpeENzREVwVlhfb1Nnemt0UGNCN3cyeEJWRg?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxQc3M0WTRCSU1iR09hOGVuRTRQUmdYeGRsaWNUTEs5R1BEVmE2UmRtQVJJbmhHdjF2OEtaeUVRZGJ5ekRSVHpMcmtCQmdCM0FIRnNNQUZGU0ZiaTlyNlFGaDhiaS10b3FzdTRRejFXQ1BMTkljQ2lvWlVPc3dhM1BLckM2U0ZjenRGZWE3eGctZDNGTU9mRUFFNnRMY3VlTDl3R2c2QkdPb0pxOS1ZUDRrNW5QU1Q5a1A2aFFiSnVmV2RjY18xOVFDZV95dVV1d1Uxb0Y0Rk9yTjVnUnlTWUZpeENzREVwVlhfb1Nnemt0UGNCN3cyeEJWRg?oc=5\" target=\"_blank\">Collado Villalba oferta doscientos puestos de trabajo en su feria navideña y anuncia la apertura de su nueva oficina de empleo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">La Voz de la Sierra</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-24T12:24:29Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Voz de la Sierra",
-    "ubicacion": "Collado Villalba"
-  },
-  {
-    "titulo": "El supermercado Día abre una nueva tienda en la calle Cardenal Cisneros de Badajoz - La Crónica de Badajoz",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFR1Z0w3QXZEcXZQVHFlM3dwdzg5MVdyNklqSi1Wbl9LT2FIU0JNV0FEYTVEWEVRN3lmdHQyMEFtOXNnd3VfRVhFYURaQ2VrTWZmeTZndGRMcmtEYkh4U1V2UEVKWVdVRGV0UkN0d01PM2R0QlV4dWdPX3ppNVMzT25INjRkYmNBNU5GR2xXZjQ3ZjRzSUNjS2NqempEeXV4eU1F?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFR1Z0w3QXZEcXZQVHFlM3dwdzg5MVdyNklqSi1Wbl9LT2FIU0JNV0FEYTVEWEVRN3lmdHQyMEFtOXNnd3VfRVhFYURaQ2VrTWZmeTZndGRMcmtEYkh4U1V2UEVKWVdVRGV0UkN0d01PM2R0QlV4dWdPX3ppNVMzT25INjRkYmNBNU5GR2xXZjQ3ZjRzSUNjS2NqempEeXV4eU1F?oc=5\" target=\"_blank\">El supermercado Día abre una nueva tienda en la calle Cardenal Cisneros de Badajoz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">La Crónica de Badajoz</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-25T20:50:58Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Desconocida",
-    "ubicacion": "La Crónica de Badajoz"
-  },
-  {
-    "titulo": "Múltiple oferta de empleo en un pueblo del Área Metropolitana de Granada para la apertura de un gran supermercado - Ideal",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVUpMMFJxQTZNc3lSRTBONk1Fdktrb0RJaHhicUVweTU1T0ViV2hwYU8xLUlUUVN4Z1pJNkNKTjFoT2ZzNlZZTnJKMTJ1SXV6cEkyRF82YzluTEFQV2pfZmw1akN4a1B4c3lPektWR3RwS0VuckwySlRpQ2MxS1ltcmJzbjRnd3NkbnRCdU1vSERpZ1VHNlFVaEcxaHY2Mk1CakJBM1c5WGpNS25ZWlQ4MXJsNW04R3YzQUg5U2hEZGVIbllNWkHSAcsBQVVfeXFMTnNZRkl6ZGdzYVlNd2JhSEF6NUxkYkYxUzU4S2lsbXR3TVpXMHpNLWJHSEpOOTI5OXlnamJJOEhpTjBHeDBpczhPV1NqX1dmNzJxMHZ1bDlQbXlTMTNIQzczVlAwX0sySktob0ZjOGxmZGZjVWRjdFNJYllpWE1DVmlKc1hfLUQzSUtSNl9vOVNUNVhIV0dhWjg3a3pXZlg4T2FqaWJUb1d3ellLUEdjTjJyaHpDU0tYUTZUTDdTMVFoc1E5MDdUcDFSNkE?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOVUpMMFJxQTZNc3lSRTBONk1Fdktrb0RJaHhicUVweTU1T0ViV2hwYU8xLUlUUVN4Z1pJNkNKTjFoT2ZzNlZZTnJKMTJ1SXV6cEkyRF82YzluTEFQV2pfZmw1akN4a1B4c3lPektWR3RwS0VuckwySlRpQ2MxS1ltcmJzbjRnd3NkbnRCdU1vSERpZ1VHNlFVaEcxaHY2Mk1CakJBM1c5WGpNS25ZWlQ4MXJsNW04R3YzQUg5U2hEZGVIbllNWkHSAcsBQVVfeXFMTnNZRkl6ZGdzYVlNd2JhSEF6NUxkYkYxUzU4S2lsbXR3TVpXMHpNLWJHSEpOOTI5OXlnamJJOEhpTjBHeDBpczhPV1NqX1dmNzJxMHZ1bDlQbXlTMTNIQzczVlAwX0sySktob0ZjOGxmZGZjVWRjdFNJYllpWE1DVmlKc1hfLUQzSUtSNl9vOVNUNVhIV0dhWjg3a3pXZlg4T2FqaWJUb1d3ellLUEdjTjJyaHpDU0tYUTZUTDdTMVFoc1E5MDdUcDFSNkE?oc=5\" target=\"_blank\">Múltiple oferta de empleo en un pueblo del Área Metropolitana de Granada para la apertura de un gran supermercado</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ideal</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-17T08:00:00Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Ideal",
-    "ubicacion": "Área Metropolitana de Granada"
-  },
-  {
-    "titulo": "La II Feria de Empleo y Emprendimiento de Extremadura reúne a 60 empresas y 130 ofertas de trabajo - Canal Extremadura",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3lYYlI1OGQ1SVZFbUI1Qk1xaFNSMUZ3ME1ZVjJ4ZnZYUXdJNmx0cGlsWTBZcTlBN1pRUkppOWtYQWNnLUxoS1IyQjVRSG5FZjhONWhTbkhYTlpMRkhKaEZudDZPRFctX0FqN2hxLWZESVdKdDNsS3RJSXRpaW1qT0ZSb285TWlzY1FjVVZSUFFhZXlnUkFYNHhEWG9SVmpJVVgxb2dlbnV6cmhRUktQNFo4MHhodERQaU0tdmtJal9yU1U?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3lYYlI1OGQ1SVZFbUI1Qk1xaFNSMUZ3ME1ZVjJ4ZnZYUXdJNmx0cGlsWTBZcTlBN1pRUkppOWtYQWNnLUxoS1IyQjVRSG5FZjhONWhTbkhYTlpMRkhKaEZudDZPRFctX0FqN2hxLWZESVdKdDNsS3RJSXRpaW1qT0ZSb285TWlzY1FjVVZSUFFhZXlnUkFYNHhEWG9SVmpJVVgxb2dlbnV6cmhRUktQNFo4MHhodERQaU0tdmtJal9yU1U?oc=5\" target=\"_blank\">La II Feria de Empleo y Emprendimiento de Extremadura reúne a 60 empresas y 130 ofertas de trabajo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Canal Extremadura</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-25T14:13:01Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "II Feria de Empleo",
-    "ubicacion": "Emprendimiento"
-  },
-  {
-    "titulo": "Decathlon abrirá en diciembre en La Orotava y busca 12 trabajadores para su nueva tienda - Libertad Digital",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT1Rtb2h6dlNDZWR4YWFRTVZIMXdWNWdzUzNBdmsySzRtZXlsZkw4TUJlbnppdWFaS3lVSV9xTVRTNFp5THdnSmU4R0c4eTZMRmxTQ1hQT2tCb3FMYThxOGpwT3dPcnZUcDhLV2ZsV0QzaFJDTGZHcElCRlpSaUF2ZFFPeG1fRDZlM2cyRmJQQVJBTXFXUllkSUhnWm04aWJBM19kWndWM1FOdlV4dkxpLTFELWdKS3VwZ1hZdlFORlNYV21HVkVrVTBVa0Rvd3lnVERVSDBZdk96U3BtZ2lWOE9wTdIB7gFBVV95cUxNZjJRVWg5dXg1NzA2SmV1WHZ3ak81S25za1dDdHdvSmt6cHlsYWsyMnAzZVhwLVpFVEFxcUl5bkppRjhEQUdZQkNjZzZ6T3pfUUc2aE12dmhWNE1pZU5GRUM4dXlUZk9pNEFpXzZPeWpVYUJ6bVlMa1gyRjJQTHhTNlppVW1lY2dlMlUwSkNvYzVMWUxXWG1xaHRRQWNDTGFibFRPMDNJWE5FbEFlT3BoMnYtZ18xcXRNeEVjRWVzQi1Cd20wZ1hnUG9lTTJoV1lFZGxMT2w4Z2k2MGRXVjE4SEpReTNWQzhNX1VTdE9R?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT1Rtb2h6dlNDZWR4YWFRTVZIMXdWNWdzUzNBdmsySzRtZXlsZkw4TUJlbnppdWFaS3lVSV9xTVRTNFp5THdnSmU4R0c4eTZMRmxTQ1hQT2tCb3FMYThxOGpwT3dPcnZUcDhLV2ZsV0QzaFJDTGZHcElCRlpSaUF2ZFFPeG1fRDZlM2cyRmJQQVJBTXFXUllkSUhnWm04aWJBM19kWndWM1FOdlV4dkxpLTFELWdKS3VwZ1hZdlFORlNYV21HVkVrVTBVa0Rvd3lnVERVSDBZdk96U3BtZ2lWOE9wTdIB7gFBVV95cUxNZjJRVWg5dXg1NzA2SmV1WHZ3ak81S25za1dDdHdvSmt6cHlsYWsyMnAzZVhwLVpFVEFxcUl5bkppRjhEQUdZQkNjZzZ6T3pfUUc2aE12dmhWNE1pZU5GRUM4dXlUZk9pNEFpXzZPeWpVYUJ6bVlMa1gyRjJQTHhTNlppVW1lY2dlMlUwSkNvYzVMWUxXWG1xaHRRQWNDTGFibFRPMDNJWE5FbEFlT3BoMnYtZ18xcXRNeEVjRWVzQi1Cd20wZ1hnUG9lTTJoV1lFZGxMT2w4Z2k2MGRXVjE4SEpReTNWQzhNX1VTdE9R?oc=5\" target=\"_blank\">Decathlon abrirá en diciembre en La Orotava y busca 12 trabajadores para su nueva tienda</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Libertad Digital</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-19T15:48:14Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Desconocida",
-    "ubicacion": "La Orotava"
-  },
-  {
-    "titulo": "Grupo IAG7 inaugura sus nuevas oficinas en Madrid tras crecer un 42% desde 2022 - Agenttravel.es",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ1cteU5MOGZxeGt1X01MXzJydmp3M0l1VmR3VnF3QmpUUU5jUkRPQXNYbDJoQkpUWlZxeWtHWmVFVUlVU3FkN3otZV9UaThGNkVGaE51Q09MUE9jcnBsTXlYSk9XY1A1dXZwZHM5Qzk2dFp5bmxkdkNvUEpneEpLelVwR3ZaMl83c3BPaFcxOW9ZdmdFalBrSV9tUVJELV9oVFB3VHhvUVRRazRoNGtDWmxWcE51ZXhaYkIyVjRUT2c0emM?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ1cteU5MOGZxeGt1X01MXzJydmp3M0l1VmR3VnF3QmpUUU5jUkRPQXNYbDJoQkpUWlZxeWtHWmVFVUlVU3FkN3otZV9UaThGNkVGaE51Q09MUE9jcnBsTXlYSk9XY1A1dXZwZHM5Qzk2dFp5bmxkdkNvUEpneEpLelVwR3ZaMl83c3BPaFcxOW9ZdmdFalBrSV9tUVJELV9oVFB3VHhvUVRRazRoNGtDWmxWcE51ZXhaYkIyVjRUT2c0emM?oc=5\" target=\"_blank\">Grupo IAG7 inaugura sus nuevas oficinas en Madrid tras crecer un 42% desde 2022</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Agenttravel.es</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T07:45:00Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Grupo IAG7",
-    "ubicacion": "Madrid"
-  },
-  {
-    "titulo": "BAUHAUS Torrevieja abrirá en marzo de 2027 con 155 empleos - todo torrevieja",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82Vm1EUXVKX1JUclhiOXQyOGM2ZEg3QnlSNUFjbmJhbjhHR2hCeDZkMDk0UGdSY2ZiSE84N0swSWo2RVRZVzhjVDF1eHd1OVFXU0lYX2dScVpMblFxRnlQeG93VEZuZTlxRkliWl9SbkxWSG51cnFiLQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE82Vm1EUXVKX1JUclhiOXQyOGM2ZEg3QnlSNUFjbmJhbjhHR2hCeDZkMDk0UGdSY2ZiSE84N0swSWo2RVRZVzhjVDF1eHd1OVFXU0lYX2dScVpMblFxRnlQeG93VEZuZTlxRkliWl9SbkxWSG51cnFiLQ?oc=5\" target=\"_blank\">BAUHAUS Torrevieja abrirá en marzo de 2027 con 155 empleos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">todo torrevieja</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T21:33:30Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "BAUHAUS Torrevieja",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Mercosur–Unión Europea: cómo convertir la apertura comercial en inversiones y empleo - www.elobservador.com",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONmMySDkzclp5bjdfV3ktQkU1YTg1alJZN1RHdmtvWVRvc2VEajJXenQxU3NOOTlzd3VMTks4MkZ4UExiUHdsYTdZTVR4YUFrTXBnMnJzdVlpRUxmUHRaOUNTNXF5RjlUWW1teHZrUzVqRlp5MFd2YTNtU3drcVRZakZ6bTBNTVhlS0VhX29ZTDd5RkJvUVdHWGJlU2tSQjNBRnN0UEtqc29pZjlUQzNGOU82SXdnSm1fLWNzODZNMVRuVEVEY1ltS2pTVmY5UQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxONmMySDkzclp5bjdfV3ktQkU1YTg1alJZN1RHdmtvWVRvc2VEajJXenQxU3NOOTlzd3VMTks4MkZ4UExiUHdsYTdZTVR4YUFrTXBnMnJzdVlpRUxmUHRaOUNTNXF5RjlUWW1teHZrUzVqRlp5MFd2YTNtU3drcVRZakZ6bTBNTVhlS0VhX29ZTDd5RkJvUVdHWGJlU2tSQjNBRnN0UEtqc29pZjlUQzNGOU82SXdnSm1fLWNzODZNMVRuVEVEY1ltS2pTVmY5UQ?oc=5\" target=\"_blank\">Mercosur–Unión Europea: cómo convertir la apertura comercial en inversiones y empleo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.elobservador.com</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-17T08:00:00Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Desconocida",
-    "ubicacion": "Europea"
-  },
-  {
-    "titulo": "La plantilla de la residencia foral de Leioa exige más personal tras la apertura de una nueva planta - El Correo",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNG5tMm0xbGowNENkMXRxX2FTZEtuWXkzdzNkNjBJRndqc1JUbkE3eDhjVXpUa0h3bm1EOUhCZzhhcFcwM0w2clRhUEFDWDVFMS1PdWctRU50N2NkRjBtTTREUHEtZFJHUWFvNEVBQjN0MlNrTkpRVC1za3A3c2xPcXotamtoUnpMMGs3RnZfUEQ5V2o5SnREMWp5TW1GNllhSlNqQmJiTDRLay0xVFpFTm1zYmZ1OUxLVWJpZmxGaEvSAcYBQVVfeXFMTTZYNjJMZlNVMG5zelJ0MFVYUkhWM280b0NORV9GS1dEeGZ2ZUZSMTIzb2RLVmRYbnVCWkJRRkVPR09ILVdwaG8wYjVlRnlzNUNJc3lya3RReXpJbVJjalVoOUVnNzA2YVpUZEFFaVFsMFpsMnp6Rzd5UEFnZzJab210TkNrQW82c3didHR6a1JrcWxLWjl3TzVuOEg2eXo3dlI5eXpsVlR1VWZhUDlJNkxqZVdxVmNzTEl3SndZZDlSbnBvMjRB?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNG5tMm0xbGowNENkMXRxX2FTZEtuWXkzdzNkNjBJRndqc1JUbkE3eDhjVXpUa0h3bm1EOUhCZzhhcFcwM0w2clRhUEFDWDVFMS1PdWctRU50N2NkRjBtTTREUHEtZFJHUWFvNEVBQjN0MlNrTkpRVC1za3A3c2xPcXotamtoUnpMMGs3RnZfUEQ5V2o5SnREMWp5TW1GNllhSlNqQmJiTDRLay0xVFpFTm1zYmZ1OUxLVWJpZmxGaEvSAcYBQVVfeXFMTTZYNjJMZlNVMG5zelJ0MFVYUkhWM280b0NORV9GS1dEeGZ2ZUZSMTIzb2RLVmRYbnVCWkJRRkVPR09ILVdwaG8wYjVlRnlzNUNJc3lya3RReXpJbVJjalVoOUVnNzA2YVpUZEFFaVFsMFpsMnp6Rzd5UEFnZzJab210TkNrQW82c3didHR6a1JrcWxLWjl3TzVuOEg2eXo3dlI5eXpsVlR1VWZhUDlJNkxqZVdxVmNzTEl3SndZZDlSbnBvMjRB?oc=5\" target=\"_blank\">La plantilla de la residencia foral de Leioa exige más personal tras la apertura de una nueva planta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Correo</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-16T08:00:00Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Desconocida",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Ayuso aprueba más de 22 millones de euros para un nuevo colegio y un nuevo centro de capacitación en Tres Cantos - Cadena SER",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOM3EyS3ZkRVQ2Vml0TlJLTUlMV25ONHlKaVZCaVVJa0VSaTNuYUlWMHBsWER3OUMxdjNSM1ZUcUxoSHJMemluRzc2V1dTcnc0VHR3T3FFRU1DNUt3ZldVc1g5NDIxd2pJcVZxbGNwdldqdEpjMG1qUzhrRUgwRXNQalBiQkQ3aDE0aDZWcGVEMlVXdzdKZUh1QjMwUk9FOU5oSGQ3eFg0VjQ2Ty1Zb0xDTnBmWldyZmZwTDVmblFHTWZTZDhqTk02MkVMTmVTNEZydlBDX3h4TXhBeDY0Mm41cGpNeXpzc0dmUFJSSUtCanZNN2tlNEVod3hNcm40OUJT0gGUAkFVX3lxTE5vVHUwV3NaR1JFV1ktMWdyZHAxNmNMaXkzUEFsT0pubkFEZU1nQ1F6WXpqcDlfSy1WVGZLX29ONkpnZWlKSXM5cVBiTFJiZUxoS2tfVjdVN0ZQVWxCVHFhY2ZvM1d4OVVfc0szd250YllPYXhaNVhWcEFtbDJZdWtRUDdfR25lUGVJNWNSekNlVUpHdFUwQjF6dDUyX0k3TFFpZzVnMmptdm9UNHVydURhaEpjcWJJUTlaZFpRVEVkMlBzajhtSXpBNm9EdXNrQzd2bEhHdnF3UVFvZFA5RnVVSFZ1OEVhdUliTmVJc3hYVng4TldMRGdITE1qcU9lb3lOSENiWmFKV2dFZExXNktQcW51SA?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxOM3EyS3ZkRVQ2Vml0TlJLTUlMV25ONHlKaVZCaVVJa0VSaTNuYUlWMHBsWER3OUMxdjNSM1ZUcUxoSHJMemluRzc2V1dTcnc0VHR3T3FFRU1DNUt3ZldVc1g5NDIxd2pJcVZxbGNwdldqdEpjMG1qUzhrRUgwRXNQalBiQkQ3aDE0aDZWcGVEMlVXdzdKZUh1QjMwUk9FOU5oSGQ3eFg0VjQ2Ty1Zb0xDTnBmWldyZmZwTDVmblFHTWZTZDhqTk02MkVMTmVTNEZydlBDX3h4TXhBeDY0Mm41cGpNeXpzc0dmUFJSSUtCanZNN2tlNEVod3hNcm40OUJT0gGUAkFVX3lxTE5vVHUwV3NaR1JFV1ktMWdyZHAxNmNMaXkzUEFsT0pubkFEZU1nQ1F6WXpqcDlfSy1WVGZLX29ONkpnZWlKSXM5cVBiTFJiZUxoS2tfVjdVN0ZQVWxCVHFhY2ZvM1d4OVVfc0szd250YllPYXhaNVhWcEFtbDJZdWtRUDdfR25lUGVJNWNSekNlVUpHdFUwQjF6dDUyX0k3TFFpZzVnMmptdm9UNHVydURhaEpjcWJJUTlaZFpRVEVkMlBzajhtSXpBNm9EdXNrQzd2bEhHdnF3UVFvZFA5RnVVSFZ1OEVhdUliTmVJc3hYVng4TldMRGdITE1qcU9lb3lOSENiWmFKV2dFZExXNktQcW51SA?oc=5\" target=\"_blank\">Ayuso aprueba más de 22 millones de euros para un nuevo colegio y un nuevo centro de capacitación en Tres Cantos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cadena SER</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-25T13:46:17Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Desconocida",
+    "fecha": "2026-11-30T11:08:00Z",
+    "fuente": "Contratación Directa",
+    "categoria": "Contratacion",
+    "empresa": "Telemadrid",
     "ubicacion": "Nacional"
   },
   {
@@ -384,6 +204,18 @@ const window_leads_data = [
     "ubicacion": "Nájera"
   },
   {
+    "titulo": "La plantilla de Davante MasterD planta cara al ERE con una huelga en toda España - El Periódico de Aragón",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGk1Ym1pVDE3dk5GN2gyTDBibE83SU5QV2VTTHhNMXl0T2lETTAwcVNyQ2lHM09OYjF0Y011aG1TMEZZanBxcVhTNTBNaG9DVnRoa1I5dWhjTV96ekFWWUxUcHJoOG5lSlByS3l5RnNKLXk1WWlBVDJtTUZWZm00akN2WWlMZlYzeXNkSnBjUE9IRTAxUUZuMER1SnV0RWRBbmM2NDdteXpMd9IBrwFBVV95cUxPR3lLUW5SVzJ0VXNRbGozeE15SFdLVHVvdnVONjRPTDdmaEY0SG9PdVF0YU81ZEs2Q1lJeTRlREo1OGFmMTZjSGFsc18zbDRkUGtqWVhhR0FrVS1kMmgxVGlZcHI0QVFNUFZpdFdRN3VBckVEU01EYU5NcGx1dnNUczFNZDd0NzA5Tk9lNFZVN1pJa25kVWhJNHBVQTIwSHIwTHUtb1ZBb1pNOFo4Vzk0?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGk1Ym1pVDE3dk5GN2gyTDBibE83SU5QV2VTTHhNMXl0T2lETTAwcVNyQ2lHM09OYjF0Y011aG1TMEZZanBxcVhTNTBNaG9DVnRoa1I5dWhjTV96ekFWWUxUcHJoOG5lSlByS3l5RnNKLXk1WWlBVDJtTUZWZm00akN2WWlMZlYzeXNkSnBjUE9IRTAxUUZuMER1SnV0RWRBbmM2NDdteXpMd9IBrwFBVV95cUxPR3lLUW5SVzJ0VXNRbGozeE15SFdLVHVvdnVONjRPTDdmaEY0SG9PdVF0YU81ZEs2Q1lJeTRlREo1OGFmMTZjSGFsc18zbDRkUGtqWVhhR0FrVS1kMmgxVGlZcHI0QVFNUFZpdFdRN3VBckVEU01EYU5NcGx1dnNUczFNZDd0NzA5Tk9lNFZVN1pJa25kVWhJNHBVQTIwSHIwTHUtb1ZBb1pNOFo4Vzk0?oc=5\" target=\"_blank\">La plantilla de Davante MasterD planta cara al ERE con una huelga en toda España</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Periódico de Aragón</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-11-24T15:48:33Z",
+    "fuente": "Alertas de Reestructuración",
+    "categoria": "Reestructuracion",
+    "empresa": "ERE",
+    "ubicacion": "España"
+  },
+  {
     "titulo": "ERTE en el Jumeirah Mallorca que afecta a 280 trabajadores por la reforma integral del hotel: cierra hasta 2028 para reformular su ultralujo - Diario de Mallorca",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2NTY3pRUXFwMFdxemZ1X0pkdzdYeWlROHRXWUhtVGVoMHlVQW1NRFpwaHdzS3JxWThPMVg0aEhna0w0cXRNWkxxSmlzY0pzcFhMaXdyQnlCY3A0d3lIZXAzMVlLRnR3elFKNWowZzlXQ1ZZX1FPVDBUUzNoVlRrUGtvanJZZFZIY003V1BvNTZqS0JLVjRLLTVfYkhxb3hxa0HSAacBQVVfeXFMTTQyZVJvSUtvaldURE1pclFZdTZ3Q0puTXlfN3R0Znpra0pENi1YTnpsY2RaclVXYXhPTm1kTnQ3WDBxa0ljQm04QlpaaTVUUUxqd2VwSVJHTTlhenVTM2VEdkxKNHc2UEppSk5uSnNBTExSd3lzY0gxMllzdXFjUnY1NElvR081VVExSmNBUFBsaTZoWGd2WXhrZVhVWFYxLXdjWjRId0E?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2NTY3pRUXFwMFdxemZ1X0pkdzdYeWlROHRXWUhtVGVoMHlVQW1NRFpwaHdzS3JxWThPMVg0aEhna0w0cXRNWkxxSmlzY0pzcFhMaXdyQnlCY3A0d3lIZXAzMVlLRnR3elFKNWowZzlXQ1ZZX1FPVDBUUzNoVlRrUGtvanJZZFZIY003V1BvNTZqS0JLVjRLLTVfYkhxb3hxa0HSAacBQVVfeXFMTTQyZVJvSUtvaldURE1pclFZdTZ3Q0puTXlfN3R0Znpra0pENi1YTnpsY2RaclVXYXhPTm1kTnQ3WDBxa0ljQm04QlpaaTVUUUxqd2VwSVJHTTlhenVTM2VEdkxKNHc2UEppSk5uSnNBTExSd3lzY0gxMllzdXFjUnY1NElvR081VVExSmNBUFBsaTZoWGd2WXhrZVhVWFYxLXdjWjRId0E?oc=5\" target=\"_blank\">ERTE en el Jumeirah Mallorca que afecta a 280 trabajadores por la reforma integral del hotel: cierra hasta 2028 para reformular su ultralujo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario de Mallorca</font>",
@@ -396,16 +228,28 @@ const window_leads_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Lingotes Especiales tramita un ERTE rotatorio para sus 400 empleados tras el incendio originado en la fábrica - El Norte de Castilla",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWhTbGJtUTAzcnNKc0FicHBoWDBoUXp6S3lic0hnbFJWMHRtcVVkeERvRGV3OXdOT2NlSGtGZEgteWdOcXU0blZZUGw5ZkdENXF0R3BTT0ZvUnFreDhMeko1RkUyYjcyNFhnTjdHaE9vODRyNkI4VE4zcG9ZdEppNUtyeW05X3FvazNmckxtUE9kdHI1bFB4MW5ka0UyN3BKa0FtR3pNMTdSZjd4MGRlUzNhNEZid2VJVHVhb2VDblTSAcYBQVVfeXFMTm5sZmcydXg3YVNJWUgtai1fai1BTVdNXzhwek0wX2hzajF5eS1OS1BleklqbjUwRU44OV9peW9KOGxmNzAzZ0p1VXM5TnpnTGl6NmRnNVdnVTBWaEE0a1htT090LXhhc1RKX0d6Y2JzRUtuUHAzWHpJZDU4QnU1OHR1U1dRaDctNEFoWmVqVmV1ek9mckJIOWhSUlN0VlljazRrZjdKRk1GbnQ0RnVKWjZoanNPeDN0N0xYY0hyNVdGcktyZm53?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWhTbGJtUTAzcnNKc0FicHBoWDBoUXp6S3lic0hnbFJWMHRtcVVkeERvRGV3OXdOT2NlSGtGZEgteWdOcXU0blZZUGw5ZkdENXF0R3BTT0ZvUnFreDhMeko1RkUyYjcyNFhnTjdHaE9vODRyNkI4VE4zcG9ZdEppNUtyeW05X3FvazNmckxtUE9kdHI1bFB4MW5ka0UyN3BKa0FtR3pNMTdSZjd4MGRlUzNhNEZid2VJVHVhb2VDblTSAcYBQVVfeXFMTm5sZmcydXg3YVNJWUgtai1fai1BTVdNXzhwek0wX2hzajF5eS1OS1BleklqbjUwRU44OV9peW9KOGxmNzAzZ0p1VXM5TnpnTGl6NmRnNVdnVTBWaEE0a1htT090LXhhc1RKX0d6Y2JzRUtuUHAzWHpJZDU4QnU1OHR1U1dRaDctNEFoWmVqVmV1ek9mckJIOWhSUlN0VlljazRrZjdKRk1GbnQ0RnVKWjZoanNPeDN0N0xYY0hyNVdGcktyZm53?oc=5\" target=\"_blank\">Lingotes Especiales tramita un ERTE rotatorio para sus 400 empleados tras el incendio originado en la fábrica</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Norte de Castilla</font>",
+    "titulo": "Hydro plantea un ERTE que afectará a los más de 200 trabajadores de la planta de Miranda - El Correo",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjFUQ0xCMkJEdi0wcXF4RmtReGEtSUs2V0dMZUljU0hEQlRweGRHS2RRaFJFQzNmQ3J2QzJXYVBvVU05eEVQTEo5eVg5dWVuR0lKMEkxbXNzUUpvX0RhdGR1UkNEekFrZ2h0Uk16ZHpiTHdYWEpBRGdRUUF0WThJT29aa3BRYTJKQ0o4OUFYeE1UMmRxSHM5QUdvdDE2cXhLaVNleGVXRXRaazDSAbABQVVfeXFMT0Fnd1pHSWlNLWs1U3hTSnVnUDR2VHpLcGxCcFRYc0xpU0oxSEktR2JkdW9JSF9XMEtVdGYzVFdPOFNlRG9sT0FfTUU5REZGNWp4b2lweGxGWG1EdllnX1RYbjIteFNYVXhsbzRYWElEVEtqMkZiVV9PYmUtVGI0VVJlcHAxbTNFVm5RMHpfbHduV2VCdjNDbTZ6QTVaV1RyYmw3YW9rSkxUZE1IZDMyTHU?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjFUQ0xCMkJEdi0wcXF4RmtReGEtSUs2V0dMZUljU0hEQlRweGRHS2RRaFJFQzNmQ3J2QzJXYVBvVU05eEVQTEo5eVg5dWVuR0lKMEkxbXNzUUpvX0RhdGR1UkNEekFrZ2h0Uk16ZHpiTHdYWEpBRGdRUUF0WThJT29aa3BRYTJKQ0o4OUFYeE1UMmRxSHM5QUdvdDE2cXhLaVNleGVXRXRaazDSAbABQVVfeXFMT0Fnd1pHSWlNLWs1U3hTSnVnUDR2VHpLcGxCcFRYc0xpU0oxSEktR2JkdW9JSF9XMEtVdGYzVFdPOFNlRG9sT0FfTUU5REZGNWp4b2lweGxGWG1EdllnX1RYbjIteFNYVXhsbzRYWElEVEtqMkZiVV9PYmUtVGI0VVJlcHAxbTNFVm5RMHpfbHduV2VCdjNDbTZ6QTVaV1RyYmw3YW9rSkxUZE1IZDMyTHU?oc=5\" target=\"_blank\">Hydro plantea un ERTE que afectará a los más de 200 trabajadores de la planta de Miranda</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Correo</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-20T11:01:53Z",
+    "fecha": "2026-11-26T21:49:11Z",
     "fuente": "Alertas de Reestructuración",
     "categoria": "Reestructuracion",
     "empresa": "ERTE",
-    "ubicacion": "Norte de Castilla"
+    "ubicacion": "Miranda"
+  },
+  {
+    "titulo": "El Santander arranca la negociación del ERE de las filiales tecnológicas - El Nacional.cat",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVENHZHV1Y2ppdHVaUURHbHd6VnJndUtSRng3T245UGZkdHU3ejV6aExBV1FnQ2JJY0lWVU9ndXlXZ0RXMTlPeFk1R0JFWndGeThPLTc0OE5tWnN5YjR2SzQwTlBxZnNkdjRRZk5vWmwwbFdpRUNBMGdIU2FITHBfcmtMWTdlWXBBVkJ3MFZPd25iSmx5Nmlxd052Y2FWelRZNUhmM2huVWhiQ212M2QxSkl6VWZaY3B3VGFleHF3?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVENHZHV1Y2ppdHVaUURHbHd6VnJndUtSRng3T245UGZkdHU3ejV6aExBV1FnQ2JJY0lWVU9ndXlXZ0RXMTlPeFk1R0JFWndGeThPLTc0OE5tWnN5YjR2SzQwTlBxZnNkdjRRZk5vWmwwbFdpRUNBMGdIU2FITHBfcmtMWTdlWXBBVkJ3MFZPd25iSmx5Nmlxd052Y2FWelRZNUhmM2huVWhiQ212M2QxSkl6VWZaY3B3VGFleHF3?oc=5\" target=\"_blank\">El Santander arranca la negociación del ERE de las filiales tecnológicas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Nacional.cat</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-11-30T04:30:00Z",
+    "fuente": "Alertas de Reestructuración",
+    "categoria": "Reestructuracion",
+    "empresa": "ERE",
+    "ubicacion": "Santander"
   },
   {
     "titulo": "Lingotes lanza un Erte de cuatro meses en su fábrica de Valladolid tras el incendio - Diario de Valladolid",
@@ -413,7 +257,7 @@ const window_leads_data = [
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWl2Zms0VGQ5czY0bWhwSGlITGxMNWxJb0swRkxzWk9teFZaaklVRDJNZHdyOU5JY1NUYjVhdDRIeUpkM2x4UjFhM3lvdUR6ZV9DM1JGS29rbkE3OXFFZGl0dFlqWEozYTE2ZU0xeGdaNWVzVDNlRmMwYXpWbTdmNFhvMTRxU29OM0NUdVlRWDBEVkFCaVpWc3NBM2REN0IyQXAzaHl5TVJBdDFwMWNwQmFveGxwM0JTMkM1SHdXVTUtWEJ00gHKAUFVX3lxTE5ydzhfX0VWMkc5bVlvZHhZamhtSmxQZWNwcm1ZSF9CeHp3LXNUcXg5bnIzRXNUcWpPcTNtSlNXckZYalRXUjQtSnE1T2pKRV9wcW05Q2x1S2tVTGZvaUtJYzZqTDRTbi1sWEZ3ZU9BdkFlVXhJdjRYQm1lN1ZtNWNhRUY3ajJqRkFHSHpicDZscE4wWk8zUjVLMkFidG5Ec1RyNXhGa3FCR1JXVkppVEFHOGFZSVRxUVVKRk5uZTctd2lnOS12OE5tRkE?oc=5\" target=\"_blank\">Lingotes lanza un Erte de cuatro meses en su fábrica de Valladolid tras el incendio</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario de Valladolid</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-20T11:00:00Z",
+    "fecha": "2026-11-20T08:00:00Z",
     "fuente": "Alertas de Reestructuración",
     "categoria": "Reestructuracion",
     "empresa": "Desconocida",
@@ -432,28 +276,16 @@ const window_leads_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Plus Ultra presentará un ERE para toda la plantilla: «Coged todo lo que podáis» - The Objective",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0xBUy1pdnUtQ0F3eFdZTGZORF96bHZ5SGtBeEZRaVZseWcya1NwNllRS2NzU1pmNHVoY19wZHFmRVJaR0ZZTEFQYnJVdERRekdnR29RaldyU2RiR0hBcGJmRFU2VncycGw5Q085MlU3bHJKaFM3RmpNUk9tYXROZzh5UUhLbnh0S2JhVFJqa9IBlAFBVV95cUxQdDFjVHF3RlJIR1EzOGVnazVPQmlwZmVycUFEd3VmVjB0S3Q3WTIxUGYyYm5IVnZJVmpKbjRFdTVKSXVEUW1QTU1lSjh2cVc2c2l1Tl9nNnl2Wl9pT1VFWkZjdTNJRGNtc2tDVzJvQ0JQZnBjUEdYWVpiZnltU19TZG1NUW92T2dMbVJwYi1aM3FWQmFI?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0xBUy1pdnUtQ0F3eFdZTGZORF96bHZ5SGtBeEZRaVZseWcya1NwNllRS2NzU1pmNHVoY19wZHFmRVJaR0ZZTEFQYnJVdERRekdnR29RaldyU2RiR0hBcGJmRFU2VncycGw5Q085MlU3bHJKaFM3RmpNUk9tYXROZzh5UUhLbnh0S2JhVFJqa9IBlAFBVV95cUxQdDFjVHF3RlJIR1EzOGVnazVPQmlwZmVycUFEd3VmVjB0S3Q3WTIxUGYyYm5IVnZJVmpKbjRFdTVKSXVEUW1QTU1lSjh2cVc2c2l1Tl9nNnl2Wl9pT1VFWkZjdTNJRGNtc2tDVzJvQ0JQZnBjUEdYWVpiZnltU19TZG1NUW92T2dMbVJwYi1aM3FWQmFI?oc=5\" target=\"_blank\">Plus Ultra presentará un ERE para toda la plantilla: «Coged todo lo que podáis»</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Objective</font>",
+    "titulo": "El ERE de una subcontrata de MAHLE plantea 33 despidos - Cadena SER",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdkNyMDZtdjNWai1FcUpyVm00ZXE0ZU5NcndETWRLanpvci12OUx2U2xfT3JOd2RSZkdGWlE5VU0xMENpX2hLdktHNWxEbG9kVVZYOTFIRFE5bUtyak9rUzlvQWJhTnhIT0xWU1RLcU43ZXMxRGlrcVNqZWxkVDd4clJNUkNRRnhTelMyaFRHcmhzZHdSbklJMHJBRS1iZ3FNb0dRYUJTWVE5X29DcWhqRHhsRE03dUV1VzhuQ2dMONIB0wFBVV95cUxPWXhFSjlaeDZINl9tVnlVOEhsc0V0bWo5M1lieEZ4VEdiQzdYSmdheER1eExWSmpGVkE5ZjJUa3huSmM1LWprUTRXRC1XTFdyNnNKYmJHNEtWOHkxSkFpWHNSNGF5U3VOOEpzaTVYNm9FRTV6TG1Za1lCdjV6dGpodFFNYjdPbHdwUUxweHNDd3dqZEpZa2prT0QxQWVFdlIzc2ktU2JnSmNjOUpxdUt3Sk92M29sZUtBYVJJQXhSdTFFTWdhcFdhWV90S3ZabHktWDU0?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNdkNyMDZtdjNWai1FcUpyVm00ZXE0ZU5NcndETWRLanpvci12OUx2U2xfT3JOd2RSZkdGWlE5VU0xMENpX2hLdktHNWxEbG9kVVZYOTFIRFE5bUtyak9rUzlvQWJhTnhIT0xWU1RLcU43ZXMxRGlrcVNqZWxkVDd4clJNUkNRRnhTelMyaFRHcmhzZHdSbklJMHJBRS1iZ3FNb0dRYUJTWVE5X29DcWhqRHhsRE03dUV1VzhuQ2dMONIB0wFBVV95cUxPWXhFSjlaeDZINl9tVnlVOEhsc0V0bWo5M1lieEZ4VEdiQzdYSmdheER1eExWSmpGVkE5ZjJUa3huSmM1LWprUTRXRC1XTFdyNnNKYmJHNEtWOHkxSkFpWHNSNGF5U3VOOEpzaTVYNm9FRTV6TG1Za1lCdjV6dGpodFFNYjdPbHdwUUxweHNDd3dqZEpZa2prT0QxQWVFdlIzc2ktU2JnSmNjOUpxdUt3Sk92M29sZUtBYVJJQXhSdTFFTWdhcFdhWV90S3ZabHktWDU0?oc=5\" target=\"_blank\">El ERE de una subcontrata de MAHLE plantea 33 despidos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cadena SER</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-25T13:01:53Z",
+    "fecha": "2026-11-20T08:00:00Z",
     "fuente": "Alertas de Reestructuración",
     "categoria": "Reestructuracion",
     "empresa": "ERE",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Plus Ultra plantea un ERE extintivo para despedir a toda su plantilla - La Razón",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMTYtTWlta3h1YjJxODFUQjVFRUJINkhsZjNhY2dtMjJKTU5YUV9zNE1ic2ZKVEFRUUhtbXdBZkdfdWc0Y0QtelFORFBSNkJvUHZtVGt5VnJQV1JHdFM2SnBOVTRJeWh5cmt4NTZLN1hnNHVDRG1MX1Z5bmVrZXhoN0tySXlVZXdpU09Ud1h4OUxKNHM4NDV6Rmc5WmtRQ3VTVU9iSk5KY2k2NHVudDVacmlUaXRFZi1K0gHMAUFVX3lxTE13bFZoOURqTjVNUHBaVjBvWXNGanlIUVlfZHFhQmp2MjI3SFZ5Ni1ocGlwck5SVEZGcFFsanVHSnVXbDFPWGU4b2gyWWtQZFBZXzJtSWo3RkZKd3dPRkVuQ0VhZVhDWm03NGVwRmxHWjlRM2gtMUFiQjBkQWF4ekJEejdqUjZtTmF5VEh5azh3YkVYRUo1ZWhNcUNBeFNCWkVaVE5ROVMxMzZIX3FGeFNBcm9ZaXhxVlloTFJtYzdKV2NKVktCdnVNcUZoSw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMTYtTWlta3h1YjJxODFUQjVFRUJINkhsZjNhY2dtMjJKTU5YUV9zNE1ic2ZKVEFRUUhtbXdBZkdfdWc0Y0QtelFORFBSNkJvUHZtVGt5VnJQV1JHdFM2SnBOVTRJeWh5cmt4NTZLN1hnNHVDRG1MX1Z5bmVrZXhoN0tySXlVZXdpU09Ud1h4OUxKNHM4NDV6Rmc5WmtRQ3VTVU9iSk5KY2k2NHVudDVacmlUaXRFZi1K0gHMAUFVX3lxTE13bFZoOURqTjVNUHBaVjBvWXNGanlIUVlfZHFhQmp2MjI3SFZ5Ni1ocGlwck5SVEZGcFFsanVHSnVXbDFPWGU4b2gyWWtQZFBZXzJtSWo3RkZKd3dPRkVuQ0VhZVhDWm03NGVwRmxHWjlRM2gtMUFiQjBkQWF4ekJEejdqUjZtTmF5VEh5azh3YkVYRUo1ZWhNcUNBeFNCWkVaVE5ROVMxMzZIX3FGeFNBcm9ZaXhxVlloTFJtYzdKV2NKVktCdnVNcUZoSw?oc=5\" target=\"_blank\">Plus Ultra plantea un ERE extintivo para despedir a toda su plantilla</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">La Razón</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T19:18:46Z",
-    "fuente": "Alertas de Reestructuración",
-    "categoria": "Reestructuracion",
-    "empresa": "Desconocida",
-    "ubicacion": "Nacional"
+    "ubicacion": "MAHLE"
   },
   {
     "titulo": "Plus Ultra plantea un ERE a los sindicatos que podría alcanzar al 40% de su plantilla - Hosteltur",
@@ -462,6 +294,18 @@ const window_leads_data = [
     "impacto": "N/A",
     "riesgos": "N/A",
     "fecha": "2026-11-25T06:27:59Z",
+    "fuente": "Alertas de Reestructuración",
+    "categoria": "Reestructuracion",
+    "empresa": "ERE",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Plus Ultra presentará un ERE para toda la plantilla: «Coged todo lo que podáis» - The Objective",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0xBUy1pdnUtQ0F3eFdZTGZORF96bHZ5SGtBeEZRaVZseWcya1NwNllRS2NzU1pmNHVoY19wZHFmRVJaR0ZZTEFQYnJVdERRekdnR29RaldyU2RiR0hBcGJmRFU2VncycGw5Q085MlU3bHJKaFM3RmpNUk9tYXROZzh5UUhLbnh0S2JhVFJqa9IBlAFBVV95cUxQdDFjVHF3RlJIR1EzOGVnazVPQmlwZmVycUFEd3VmVjB0S3Q3WTIxUGYyYm5IVnZJVmpKbjRFdTVKSXVEUW1QTU1lSjh2cVc2c2l1Tl9nNnl2Wl9pT1VFWkZjdTNJRGNtc2tDVzJvQ0JQZnBjUEdYWVpiZnltU19TZG1NUW92T2dMbVJwYi1aM3FWQmFI?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0xBUy1pdnUtQ0F3eFdZTGZORF96bHZ5SGtBeEZRaVZseWcya1NwNllRS2NzU1pmNHVoY19wZHFmRVJaR0ZZTEFQYnJVdERRekdnR29RaldyU2RiR0hBcGJmRFU2VncycGw5Q085MlU3bHJKaFM3RmpNUk9tYXROZzh5UUhLbnh0S2JhVFJqa9IBlAFBVV95cUxQdDFjVHF3RlJIR1EzOGVnazVPQmlwZmVycUFEd3VmVjB0S3Q3WTIxUGYyYm5IVnZJVmpKbjRFdTVKSXVEUW1QTU1lSjh2cVc2c2l1Tl9nNnl2Wl9pT1VFWkZjdTNJRGNtc2tDVzJvQ0JQZnBjUEdYWVpiZnltU19TZG1NUW92T2dMbVJwYi1aM3FWQmFI?oc=5\" target=\"_blank\">Plus Ultra presentará un ERE para toda la plantilla: «Coged todo lo que podáis»</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Objective</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-11-25T13:01:53Z",
     "fuente": "Alertas de Reestructuración",
     "categoria": "Reestructuracion",
     "empresa": "ERE",
@@ -492,6 +336,18 @@ const window_leads_data = [
     "ubicacion": "Mahle"
   },
   {
+    "titulo": "Plus Ultra ultima el cierre y plantea el despido de toda su plantilla de 659 trabajadores - El Confidencial",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTVCa2F5VVFsV3dnRE5zc2Zhc2tyLUVnU002endhVVhfUDlkdW1uT1dEQ3R6eHN2ZkxValdMX3dheXVDRnA0VGg0X2lBWTlHNVpnQnNmNTV4NEVBTTZ3SFpyOGl1anQ4YTdIRHpKamFvMVdYdGxEbk5CbklBekt0Z1pESWY1ZkFBNzZLNWYyYmNoTkUtVVNBTDVPZmtDcUMw?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTVCa2F5VVFsV3dnRE5zc2Zhc2tyLUVnU002endhVVhfUDlkdW1uT1dEQ3R6eHN2ZkxValdMX3dheXVDRnA0VGg0X2lBWTlHNVpnQnNmNTV4NEVBTTZ3SFpyOGl1anQ4YTdIRHpKamFvMVdYdGxEbk5CbklBekt0Z1pESWY1ZkFBNzZLNWYyYmNoTkUtVVNBTDVPZmtDcUMw?oc=5\" target=\"_blank\">Plus Ultra ultima el cierre y plantea el despido de toda su plantilla de 659 trabajadores</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Confidencial</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-11-27T10:22:00Z",
+    "fuente": "Alertas de Reestructuración",
+    "categoria": "Reestructuracion",
+    "empresa": "Desconocida",
+    "ubicacion": "Nacional"
+  },
+  {
     "titulo": "Plus Ultra: ERE y ERTE para 665 empleados - Radio Intereconomía",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ0ljVWltWFc2R1FTbE5BYXVBbnlBd2ZOWllFS3doNFM5ZkxycnlQR1o0VUNJNW9PVXFiV09paHBQSHBuNlpUb2YzYXNLZ2hQMk5QWkM3bElmaWdRb0Rod3U3ajF1aThaRU9qTnhvaUhuOGhGOUdvMzhhdEJoRGstWlB3alpUNHJKRmx3cHhuWlE1U1djZDM5WFNFUWV5MWPSAaQBQVVfeXFMUENmTlRYQU0zem54VVl6OGJ0NXB1RlZNTlNXamMyaXo0VWpxUVVFdW5kbmx2WUdLSG9PX1dhMVoxMEY0c3pMMEJkSjg5d1JxZkMyMzYzVDd1Z1VvLWZWUUJ1WC1odWVrRW05clFCd1NYWWJvb3Uzd01KZkNuTkFmNGUwc29rc3dURDdpbDkyTXlacU1TcV9mWmdKOW9zQmF1U2RxNVE?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ0ljVWltWFc2R1FTbE5BYXVBbnlBd2ZOWllFS3doNFM5ZkxycnlQR1o0VUNJNW9PVXFiV09paHBQSHBuNlpUb2YzYXNLZ2hQMk5QWkM3bElmaWdRb0Rod3U3ajF1aThaRU9qTnhvaUhuOGhGOUdvMzhhdEJoRGstWlB3alpUNHJKRmx3cHhuWlE1U1djZDM5WFNFUWV5MWPSAaQBQVVfeXFMUENmTlRYQU0zem54VVl6OGJ0NXB1RlZNTlNXamMyaXo0VWpxUVVFdW5kbmx2WUdLSG9PX1dhMVoxMEY0c3pMMEJkSjg5d1JxZkMyMzYzVDd1Z1VvLWZWUUJ1WC1odWVrRW05clFCd1NYWWJvb3Uzd01KZkNuTkFmNGUwc29rc3dURDdpbDkyTXlacU1TcV9mWmdKOW9zQmF1U2RxNVE?oc=5\" target=\"_blank\">Plus Ultra: ERE y ERTE para 665 empleados</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radio Intereconomía</font>",
@@ -502,41 +358,5 @@ const window_leads_data = [
     "categoria": "Reestructuracion",
     "empresa": "ERE",
     "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "La plantilla de Mahle ratifica el preacuerdo de ERE que afectará a 147 trabajadores en Motilla del Palancar - Diario Público",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRndmeEh0T2tleWRVSmZmOXUycmVvbUU5SFJOYk1feDF1WTR6UTZnbHY4bkpqZ3k4b1BTNmdBenlrY29xT1pEZE9nMmh2eC1xOWtWSnFjcmRnUnJNa19CMEpRTkZOWXNlcndLWUxfSmt5elZsYVBEdHRqR3RaWGVIcDZCNHRZY1I4bnh1ekhQTnVlTGtyUks3UzBpRjlSX0JLWEN6U3EtWWZvdk5WWTFQLWp6UHFrTkVqbVhtX0hMbTdpUE1xck5LTXlLalo5SkNlVGRDUzRRQ09naTRwb2fSAeMBQVVfeXFMTjgxcTkxdDc3N0Q2Um1qbE9UYUFoanFsbkU5ckgwa0FJTFRsQnRWZzBoTUhwUzd3bFBfX1hHaEVnU3FyY1VWVEJaSmFVTHNsQ0tsNnRuUDduWnlBNTV4QTZWX3UwTGpEODFRNk5wOGd6Tlh6X0VBbTdSNkpMRlBSeTRXbEVleG1IZnR5X2pxa1REcGJXZEJzTFAwNTBGb21FdTR6ZldvMTA5SVpUUEt2RGpvX3FHaTcyQXRoYWZicE04a2Yzek5vRnMyQmlqV253aFlKNV9zbFB5a3RxUXc3aGt1Vm8?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRndmeEh0T2tleWRVSmZmOXUycmVvbUU5SFJOYk1feDF1WTR6UTZnbHY4bkpqZ3k4b1BTNmdBenlrY29xT1pEZE9nMmh2eC1xOWtWSnFjcmRnUnJNa19CMEpRTkZOWXNlcndLWUxfSmt5elZsYVBEdHRqR3RaWGVIcDZCNHRZY1I4bnh1ekhQTnVlTGtyUks3UzBpRjlSX0JLWEN6U3EtWWZvdk5WWTFQLWp6UHFrTkVqbVhtX0hMbTdpUE1xck5LTXlLalo5SkNlVGRDUzRRQ09naTRwb2fSAeMBQVVfeXFMTjgxcTkxdDc3N0Q2Um1qbE9UYUFoanFsbkU5ckgwa0FJTFRsQnRWZzBoTUhwUzd3bFBfX1hHaEVnU3FyY1VWVEJaSmFVTHNsQ0tsNnRuUDduWnlBNTV4QTZWX3UwTGpEODFRNk5wOGd6Tlh6X0VBbTdSNkpMRlBSeTRXbEVleG1IZnR5X2pxa1REcGJXZEJzTFAwNTBGb21FdTR6ZldvMTA5SVpUUEt2RGpvX3FHaTcyQXRoYWZicE04a2Yzek5vRnMyQmlqV253aFlKNV9zbFB5a3RxUXc3aGt1Vm8?oc=5\" target=\"_blank\">La plantilla de Mahle ratifica el preacuerdo de ERE que afectará a 147 trabajadores en Motilla del Palancar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Público</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-20T20:15:44Z",
-    "fuente": "Alertas de Reestructuración",
-    "categoria": "Reestructuracion",
-    "empresa": "ERE",
-    "ubicacion": "Mahle"
-  },
-  {
-    "titulo": "El concurso de acreedores deja a los trabajadores de Tubos Reunidos sin saber si cobrarán su siguiente nómina - El Salto",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2FCazRXaXhYMGZIUm54Rzl4dE5SZm1SYnZ5X2RNT29XdXpvcy1vbmE0TmpkT3d1Tkg2Mk42c3dnTTZObXlwdUx2OGlaZ3AtVXJ6Sld0b0J0VFZpUldtVGxqdkVXQVhSMlZ6eXZ6ODFNV1RxV2t5RlF1TUZBSm5pYkVhN3FDTzBRNllNdU5FNHcwVHBHb3dZ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2FCazRXaXhYMGZIUm54Rzl4dE5SZm1SYnZ5X2RNT29XdXpvcy1vbmE0TmpkT3d1Tkg2Mk42c3dnTTZObXlwdUx2OGlaZ3AtVXJ6Sld0b0J0VFZpUldtVGxqdkVXQVhSMlZ6eXZ6ODFNV1RxV2t5RlF1TUZBSm5pYkVhN3FDTzBRNllNdU5FNHcwVHBHb3dZ?oc=5\" target=\"_blank\">El concurso de acreedores deja a los trabajadores de Tubos Reunidos sin saber si cobrarán su siguiente nómina</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Salto</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-21T05:03:00Z",
-    "fuente": "Alertas de Reestructuración",
-    "categoria": "Reestructuracion",
-    "empresa": "Tubos Reunidos",
-    "ubicacion": "Salto"
-  },
-  {
-    "titulo": "La plantilla de Mahle acepta el preacuerdo de ERE y desconvoca la huelga - cmmedia.es",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVc0d09HNmhpMlpfUzhCT2JVUU5mVWx5ZWVGb21uMVJmaFBMX0gwdDg3bXpZTjE2bXYwRDdlY1daWmVaVkZuOF9acWNlcENNU2hWTHBmeGV6MWphdEk0MHVXNTlxdTBveEl0NXNjSlhtLTBTZTFDQkZHTXJDTXFyTGFscXhYWlVjNFcyZk1uNVRNVXRwYkdSbndodEJ2eVhpOE1GQU5XWFVlOEZPRE05cWtZX1p2NlU?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVc0d09HNmhpMlpfUzhCT2JVUU5mVWx5ZWVGb21uMVJmaFBMX0gwdDg3bXpZTjE2bXYwRDdlY1daWmVaVkZuOF9acWNlcENNU2hWTHBmeGV6MWphdEk0MHVXNTlxdTBveEl0NXNjSlhtLTBTZTFDQkZHTXJDTXFyTGFscXhYWlVjNFcyZk1uNVRNVXRwYkdSbndodEJ2eVhpOE1GQU5XWFVlOEZPRE05cWtZX1p2NlU?oc=5\" target=\"_blank\">La plantilla de Mahle acepta el preacuerdo de ERE y desconvoca la huelga</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cmmedia.es</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-20T17:41:00Z",
-    "fuente": "Alertas de Reestructuración",
-    "categoria": "Reestructuracion",
-    "empresa": "ERE",
-    "ubicacion": "Mahle"
   }
 ];
