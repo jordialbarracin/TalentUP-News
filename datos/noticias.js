@@ -5,47 +5,23 @@ const window_news_data = [
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T11:02:25Z",
+    "fecha": "2026-12-02T19:06:49Z",
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
     "empresa": "UGT",
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "El Ministerio de Trabajo y el INSST lanzan una campaña para visibilizar los riesgos laborales que no siempre se ven - INSST",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ0F5eVZZaWNRSDJ2SU9UZWtPa3NienpieVRIY3p2d3lnY1VWQnl5SUU1T3BJek1pUjFWMGVfN2Rjd2wzYWJ6VE5ZVUJJSlBzTHViRnNhUlVWSkY4UjYwN3NkOFp2UHR0QnlTVzlsbTVmVE5BX2dpZENMV193MkEySDJQek9UYXRrVGN1bmtfM3V5OWdOT0pMcllnbGdQVUY3SlhRZG1zT1EtY3k0VDZyRGZnaXhnYVF5UWFFSTU1azByQ05zQ1liTk0waERBQkVVQXNzVm1FeTdBT200dWlEY2NqQjRzUTRwTzItZQ?oc=5",
+    "titulo": "Está confirmado por el Estatuto de los Trabajadores: los empleados con un año de antigüedad tienen derecho a 20 horas de formación pagada al año - Expansión",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWWgyMjMwRkdfYTFWa1J5cER2X1BDR0taLUl0ZmN4U3JFVWl4engxcHp2ckpHaEQxVzlFQ3ZsUHIxNmJ4TFhxYWNoSGRwaXJRSHNkcG5PUjFUcEtXWGxYZjJITUNOb1QtY2JwUkdRZ2M3WVNDbE55bDZPVFdkeWVNTGliQVk3Rmp4Qjg1RElJOWhTN0NZSW5EN2t0akNad0V4cmtoNko4WGRGbUtWbk5mejNqYTFTME5TMXNVTHp3Q3Y4WmlqQmttRklmN0luU1NEVnBjYTdlZzVNbFcwUGJQNlk0UVVoNkIzTWcw0gHrAUFVX3lxTE9CR0daeGdfRnFnVzhENWpGNy1fOFVpa0stQ05DaklJNUZKNHBVQzJPaUZvQnVGTjZVcm1INFF5QjJ0QWdJQUl2ZnNzeEdpcDk2RlYwcGVlZWFIMFlYUTMyS3JNQU5qZm92Um1lbGVhbzdmdHNnZ2ZFc1k2cm11LVNHZUxtVnlRQzlmLTJGdS1JYXdERmdqRU9GMHVnRTI3ZEZlVndoZ1dPb193RkJFdkxvQ20yR2pnLUhmUmVOMW9qVlhiQ1dTUTdmYzNSRmhQZ29sWnlLX2dwaXE3Vk9GV1pBMVEyaWZjQUVvc0k?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-11-26T10:46:41Z",
+    "fecha": "2026-12-04T12:19:52Z",
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
     "empresa": "Desconocida",
-    "ubicacion": "Ministerio de Trabajo"
-  },
-  {
-    "titulo": "Los jóvenes trabajan 13 días más al año que antes de la reforma laboral - EL PAÍS",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS0dXeXUyZWQ4dlVEX2xIQl9VOG1DX0VWcklGaXVuVFIzSEZLOEFKNTVRTDF3VGJWcHhSY2RzRHdLS0lRXy1FdXR6MGNiMDFkYjBGWGl3RmhqN1lpUFZ4UFBuQm1lR2FoQ1d1UzMwdUhkbVNJYnJieEVNbzRwVkctX3BldWJ6R2FKanhfemZtYVlmRTBqZjA1QWRKNU5GMUpxOXpGLU8zS19iZUx6SXU0Tmg1ZlFMUdIBygFBVV95cUxQODItSW1wYW9fQlA4czl4anhqdDloY280X2VudmhHdE9jdElqT2lMSzhXUlRqMU1OcldZRHFXZm16YUFob0Jyb09XQndoNzYzLXIzUk51b0M4RWZZN1I2XzJ3QkNSUFBBd1Y4VG52RjlBNnozaGhCYXBBU3A5MTdwSDZEYVpZX09QcXN2MEtSN0hnaldULUpOdWZJa19tTE9wMURPVDkyNmlWTWhFN1ZvREljdnpEeTMyeTNUTEhaRGE1QUVnVkVKWjdR?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T10:29:21Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "PAÍS",
     "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "La reforma laboral que podrían derogar PP y Vox ha logrado reducir del 36% al 15% la temporalidad - El Salto",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRF9CR0YxZnVvYkhYLVlST1dFbXNxblFvOWhCQU5VVEp0a1hBQldZcWQ5bmJDV1A0Q0p5aVFMSGRCcmVkS2hBdHp2bU1ZT29hek9hRVV0SktXZm9ld3hYY3ZLNVdXS1VfNmVYdTN5RHlQVmc2ZzdBc2VXYTdpRC1UVXJuZ3NrVHJjdTlqSmdieU01ZGZ0NkNpR21oZEhLcS1ZUGJR?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T12:13:00Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "PP",
-    "ubicacion": "Salto"
   },
   {
     "titulo": "El Consejo de Estado pone en cuestión la reforma laboral de los MIR - Diario Médico",
@@ -60,18 +36,6 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "La reforma laboral cambia el empleo en España de temporal a fijo: 4,9 millones de nuevos indefinidos y 111 días más cotizados al año - Infobae",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNakhZdVVCaU5iVC1EUl9GZ2RFa1ZMbEd6RU1Ebk1aa28wYXl1akpaWFN4eGNnZ2IwSk8tWVNHeUVhSXhjLUNjcWRLM3hQRnE0MU1TM215Q1QzZm5hekxzTWxkSkRZTkhYYjdEcE5PbXRuYjR6dWVtTjA4UG1iZ29ZZzhETWJCd2VQMnhDMkFSRkctUGE0MnlwUGR0SDVuVTBRY3Jmd1VEY3N2eFB0QWc0UGlRQm05S2h2OXNjbThOeVZNeDQyRHlhd3lKSllwSEJ2Ui1YWmhBajBOalk1SnVHQldyVnBWRjFTZ0lpSnJ6RGpDcnlFN3FaY3p0MEZfSkJQOTZF0gGeAkFVX3lxTFBXRXR4eHQ5ZWJmWUh3UWFCZ3E2b2o5SmI3ZXpLc2RITXpodHdCQ3pLdmlzX013MmJ4U2hnYUc1Y2tIdU1hMzBNN3dJeUl6UmMtd05YT0dWR0VRaGM2V1VRVVNaVG05Rm1GSFJqcFJ1Yk9tNlNnT1lKR2t5dkd3aFBXcDRWUzhULTEydWN6Q3dTRUpYc25XWV9NNWdCTUlJOGNWVVBWRTJwLVF0X01HX3R5Y1h5M3VOTjQ0QS1oUTl2bnZ1ZW9OenliTlhXa1MyQlBreU9TSmVZVzBvUUMwb2lmVlFUZXNMM09IcjljSjNGR1BlUDEwUm5RaGt0RU1xY3JHSnJ6akQ3amlrSnRNMnpFV05xNkthb1huUk1nU3c?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-27T05:44:00Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "Desconocida",
-    "ubicacion": "España"
-  },
-  {
     "titulo": "Díaz reivindica la reforma laboral y avisa a PP y Vox: \"Es de sentido común mantener lo que funciona\" - Europa Press",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbTVpbE80bjdQY0Fsb01WWDRWV29qMERid0JQdWticFdzeEZJS0ZvNVBwWHYxQkQ5NGZnMHk0TXBzVFVUdEpfdmQxVTByMEFucVNaODNRNGNFX1hUQW5oVWZtQkFOUXUxUmVKZ2hjZEc3YnpoRlJPSGVoVlhNTVFhbHphdnZwLVd1Z2l1cGZxQVlZUVNkYmRWa0YwVWdwNkRUYTJrcG15cU5DcGllVjlhX3c5Zk1GUHJqNXUzdlVMYjdLOFNTa2JMMFhVMjJCeDdMS2MtMEw0X0Z4c0tqQ3UwTXNZNGRUcHNjLVE?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
@@ -82,30 +46,6 @@ const window_news_data = [
     "categoria": "Legislación",
     "empresa": "PP",
     "ubicacion": "Europa"
-  },
-  {
-    "titulo": "Está confirmado por el Estatuto de los Trabajadores: si te casas o te registras como pareja de hecho tienes 15 días naturales de permiso retribuido - Expansión",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQ3Z3bjkyUkttampIbktKQkNQbWtCZ1BWbEIxUXJDQ1ptc3JKdXpDTXY0Nm9maDBsMjgweElOWVpKc2otSEY2d1dkWDRIeUlUQmllMDlzSXl5MHFNVmFoclFqMGN3cTluVGs1Q3lKS0NFMzc0ckgtV1lnNV9sYlJTTzQ0SkFHdU0tQ2txeUZwSkdtX2ZLcXhiNjZHRmNfTlEwek40NnA2UnJhNWVLanBpTE1tbkxxTWEwNzhUcEN0SHFsOXU0emdhR2I0YzBMSjRKMlBYeU1zV2N4RGgwcThGOGt0NkZvS3dtVWdrSkpadXJReGdaWEh0ZEhRSEJOaGPSAf8BQVVfeXFMUE1tbXkwSkc3NlFIdUZ2VzkySDVKV3JEOG11dGUxT1VJNmFvWUNSYktiUUVRMnlVWTFhRFM4ZGxvaE5vX3lRZHBpMDhQeFR3VnFZR3oyQWlpa0xBZURScnFEVllTU3VZaVNfLXNvQXVjdjB5Qlc0MDJ0TGNzaXRhTFRvLWVHenA2MjZaWnZZTGpYZzFoc2EtZXNleXJPTHRFQkk4VWphQjQzdWNDeGlEdDRRNGlLQzlFUFJWUE5zVmU1QUlrc2piUmhlVi03NnZqaTVLR3RaTDcxYk1rMzhfcFB2OXNYSDZqbUdHR2pVWDVqenUyNzdFWFNUVkhyNjBn?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-30T12:00:00Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "Desconocida",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Nuevo ciberataque: el Ministerio de Trabajo británico sufre un incidente \"cibernético\" y suspende servicios en línea - LaSexta",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUWFYUERSSTlWU1hjWWZ2akwwZXN3bFhlbDI1LUsyb3A0QUQtOHRoZ3NfT1ZEUWNDN1NlZVgycG5IT3NRVmJWWERoMGpkc0o5RVhxQWFJWnBQVEp5bkxodDYwZmk3amRnTHRlM051dWhoaDYwMFJwQnJiLWdiZU9nR2pIaFQ2NXRFVlR0TFp2V0ZPcVhJRnVhZHdUdjJyand4bkpYcG5KcmhNMkZqSWJKSUpUM3hPZHNrTXVOdEtZeFppRTFFWTQ3eHZuSUdyLXh5dFhISmUxcHh2LVdpejdjZ0ZPNHpBOWxWZXNnRFU1b2t2ZmhKRTMtdFNDRW9pX0kwTnBmR1ZIZ29LZmFYU3QyR1V30gGSAkFVX3lxTE5EM2tDYV9TZkYzRkI0dUZacXEyeE4tSjlGTzdzZnB6VEZXTkZiclBpWGZWRmJtN1NXUGJzYUNaUm9vd2pfQkhjNFhUZjBmMVJPUDVXT3UzSWxoZ1NHaHJSVFI1enlpWFZJd3EwelpMR1l1Y29VRnJrUUZTY1VUMV9rTDllQVpoV3dnNkg3RVp1SW96ODBzVlJLSDR6bm5wZ0loY3RHU0xwQ3pvRm1vRlp5Vms0eFpXS2tTZVBUZGJoZ2pMTGtSanpROGlhZS1HdVRwRlIyUWVOOG1sUGFGUGhJa05DWENjWGJkT0RZTTlnLW5FVE5fSE5RMGMzSFJ2Y1F0Zm5ENjR5eUVRWEpRckdZc3c?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-27T11:43:24Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "Desconocida",
-    "ubicacion": "Ministerio de Trabajo"
   },
   {
     "titulo": "El misterio del 'despido silenciado' tras la reforma laboral: tres claves explican que los ceses se recurran menos aunque estén disparados - El Economista",
@@ -120,12 +60,12 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "La reforma laboral disparó los indefinidos y 840.000 antiguos temporales pasaron a trabajar cuatro meses más al año - elDiario.es",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQclRjSENOZDY4N3JVM1RLV0lXc0ZUbTFYVmFqWmZtV3AtUl9lV1laSDlxM3BDeWxsb1RNWmxJLVNpcUx4WjRLTmtjelk3NGpHSjNhSGtqaW5EaXRKeEs3UERPRl9fSjBzUHJfYk15TWdmUTQzMEtPcWc5NUwzMkZsSWFGQTd3YUo1QzROT1YyYXhHRG04SjdWTnlFQ2hab3kxTm9KMWNRTUNoSlR1R05JSVNKRExPZ2ZzM0VxckxEdEVxS0xZbkpYekVrb1NmMExQbENPUkh3OTZIdWNSTnpr0gHkAUFVX3lxTE5JZll2U0hGN3BDdk1jNjNKTzU5SlQ1SEw4aURJMk1rM25FajRiOFdnNHVlaFY1YlhJVzdMYWl2UXpQSUNiZUFJQllqVlNaNEVYVlFuOWV0RzVsTlBzM3VHNzFhU0ZCcUFMaXpRUTlEZW5jT1hncWZBLUtyRlNDTE9FYWFKTTVnZjFyT0w5emZTSm5zQUFKS1A3djZGQnU4SXBKbXh1akFsZzFGLXdlbnM0cWRKUUdTcXl4RzFGelFjWjF0Rkxfd2ZMaWg1MmlCNVYteHlmV2VTV1Y4M2c5bVR6U1l2Sg?oc=5",
+    "titulo": "Díaz reivindica la reforma laboral: \"Es de sentido común mantener lo que funciona\" - ABC",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUTRRckJfbWpObVEzU250UGIxdDI2MElNVVFZZWRjbTVSS2hZcDNiU0QwUkNrQ2NwZU9TWHRadE04cVcyQ3EwdGNXaFZVM2VvUnZ0MWUzQlB5VmR3eUUxd2ZlVHU3QkNCLUJvNlZ3eFNDemNVMTkySEdLelA0X29sbnBiMC1ERnRRWllxT2dhT3BKWlpVYklOMXZjS3pTWnZ3Z3lhVGFsN2I4Q2PSAasBQVVfeXFMT1E0UXJCX21qTm1RM1NudFBiMXQyNjBJTVVRWWVkY201UktoWXAzYlNEMFJDa0NjcGVPU1h0WnRNOHFXMkNxMHRjV2hWVTNlb1J2dDFlM0JQeVZkd3lFMXdmZVR1N0JDQi1CbzZWd3hTQ3pjVTE5MkhHS3pQNF9vbG5wYjAtREZ0UVpZcU9nYU9wSlpaVWJJTjF2Y0t6U1p2d2d5YVRhbDdiOENj?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-11-26T11:24:23Z",
+    "fecha": "2026-12-02T08:18:43Z",
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
     "empresa": "Desconocida",
@@ -144,16 +84,16 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Díaz reivindica la reforma laboral: \"Es de sentido común mantener lo que funciona\" - ABC",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUTRRckJfbWpObVEzU250UGIxdDI2MElNVVFZZWRjbTVSS2hZcDNiU0QwUkNrQ2NwZU9TWHRadE04cVcyQ3EwdGNXaFZVM2VvUnZ0MWUzQlB5VmR3eUUxd2ZlVHU3QkNCLUJvNlZ3eFNDemNVMTkySEdLelA0X29sbnBiMC1ERnRRWllxT2dhT3BKWlpVYklOMXZjS3pTWnZ3Z3lhVGFsN2I4Q2PSAasBQVVfeXFMT1E0UXJCX21qTm1RM1NudFBiMXQyNjBJTVVRWWVkY201UktoWXAzYlNEMFJDa0NjcGVPU1h0WnRNOHFXMkNxMHRjV2hWVTNlb1J2dDFlM0JQeVZkd3lFMXdmZVR1N0JDQi1CbzZWd3hTQ3pjVTE5MkhHS3pQNF9vbG5wYjAtREZ0UVpZcU9nYU9wSlpaVWJJTjF2Y0t6U1p2d2d5YVRhbDdiOENj?oc=5",
+    "titulo": "Abascal no ha exigido una vicepresidencia y el Ministerio de Trabajo para apoyar la investidura de Feijóo - Infoveritas",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT1J2Z0FsR2tQR0RBNndDOXBHN3ZTbjBpb2FqaEJPVDBfR2hYaGRuZ3pmVExReVNIUGFDa0NORmljSVhoekhKVVpZUEg2TGoxdk9DUzhmeG9SRDlZd0tFN0VTX1JFNTBGaVNrWGpOZ19VLXNRWVpHX3pLS1Y2OVUwbnR0X0FYRnQ0U29wbi1rTzFhYk5rYnM4NkFwbkN0ZFZSWlQwRTNkbTNGY1dNZ0J0WUFoR3Itdk1yMWc?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T08:18:43Z",
+    "fecha": "2026-12-02T12:57:57Z",
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
     "empresa": "Desconocida",
-    "ubicacion": "Nacional"
+    "ubicacion": "Ministerio de Trabajo"
   },
   {
     "titulo": "Díaz defiende la reforma laboral y advierte a PP y Vox: \"sentido común mantener lo que funciona\" - Diario en Positivo",
@@ -165,6 +105,30 @@ const window_news_data = [
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
     "empresa": "PP",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "¿Derogará Feijóo la reforma laboral? Lo que propone el PP - El Constitucional",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbW40ZVBkNEtFQnpJOHRUZzVSWkhlQzlMZGVXZUhITkNyNVlUcS10ck45WkNrTzNlVE5VbjBVYUVycHFXOGtpTnlJclNhRkRUVmJZNkJ0U0UyMWpoNVo0Mks5ZVpzSk1aVmMtQi1ObmNEelh1TDlFakZGRi1hUHVqUmd6bUZnSmdueVNCY0xWdFZaNG5HMkd5b1NxVDFiS0lYa1ozZkdfUGhNN0tiMXhWRTFfNk50U0lrMmhOV1cwU1FOR3dEcjFzZDdvNE90b1E?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-04T11:15:45Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "PP",
+    "ubicacion": "El Constitucional"
+  },
+  {
+    "titulo": "Oficial: el Estatuto de los Trabajadores lo aplica y multará con hasta 7.500 euros a los jefes que envíen mensajes a sus empleados durante su descanso vacacional - Mundo Deportivo",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOalZXdXM4c1JIZWpRZi1xZVpWYjlpbkhfRHpBNVhBRWlIQU1LSFpfR0lYd3NoN01xZlF5ZkdZRUEzR0daZml2SEQ4c1gtcHZJcjF5MEpUS3YzZmFRRzRZWkJfX2FiS0dHb0lNQ0RhTWhkU3BQRGhad0RTU0ljcUFxTVlsTExPNVFvWUM1X3JTQ2tDV0NlVEJrVFNJdzFsTkZESmwwVFl2RzN5dHFXbk51eXVjZTFKZlNhT1FfblJtbjV0M2dFcEIyaU0xdHhWY1Z2NUtPWEdpemwxWDhuSUpxM0IxRWstNUtEVXFjajhWNFVtdDdIWHRtdUw0TzBrQzJPYllOTkZySXIzVW_SAZgCQVVfeXFMTmhQT2FlS2JtQmc0QUoyU1BVdjgtMU9IaFNUZVpFb2VBR1NRb2lFUXhva0V3SzU5X0V5QlJLQWtwV3Nzcjd6U2lnRHI4RDB0QTBFZXBJak1QWHlsclpjR1NVd0h0SjliOGVDTTFXZGFPWDNsOEJMQW1jelZNajhtMEYtbEl1S0xjaFRzYVZHOVJCVU40SXNNT2VXLTQ0bkpYbFFrbVBTMk9DMFUzcGJsa2FJSlY5dGtKaVlIeFZxcjA4WFBCTHBJYWFmM2JhS0ZSOGg0MG1CaEU5TzBBRVVIZWgwZEhwWnQwMEpVR2tFQkRTQlBFc3NxSi1lYklnREoxMWI0eHBkREF6eUU0TGlsRUVRY3R3S2NvTg?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-01T11:16:22Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "Mundo Deportivo",
     "ubicacion": "Nacional"
   },
   {
@@ -180,18 +144,6 @@ const window_news_data = [
     "ubicacion": "La ley"
   },
   {
-    "titulo": "Está confirmado por el Estatuto de los Trabajadores: los empleados tienen derecho a 4 días al año de permiso retribuido por fuerza mayor familiar - Expansión",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX0Q1LW5ZTFQyYWZjZFQ5bllPZjV3WVFjRVBQVFpfRDNGSUpXb0N1ZmsteWQzRWtMTFlDUGZJdkFEMWcwZE9kaE1fdmFjMFFpTkVtOWJNb09GU2xRNW9CYjFQUkRYeFhxTUNBZkxwaE4yWWZqcUNKWTNISk5QbEhYamF5WjE4c2g3UUtFRTdhSTB0SVFsY3JodWppZXFkNkI1QXhuWW9nQUVsR1gwNTNsQ1MzNFYtTmNpTWJ4b1N4TE11MFJhWExDVDlmX3N4bDdndjBRR05yQVI4R3ZhVGpySkhsNGVrVEdwR2JQcTNhVHl1c2_SAfMBQVVfeXFMUG90ODV3Y0JvUC1iVUNhaF9TRnBQMHQ0VFdtUmFoZmtISnVSNmxLdnplVXAzSEJKUjFoSXVwcEJTQm9Tak1qWE9waGhWZGxhTDN2MjlUc1pOcnRSOVBDVmNQX2hYZlpWWTNzbTRKWWJZSERNMmpsRTJELUxjdzBlYno0aWFVYlJCb2JJWkpqcmpqd3Fib0QzTm1aX1ZVQUN3ZmE1aFR1OHh0Nkc2bzE2S2w3QTJQWkVCZjZ0MUtSVFlmT0E4azRIZ0xsdUUzLV9vRm1DUW43akxNN1JnZEZNd3hXN2lXZVd0c25YamtIck5VNFpN?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-02T10:58:19Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "Desconocida",
-    "ubicacion": "Nacional"
-  },
-  {
     "titulo": "CCOO advierte a PP y Vox sobre la reforma laboral: \"No podemos retroceder\" - Córdoba Buenas Noticias",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUjVZMEpRWDJ1cFZ3TGhPTzJGNkJMOHUxTW5wbEtHNjVpbkhuVHJ3OGduQjFJanpGZ0s0dmFfZE5BazRQYUt2V3FLbGxCRUFrT0hDY1JGdGFWV3gxS1FYak96N0NoZ3I5a1NfLUF2cUliUU1uaElCTTBwMWYyU0plcXVuTFpHTXg0T3l5UU1DRGU5QVFSNUpFVDItajdCS0NvNzZKM3hjY0Y5RzhoSlBvYmV5VHB5TnVCMzFYSHNaNTdYc2ZuYTJ5QVVWMTR5d2VOVEJsaFpzX2xvODBzRjB5UXZCd0XSAeoBQVVfeXFMT29FbHNtZkFOa2gtUWN2amg1T3dJNlhpTE5TTnR5aUZBVTgwdzc3ZmFqbER5c09WdTFqV1FlckdkOUpGaHVJQlVkQ3FxSnU2T1BtSjVCeVoxWUg1bVZ5LTFIS2djVkxZN2M2Sy1TNTNFa25rYXNZUjRXWk81NmJpeTJYTUFmdzlETEx0Mzk1SV8yUEVnRGY5b09TS0xzai1wSU5reGpSMjhLYXpPZGRqaElWQS1kTHgtcm9yUTVOOUZPU0t0Ty1NdVZDblJzZXFoc0c4Mnd2a0o1dDU2anNOalBzTzhHdnBwNFlR?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
@@ -204,51 +156,27 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Obligación De Domicilio Electrónico Ante El Ministerio De Trabajo (MTSS) - Legal 500",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY29XVTBrRFJiT0haZUUycUtXeW5wLVZVMU4wMlpxRTVXNjl5cW50QU15c09ETW5mSlpuUGZTU05OYTdKQ3ZSNWs3Q3V2UVgzWkNPemNkRGxUMVdTRDQwTVZDVDZDS2xrZ3c1Nk0xaE5DRFYtb2puOWI3b3hqd0tEN0JaaFI5aGpmRGlheFRkWTFFSktjZ3lGcHlsdVQzWjZFYWlrMjZSRGRwRGVBWUVTaFZMSG0xQ3NrVUhHS3F0ZVBwQVhaQURPZGlySU0yR2NuX1NlaGFBZ0dwdzdr?oc=5",
+    "titulo": "Está confirmado por el Estatuto de los Trabajadores: los empleados tienen derecho a 4 días al año de permiso retribuido por fuerza mayor familiar - Expansión",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX0Q1LW5ZTFQyYWZjZFQ5bllPZjV3WVFjRVBQVFpfRDNGSUpXb0N1ZmsteWQzRWtMTFlDUGZJdkFEMWcwZE9kaE1fdmFjMFFpTkVtOWJNb09GU2xRNW9CYjFQUkRYeFhxTUNBZkxwaE4yWWZqcUNKWTNISk5QbEhYamF5WjE4c2g3UUtFRTdhSTB0SVFsY3JodWppZXFkNkI1QXhuWW9nQUVsR1gwNTNsQ1MzNFYtTmNpTWJ4b1N4TE11MFJhWExDVDlmX3N4bDdndjBRR05yQVI4R3ZhVGpySkhsNGVrVEdwR2JQcTNhVHl1c2_SAfMBQVVfeXFMUG90ODV3Y0JvUC1iVUNhaF9TRnBQMHQ0VFdtUmFoZmtISnVSNmxLdnplVXAzSEJKUjFoSXVwcEJTQm9Tak1qWE9waGhWZGxhTDN2MjlUc1pOcnRSOVBDVmNQX2hYZlpWWTNzbTRKWWJZSERNMmpsRTJELUxjdzBlYno0aWFVYlJCb2JJWkpqcmpqd3Fib0QzTm1aX1ZVQUN3ZmE1aFR1OHh0Nkc2bzE2S2w3QTJQWkVCZjZ0MUtSVFlmT0E4azRIZ0xsdUUzLV9vRm1DUW43akxNN1JnZEZNd3hXN2lXZVd0c25YamtIck5VNFpN?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-01T23:29:27Z",
+    "fecha": "2026-12-02T10:58:19Z",
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
     "empresa": "Desconocida",
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Cambios en el Estatuto de los Trabajadores: nuevas garantías para empleados y obligaciones para las empresas - Cuenca News",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOLWdFcDNFWEkxOE1kbDdTRk1fbWtUVXVMNWc0S1plTC1LbHAtcEtZbXp6RS14cFFPUnNFRWhHY29WYmFiVmJNSjJlZmMwRWk5R05obThUbHZkV2FVYXhXQWdwSFdmNFk5QmRObVluZUlIUXZVOXozaENyaVNXRzl5WmdPZVhKbUdIR0pwSkFPOW50eXRneHdBOHVvdEdTSFRULVlsamtQNE9meFZ0LXF1VnpRVkxFblJ5cHZWRU9IYm9WM0tsWEF1VlpPX0dRenpqbV9OSzI5RWR4N3ZUbDhEMTJrcDV3Y0cwWjhucHRkUjB0RHRYMnc?oc=5",
+    "titulo": "Está confirmado por el Estatuto de los Trabajadores: si te casas o te registras como pareja de hecho tienes 15 días naturales de permiso retribuido - Expansión",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQ3Z3bjkyUkttampIbktKQkNQbWtCZ1BWbEIxUXJDQ1ptc3JKdXpDTXY0Nm9maDBsMjgweElOWVpKc2otSEY2d1dkWDRIeUlUQmllMDlzSXl5MHFNVmFoclFqMGN3cTluVGs1Q3lKS0NFMzc0ckgtV1lnNV9sYlJTTzQ0SkFHdU0tQ2txeUZwSkdtX2ZLcXhiNjZHRmNfTlEwek40NnA2UnJhNWVLanBpTE1tbkxxTWEwNzhUcEN0SHFsOXU0emdhR2I0YzBMSjRKMlBYeU1zV2N4RGgwcThGOGt0NkZvS3dtVWdrSkpadXJReGdaWEh0ZEhRSEJOaGPSAf8BQVVfeXFMUE1tbXkwSkc3NlFIdUZ2VzkySDVKV3JEOG11dGUxT1VJNmFvWUNSYktiUUVRMnlVWTFhRFM4ZGxvaE5vX3lRZHBpMDhQeFR3VnFZR3oyQWlpa0xBZURScnFEVllTU3VZaVNfLXNvQXVjdjB5Qlc0MDJ0TGNzaXRhTFRvLWVHenA2MjZaWnZZTGpYZzFoc2EtZXNleXJPTHRFQkk4VWphQjQzdWNDeGlEdDRRNGlLQzlFUFJWUE5zVmU1QUlrc2piUmhlVi03NnZqaTVLR3RaTDcxYk1rMzhfcFB2OXNYSDZqbUdHR2pVWDVqenUyNzdFWFNUVkhyNjBn?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-01T09:53:00Z",
+    "fecha": "2026-11-30T12:00:00Z",
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
     "empresa": "Desconocida",
-    "ubicacion": "News"
-  },
-  {
-    "titulo": "Reino Unido confirma un ciberataque contra el Ministerio de Trabajo y Pensiones - Noticias de Gipuzkoa",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZk84ZnFsYzc5VlE2VWZMdl9Bc1g4UzFPRU1TdjdmcTA4Q0lnZ2tYNGRvNGZKazBaR2p1UmhQd3VlMFBjbjhKY3U0ZmxHSzdkZHRfYmotcWw5UGtuTTVXejdwbGFoWldXRW02R2xBY2tlZlBNMDhnSlBGV3dDQ1p5aktxRGJVTnptZE11cnRIQ3hRTHVXUXpsaHhjbFMzeHpxYV93WmU5SE5QREZub2fSAbMBQVVfeXFMUDRmSDhhWmNZcTQySTQ4U1lhdEJaOGJKNnVhUGpoSXlkSEVHUWNXcWxjQ2RDdUM1TkRBSkNDcDhlY0QxUVlDZlEzbWR5c0d4YzNrUW1FTVlrQ1NrQ2VGSHpYcV9xMDJGWWNWWXRXUmEteFR4cGpsMm5RWVhubm1sdnVlSzdlejVWSmpYZWoybDg3RTZBUnZidVFjVHRtcF9xODBhU1hDNm12aEE0QXpxV1F5c1E?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-28T17:24:56Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "Desconocida",
-    "ubicacion": "Reino Unido"
-  },
-  {
-    "titulo": "CCOO y UGT alertan del riesgo para las pensiones, los salarios y la reforma laboral ante un gobierno de PP y Vox - Fibwi Diario",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU2s0ZmNOclZoQ0NfMUZLd1dUcjZINjhVMFdQaUl2dWRvTUx6MmtpeE9ROWpjS3R2dkRjWEdiYkdqN3lyNm54T2gySV9tOTBLaEpMdVUyUmNMTTV0SWRoQkM0ekNTNU9KempCVTktMlBNcUZoX3loaGdkR0FEUWZyc0hxaVFjTjRyOWphaWxwbmlLTlB3ZFFFb1l6amNNc3RCb096cWYyUVVpRE5KS1o3ZkdEclVvcXpTMnlnVGtGdEtIUE1KbEQ3N21rbDYwWk16eXRr0gHYAUFVX3lxTE92TjNsN2JTc0NWV1RKakpxbEFhRXRDTEFMdDVwcXNENGxVTmdGbFhDVWgwaG9lNkRzNUlDOWpIeFVZVTI1Q2wwVnBVS3gxcXRKTGRhMFA4X0x0eTZlWEl2UTBDbUJyLVhYb01tWWRpY0l1dkpjWVFPVXZRME9wRXR3TGVudFl4MHBVQkFFazlwc09pYjhFdnd0c3dZSHcxTWtiTlQ5c01WX3lTc1ZGM1dRc2tCeVpXenFKOXhRdXpaRkxpQ2pkb1RZaWdsMUtIb0YyRGpWdDVCYw?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-30T20:01:04Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "CCOO",
     "ubicacion": "Nacional"
   },
   {
@@ -264,39 +192,15 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "El Gobierno británico confirma un ataque informático contra el Ministerio de Trabajo y Pensiones - Europa Press",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ05mOVptQ1V0bTRKcEp3c1ZzWWpWRDctSnZRZEpjTnczQzV4VDRHeGN0ZWpqR1M1TUpBWGN1TjZPdEdvUnVEQnVTY0VPckZhWjdpb3g3b0RNUnBvQXZqYkVaa1NjT3oxVFd4VFhES1FYb1Fralgtc2VVZXRLeTdCbUFZOVJwOWcyRHFCbjA0ZGJxN2NjWExla29yVkN0X2ZmQndMeFFvbHBzN0RZS2dlblBDRjU5bGd3VjZSYm0zVUVWcExLMTgtZlFWRm5BUkVhU3lOZC1hZkJQaTRXTmxpYlpUNkZOZw?oc=5",
+    "titulo": "CCOO y UGT alertan del riesgo para las pensiones, los salarios y la reforma laboral ante un gobierno de PP y Vox - Fibwi Diario",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU2s0ZmNOclZoQ0NfMUZLd1dUcjZINjhVMFdQaUl2dWRvTUx6MmtpeE9ROWpjS3R2dkRjWEdiYkdqN3lyNm54T2gySV9tOTBLaEpMdVUyUmNMTTV0SWRoQkM0ekNTNU9KempCVTktMlBNcUZoX3loaGdkR0FEUWZyc0hxaVFjTjRyOWphaWxwbmlLTlB3ZFFFb1l6amNNc3RCb096cWYyUVVpRE5KS1o3ZkdEclVvcXpTMnlnVGtGdEtIUE1KbEQ3N21rbDYwWk16eXRr0gHYAUFVX3lxTE92TjNsN2JTc0NWV1RKakpxbEFhRXRDTEFMdDVwcXNENGxVTmdGbFhDVWgwaG9lNkRzNUlDOWpIeFVZVTI1Q2wwVnBVS3gxcXRKTGRhMFA4X0x0eTZlWEl2UTBDbUJyLVhYb01tWWRpY0l1dkpjWVFPVXZRME9wRXR3TGVudFl4MHBVQkFFazlwc09pYjhFdnd0c3dZSHcxTWtiTlQ5c01WX3lTc1ZGM1dRc2tCeVpXenFKOXhRdXpaRkxpQ2pkb1RZaWdsMUtIb0YyRGpWdDVCYw?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-11-28T17:12:14Z",
+    "fecha": "2026-11-30T20:01:04Z",
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
-    "empresa": "Desconocida",
-    "ubicacion": "Gobierno"
-  },
-  {
-    "titulo": "Oficial: el Estatuto de los Trabajadores lo aplica y multará con hasta 7.500 euros a los jefes que envíen mensajes a sus empleados durante su descanso vacacional - Mundo Deportivo",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOalZXdXM4c1JIZWpRZi1xZVpWYjlpbkhfRHpBNVhBRWlIQU1LSFpfR0lYd3NoN01xZlF5ZkdZRUEzR0daZml2SEQ4c1gtcHZJcjF5MEpUS3YzZmFRRzRZWkJfX2FiS0dHb0lNQ0RhTWhkU3BQRGhad0RTU0ljcUFxTVlsTExPNVFvWUM1X3JTQ2tDV0NlVEJrVFNJdzFsTkZESmwwVFl2RzN5dHFXbk51eXVjZTFKZlNhT1FfblJtbjV0M2dFcEIyaU0xdHhWY1Z2NUtPWEdpemwxWDhuSUpxM0IxRWstNUtEVXFjajhWNFVtdDdIWHRtdUw0TzBrQzJPYllOTkZySXIzVW_SAZgCQVVfeXFMTmhQT2FlS2JtQmc0QUoyU1BVdjgtMU9IaFNUZVpFb2VBR1NRb2lFUXhva0V3SzU5X0V5QlJLQWtwV3Nzcjd6U2lnRHI4RDB0QTBFZXBJak1QWHlsclpjR1NVd0h0SjliOGVDTTFXZGFPWDNsOEJMQW1jelZNajhtMEYtbEl1S0xjaFRzYVZHOVJCVU40SXNNT2VXLTQ0bkpYbFFrbVBTMk9DMFUzcGJsa2FJSlY5dGtKaVlIeFZxcjA4WFBCTHBJYWFmM2JhS0ZSOGg0MG1CaEU5TzBBRVVIZWgwZEhwWnQwMEpVR2tFQkRTQlBFc3NxSi1lYklnREoxMWI0eHBkREF6eUU0TGlsRUVRY3R3S2NvTg?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-01T11:16:22Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "Mundo Deportivo",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Casi un 40 % de los nuevos indefinidos ha dejado de serlo dos años después - La Voz de Galicia",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTlp2TU5icnpLejZrcTR6WjJIVnh0QWJjSThGNjQzZlJfaldINE9KSWJWMnZpTUZQcGdsaGtObXFnVXo4aFg2YkJ5ckx4T2pWeThQb2I2RXUxc3BsbVpoN29pc2xqUlk4ZjQwdks5RndPS2QyeURiall3UWZhNHk4a05hcTRLb2FocWR6OWc2Yl8wRE05eDQzWTVlU3FrOGRENUFkcDZEOGprb2VjbV9Vd0FzYWlkVVgtdDV1V1hlNl9IT2h4eUZsbnpERnNWVk9URlHSAe4BQVVfeXFMTlVIaWxmU0ljZ3N4Nk1SWlVJUk5FZFN4U3NwTWVJbHBzcmZwbzA2QUQwQlJLNVZ6TGltRmd2NXFtYmN2a2pfWXN5MGZRaTBzS1NiZDc4bW9oREw1M1FHYmZSeUprVlljZk5CNEtfNDA1U2hzekdlN2tjekN1dkpQZGVtc1FhVXY5OVhxV3lZYlNtRlVpWWlqZmN2b3hweldYVHA5eVhKY0xLZ2RUNTV6REJ0UW9lRTBQcXFDS2RUay1XUV9WUEFsRzB4VUJNRTNCT2ZTeExBTE1yV2diQkYxal9QWVdmTWc2UnRBWkNndw?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T13:21:56Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "Voz de Galicia",
+    "empresa": "CCOO",
     "ubicacion": "Nacional"
   },
   {
@@ -312,39 +216,27 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Díaz defiende la reforma laboral y advierte a PP y Vox de que es de sentido común mantener lo que funciona - Demócrata",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWlN6c0MyMGxxeWtaXzVVdHozbmdyTjZubVB1WDNWTlJlVlVydmh0WjcyeUdRbE1EaE9WeXUzTkozTVVTWHRzUXlHNndSaGh0TTc2aTBISUZ5cGkzclFYT0xzV3ZSYTFMUnBDajZGVmJJWU03UDFXUndJY3dweVlyX2pHcGY1elVCODl4elJkS0JOZm1UUjBPUFVMNWRwOGY3Q1JvVjFDNkliTmw1a0VXTjAyYXlkbkVRMGppQ1E5cXJHcU9QX3hTVW5sQ2JiaEVqdWx3YzVBYjLSAd4BQVVfeXFMUGloWG83dEZUckJkMThFakhsV1hKNXcyYUZPUFVmemZUUGE0SXg4MkZWR25DeHNJcEJ4SFJhd3A5ckJRYkdCZTlHeXI3WGlidU41dWFaZTAyYjhwN2pxVmU3bzRVSkRhdnRKRzNFejBhNlM0WjZwNENYM2hzNjIxcElCOE8zc1JMYTVhVFdiajFHNjlmdXdfYUM3YWhxZUc0ZFFhYnl4RWt5b0kwUURRaEhtX2ZZanJTS0tieFU5OTN5T194YTZEdjVKSDktVlR5T2dzbUxIWG9jcUtlelZ3?oc=5",
+    "titulo": "Los trabajadores temporales ya pueden pedir un contrato indefinido en las vacantes de su empresa, pero el Estatuto de los Trabajadores solo la obliga a contestarles por escrito y con sus motivos en un mes - Noticias Trabajo",
+    "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPb09hUTNpVkk3QS1vd24tZS1WeWxZZ0VaejNqR18yM09pc04tdVluMkEzZVZQbUlOZzlRVXJwdWgyTWVJYUJEOUtrRU9SeDdfUV96X0NrRWMyVm12Z19QWC1EMnpSVGFyV1lYeXRFczlSQWg5Y1BhenM2Y3RpN0ZIVDhPdFNYZHhHYWtYXzVHOFVTeFM1NTQxNEJoQWdvWkRDbzd4QWd3c0FqclMxbHlsdUI3V2tiSmVhU0w4UUdobmZ4YVltVWdLNVE5UEJSWTBkbndEN2dSN1VZT1dHNXZSNWUwWjdLcVBJZ1Zaek56SDFRcG8tcU80WnlXbHZqWGpjUzlTNmRBWWQ1eEhTeXk4UDJkb1B1VVh4SXRybUdZOWxGVHBsNUp6MjNCNV9vZGdBU29tS29aR25RREZ5RUY0ejA0NG9seFN1bGxFMFlTQ3FsUVRscEV0eTZ2amZqYTE0ODNEaEtRN2VjX01wUFVPRHhUdXpUZ1VuZWfSAf8CQVVfeXFMTW1QbHphRzNqdm1uaUdGLVFDV21PX29qV2NpcTFYcGUzM3ExbVJVTmpmWnFTM2JvNGFVWDJTcmRWZWpjNFNMZW0wT3hrY0tnMEpSeHJPT3FYSVBOUU1rS3g4cEx6ckJjVllfWm10MUJwY1R2SERnY1dYbGNnVzVPb3I5Mkp5MEFuT3hJaFNjODNhblhINzQxSW9DQXA2N1kxcVFYaEVZN0RORklhQjltaURrN3VkekF0TUdnWGNwLTA4b203cUpaUmNrUmlFVnV3LWxvU2JPelpTMWNIUU5iZTdRa2V3SE9tRkQ1eU1HLUlDaW1JdXRabEUxeF9wZTlFNU96ZjJ3czY0QVdqYk1jSGJxSVpod190Tkk2ZjZvT3hZWjVJUHFYQXVFMmNzQ21kZmVud2tHVkNSRGlBd0ZnSmtOQmphVm9wdElpd0xkeWJFa2dFMTh5TXZNTnRpRGZsekZXbjNTSG5tYTFUSVpPZEJrN21LV3RvcWhyNnBCNVU?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T08:03:40Z",
-    "fuente": "Novedades Legales (España)",
-    "categoria": "Legislación",
-    "empresa": "PP",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Abascal no ha exigido una vicepresidencia y el Ministerio de Trabajo para apoyar la investidura de Feijóo - Infoveritas",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT1J2Z0FsR2tQR0RBNndDOXBHN3ZTbjBpb2FqaEJPVDBfR2hYaGRuZ3pmVExReVNIUGFDa0NORmljSVhoekhKVVpZUEg2TGoxdk9DUzhmeG9SRDlZd0tFN0VTX1JFNTBGaVNrWGpOZ19VLXNRWVpHX3pLS1Y2OVUwbnR0X0FYRnQ0U29wbi1rTzFhYk5rYnM4NkFwbkN0ZFZSWlQwRTNkbTNGY1dNZ0J0WUFoR3Itdk1yMWc?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-02T12:57:57Z",
+    "fecha": "2026-12-03T12:31:09Z",
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
     "empresa": "Desconocida",
-    "ubicacion": "Ministerio de Trabajo"
+    "ubicacion": "Nacional"
   },
   {
-    "titulo": "El Consejo de Estado advierte de que la reforma laboral de los MIR podría ser ilegal - La Razón",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZW9vTGRySUJoZkRhMGtSb3kwZC1FSXpWOGNDbkQ1QlR3ZXdnM1BQYmFOajJqTDUtZTdNQVNNVURmLURZTVRhSGR4UXRHMnBiWERibi1OYUptQTRsZW5MVERlT2NzWE5iNVlqcmFNdnBFVzROTE4xZzliZ01USDNxeW1xb1ZiQk0wU3gxLUNHUnF3b21VMUFwNzlMeG1RUnptNFZKU3N1MjhLU1lLSzJXZkg5TTVyTGc4S2Y0VVFhR0VoWEQ5ZG5wa2tGNndYd2J5NDZaaXh5U292MmlkQThqdUlQTXfSAeQBQVVfeXFMUGVvb0xkcklCaGZEYTBrUm95MGQtRUl6VjhjQ25ENUJUd2V3ZzNQUGJhTmoyakw1LWU3TUFTTVVEZi1EWU1UYUhkeFF0RzJwYlhEYm4tTmFKbUE0bGVuTFREZU9jc1hOYjVZanJhTXZwRVc0TkxOMWc5YmdNVEgzcXltcW9WYkJNMFN4MS1DR1Jxd29tVTFBcDc5THhtUVJ6bTRWSlNzdTI4S1NZS0syV2ZIOU01ckxnOEtmNFVRYUdFaFhEOWRucGtrRjZ3WHdieTQ2Wml4eVNvdjJpZEE4anVJUE13?oc=5",
+    "titulo": "Pepe Álvarez (UGT), ante un Gobierno de PP y Vox: “Nos preocupa todo”, desde la reforma laboral hasta las pensiones - Noticias Trabajo",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWF9QUjRVSlBUTE1BNVNkbzRwM1VNZkpWUF9jVzVXLXE3RzB2X0hmOGkwTzc4bjZjbUdJZVNJU01XZS0tZ1JSMHR3eTEtRlBXRmFPSFYxSTA2VHg0UDZyUGRucm84NWNJQTlhaVktMWowNnMwbDVsMUNmQ25HSUtyc1REaEw4X3phTHlMSlM5cU5QaVVuM25NdFpPN1pLYkFPVzdrYlpsSG42YnF0ZWlXRWVUYlVERTFLWXQwWTNlT1hMRUxKUFdFZmpZcE5YSi1IbFRCUGc0UUJub1VSZUFjSdIB5gFBVV95cUxOU2tmdEE2UTg5QVh5UklnU2pYdzN3U2Qxc3pZeUxZbThuc3lQdTNOZ2d2bGFrajBOWlBOYk5UN0djeFgzT2VPTTRDS2M3a3FJVWNBcFAta0wxQ3JXTHpoSEFONkg3ZnNXNzJreGN0LU9lZ1J5OTJfSGFQNWVOZFR2eHh0bmZNbEwzWTBGSjVTeU51c2lzeVM3czJ2eXNVUEdTVkNVY192RC1Hc09MZmtWdmVPZ205b2tXLTUyNnpob2lnTHNXaXhYcmZfcW5iUF9BQkpQNWxBUFA2c3QxckV5YWp4dXByQQ?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T11:11:57Z",
+    "fecha": "2026-11-30T12:05:39Z",
     "fuente": "Novedades Legales (España)",
     "categoria": "Legislación",
-    "empresa": "Consejo de Estado",
+    "empresa": "UGT",
     "ubicacion": "Nacional"
   },
   {
@@ -360,14 +252,110 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Amalia Santallusia, nueva directora de Recursos Humanos de Grupo Dia - DIA Corporate",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzJMQXlLVlJpQ2tnR09UcGlndWRRemIxZzRubE9kOEJzYkh0ejQ1Y1EwTkRWRTBVZXlxUkNqbFZOSk9uTXQ3c01WTXYyVjZ2RmE2RXVZRFR2NHo0WVZudEptS3E1LVRlZmhGUWxmWFJ2SFROTGdQc0ZFejhPblk4ci16LU9HN0o3?oc=5",
+    "titulo": "Díaz defiende la reforma laboral y advierte a PP y Vox de que es de sentido común mantener lo que funciona - Demócrata",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWlN6c0MyMGxxeWtaXzVVdHozbmdyTjZubVB1WDNWTlJlVlVydmh0WjcyeUdRbE1EaE9WeXUzTkozTVVTWHRzUXlHNndSaGh0TTc2aTBISUZ5cGkzclFYT0xzV3ZSYTFMUnBDajZGVmJJWU03UDFXUndJY3dweVlyX2pHcGY1elVCODl4elJkS0JOZm1UUjBPUFVMNWRwOGY3Q1JvVjFDNkliTmw1a0VXTjAyYXlkbkVRMGppQ1E5cXJHcU9QX3hTVW5sQ2JiaEVqdWx3YzVBYjLSAd4BQVVfeXFMUGloWG83dEZUckJkMThFakhsV1hKNXcyYUZPUFVmemZUUGE0SXg4MkZWR25DeHNJcEJ4SFJhd3A5ckJRYkdCZTlHeXI3WGlidU41dWFaZTAyYjhwN2pxVmU3bzRVSkRhdnRKRzNFejBhNlM0WjZwNENYM2hzNjIxcElCOE8zc1JMYTVhVFdiajFHNjlmdXdfYUM3YWhxZUc0ZFFhYnl4RWt5b0kwUURRaEhtX2ZZanJTS0tieFU5OTN5T194YTZEdjVKSDktVlR5T2dzbUxIWG9jcUtlelZ3?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-11-26T08:00:00Z",
-    "fuente": "Panorama Nacional RRHH",
-    "categoria": "Mercado",
+    "fecha": "2026-12-02T08:03:40Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "PP",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "El Consejo de Estado advierte de que la reforma laboral de los MIR podría ser ilegal - La Razón",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZW9vTGRySUJoZkRhMGtSb3kwZC1FSXpWOGNDbkQ1QlR3ZXdnM1BQYmFOajJqTDUtZTdNQVNNVURmLURZTVRhSGR4UXRHMnBiWERibi1OYUptQTRsZW5MVERlT2NzWE5iNVlqcmFNdnBFVzROTE4xZzliZ01USDNxeW1xb1ZiQk0wU3gxLUNHUnF3b21VMUFwNzlMeG1RUnptNFZKU3N1MjhLU1lLSzJXZkg5TTVyTGc4S2Y0VVFhR0VoWEQ5ZG5wa2tGNndYd2J5NDZaaXh5U292MmlkQThqdUlQTXfSAeQBQVVfeXFMUGVvb0xkcklCaGZEYTBrUm95MGQtRUl6VjhjQ25ENUJUd2V3ZzNQUGJhTmoyakw1LWU3TUFTTVVEZi1EWU1UYUhkeFF0RzJwYlhEYm4tTmFKbUE0bGVuTFREZU9jc1hOYjVZanJhTXZwRVc0TkxOMWc5YmdNVEgzcXltcW9WYkJNMFN4MS1DR1Jxd29tVTFBcDc5THhtUVJ6bTRWSlNzdTI4S1NZS0syV2ZIOU01ckxnOEtmNFVRYUdFaFhEOWRucGtrRjZ3WHdieTQ2Wml4eVNvdjJpZEE4anVJUE13?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-02T11:11:57Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "Consejo de Estado",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "CEOE CEPYME Cuenca muestra a sus empresas las novedades establecidas en el Estatuto de los Trabajadores - CLMPress",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZXFfSmNtUm16WndZWEowbHlxZ1pHYTdoRWdlNUFOMUwzdzM0X0ZlZHlQM19QQ004U2wxZ19GT21tYk9ObWVDN0I4cDVsNnR1UmVTTVlmbEc2NmJxV3FCQjJCc1gzcDFodzJVcXI3Q2pUdWZhS3pxODFlTHhLRU14M25tbC0wQUFucWRQcTEtMi1FY1JhemhPOWJyMjd1QkNFelc4YklZZVA5UU5pNjhZQ2hCbVVvSFNua0FKcmsybnhwZGMwMVZfdk9sblZ4VEJz?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-01T00:16:51Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "Desconocida",
+    "ubicacion": "Cuenca"
+  },
+  {
+    "titulo": "Palencia lidera desde hace cinco años el ranking nacional de empleo temporal pese a la reforma laboral - Cadena SER",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMG1IaTRpa1FBaVFjcXdvN2ZXb0JhcGkxMHdCQ05XOWc5c1Bsd3JXbkZzeUlzUWtrVWJwSEVVX2QzNVlESEV4bXJlSlBXYVlIck9jUllqdmJybVNkOFFVU194dC1YNzBwTkxRTVVkWF9aRVJMUmlSR0RUYlFnbS1Wbk1YS3lqVGRnWEFzRjAxb0x1TzdMTGNjSkk5YUhES3RhUVFrN0s1cGxsalRMeXl3d0sySV9jR2NfbnoySjM2UFhvVFB3Tmt3aHU4ZGpzc0dCYnhwVzBzQzRwOE9WN2dHM0RHYVRDaTZLOFNlY1BLVVpLSDdwU0hwV9IBjAJBVV95cUxNS1gtLXlQWEJVdzkzWmEzeHhERVcwY0RTY24xQ1U1SGI1Sm9HM29BT1FMbHk3bDAyRlBGc2ZtX1NhVkl1TEUza0lic1BHNy16enk0ajQ5UElSNEpwX19DYXRXMThkRWtaQ1hTSGoxOFlDNHNrQUFFM1RKRDhfaHdOaGc0Sk1vUkRZTHJCSTFsZExxd1pmalRuZEdFcGdLanlzSkxDU2lyVEs0a0x0T2xkMkR6RWo0d0dkUU1PZlFueHBDaGRub05SQ2YyZk11QkxjemJ6V2J1V0lmMkVXM01wZ1dFaE5Kc1ZYRTBUR0pGMVpjTHZkT1hmUW5MS1VCcjZNNEZGVUxhcEIwanhh?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-04T12:56:57Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "Cadena SER",
+    "ubicacion": "Palencia"
+  },
+  {
+    "titulo": "CCOO advierte a PP y Vox: no se puede revertir la reforma laboral - Demócrata",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYjRURFpTSFpNclNVSzVEX1hPcGFqM1RscmJLbWstQkhPNDFFTWtWcy13WExRZEdmcDZqbTBPN0xEOXZScXVxV2R1NDBOYXVVcmVISDBGYzdVd3V0anN2VjRaU29vMzRsUnVRcUU3eUJLMGNveDlFYlFjSTQtd1pQMTdBZWEwUlVLbmxlYWZXS2F5YlpqVXhjZ2xZemNBb3lr0gGmAUFVX3lxTE4wVUNkenZEQkRLY1dteFlrbmQ2bDk4RlRsLTdEWVlhMHFiOGNjNUF6aHcyalgyTy1MNXZhR3hhRzNCTkFsZ21YVEZwazdldGFVYWZqV3BNRlhNZUNlVFVpMUF2aWU4YlBhRXBCbVV2bThzVmtSdU90UWtuVEFaYzYwdzNQNVR4aUJTUkRJV0tvUTFjbEcySHZjYkJHUl8yS2xEQ3B5d0E?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-02T11:39:22Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "CCOO",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Cambios en el Estatuto de los Trabajadores: nuevas garantías para empleados y obligaciones para las empresas - Cuenca News",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CTFRjdTgybUR0OC1sZWRXV0JGVVZTWGljOXA5aThPU29BS3JzcEl1Q21lMFBpdk9KLW9EZUlpbnUtaUhUMGpSMGlfdFdZVEpBYVA4?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-01T09:53:00Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "Desconocida",
+    "ubicacion": "News"
+  },
+  {
+    "titulo": "Reforma laboral: qué artículos ya están vigentes y cuáles todavía se encuentran frenados por la Justicia - Clarín",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGtraEZQU211cDNGcFpvcFpDQUhBWldOM3RvLW1GRmc0bW9NUDh5N2hFc0daOTd6dlJWSTl4TmJyUzBWY01QNjV1YmFyX0swc2NFQkJEQldhd0JUMWtNUTY3Zl9FbWdzQ1Z1MGxLX0lEdWFrd2FFRnBGWjJyZ3ZxV2tQcEVoWTNYUVBhZ0tTSEk3TjhfQnFEZ0NFN295RHQxM1NwT21JVlk2NVZWc0hlZUVQYnpvMEt4WFZubktn?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-01T21:14:52Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "Justicia",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Los analistas económicos concuerdan sobre perder los fondos Next Generation: \"Es una barbaridad, pero claro, es que nos han dado dinero por una reforma laboral que ha roto el mercado\" - COPE",
+    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQdjBzNmxSWGM4am5wMURhN1lIcGZuV3N5QkU3QWpodzk1MmNzMldYd1kwX1hLTTEtYnJPeHFVTWlWXzRPbDBEUDE0blplWnRhNEVGaGx1Qkk5enhJc1V2S01DRkQzSnVsTzJZVGlyZXlXTmVibXpleEpxX2hOdVEtaDN2Mk9VaXoxWEpZTmVnaWY3MnR5bXlEVE1EclJHTlJ6NHo4a013RjJPejZTZGp6VFd5V21RMFNpYUdVTko2MTI5czhsbFJXOXJSNjgxeDJ0UGxDT18ySFRWNUNsUUg4Smx6UmNZZm5FSjBWdkJKcmd4d0FPdXlTRW44dURpVnljVWYzWGlCbWVtVm9ITjFNMktpVEVtTkkyU0plRmR6aXowWlBmc1NfX2dQcUJHUGZ2OWw0SGlMNF9ITG5EMkQzT9IBxgJBVV95cUxNdHdPZ0Z0V01YMV9MVjFHaTZvQTN6MW5FTkZiYkQ2LVNvekV2UGdvOHZ3WnZXbmJ0QnVkT2R5LXVoUmRpSVItdjY5TTc1OVlVdElaVnJQb0wxQmN6WHo2TFVka2lXRnJTM01ReU5WcnUtVGI3UE5mZTJHWUtwUXRSdlY1NTZjT3l6cmttem14UURRcUtEbl8xQlEyaXlnYWgtUl9ZbmN4MkdoQy1ERHRTUmxrd1JTNk9rY0g1UXZJcHdQSjYyQXZkN0kxMHEzMXZ6WHZkd1Znak1qQjdQbGZoaG9YWC1haWdmbU9YbERERVlkd2poNGRXRDZ4c3ZvcDRZYTlzakdQUWh6R2txZDVwc1ZCaHRTd0RsbDZsckhYODREelRtdzRxcnBjZDlMZWhNZmtLV2pucFZyMzVCSDByQTZ0Y3YtUQ?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-11-30T23:16:53Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
+    "empresa": "COPE",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores - Pymes y Autonomos",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPejJDN3hYNjRvQ2M0U3I1U3FuU1hScUZJanVIS3hGUm5HRjE0UmNsYzh6N3NSZU5jZkpiSjRVUkpEOTlzYXFqdlJ3MHlMN1RaTWc0blJKUFVXWXhYZUN6cm9lcmdwSktpLTdTbF9aajlhaWl4S2VsLWRtTVRSQlZRMzQ2RFp3WjdHZFhtYUxGLUFZcExNYkVjVFFNLWlWcGZOUzVHcGQtWWFndFpPOXoyYWk4dVVnajVlNFE4NHFmeFlSTFo4SFcyUU9IcXdxbzVSLURFQVAyOVhFOGZmZUxZbTZwakxOblJDMVZSNUFiTEhBSnlfT0JaVXR2d0I0YnRjTFRGd09jTzJuVXF6UUHSAZMCQVVfeXFMT0tvWUg3UTAzdHJWa1V1VlhNNTQwR1IwOUhRb3d3RlBfM09XUFYxVGluSkR1UDc5LTdDZTMzVXl6X1dEOGZzU2RhOUJnS0M3MUJwa0xnR3p6Wko2azhTRmpkMXRuZTROU2xsQVhaVXRHdF8zSFNPQTBKZlpEZkVfUGE4ZTg5dXQ1SmlWbnVNcE1kVXRFQzU2bWpqeUNHV2tHSWJtV25GUGRXbHQ4QTFiSlN5VEN2eGlVY1MycDJXNHRQdHhBM1oxSDUwSVZnNkFfWW1WcmFQbjZhWTl4S0NFZUo1anBzT3VFYkRhdWlEYlVZTWVPSVVTZUFzbDc0eENLODJ0UERqUHFELXVUeXBZdGNCczQ?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-11-30T08:00:28Z",
+    "fuente": "Novedades Legales (España)",
+    "categoria": "Legislación",
     "empresa": "Desconocida",
     "ubicacion": "Nacional"
   },
@@ -396,24 +384,48 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "La Xunta pone en valor el papel de los profesionales de los recursos humanos en el despliegue del Plan integral de benestar laboral - Xunta de Galicia",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORXpMZlZrWDZIdFFMQUgyWHBZdFotMGNGYkp2NFdQeEtuNjVNTTBLck50Um1pU3FZTFRNUmEwUFpIandtTTdjUFF0YTEyR0pwSWNqcExTRFZ4Q2xWQ3BWY3hOSHBMOFQwQUg0M0t0bktIdzh6QjIzaWVyMU1NNE5GX3U5WjhUZ2NLV05UWE9xMWp2SjRZdVFidWFOcEptZXk5a3YwVDgwcjVwNWktVTRGaHRIZl9WRlRkNldEVHY5QjFIYTNLZGxJRnk2RQ?oc=5",
+    "titulo": "LISTAS C 2026: los mejores directivos de Recursos Humanos de empresas de logística - CdeComunicacion.es",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcTJfdUVmY1RvSnBnd1pqZENmZThNMTB6X3VhMDNtTUhXNGUyMVNDTHZqMWdNeXo1V3lnYW43SjBpMHNBNE5uMW4zYUpKeUZFYkp2NXpEQW5yQ1huNWVLcmVoOERwU2xXcXZCZExIOWM2U1VwYUVUMll4U2llc0c5NnFOTkZJT0FIbU8wdTRDUUpMV1dSTUUzTHgzb1VnNU5qaW9XYWpnelNTaV83UWVrb0lnWjRTOGlMS0szZFhzcktzU0FCRWt0ZXFuYUZubWI5ZEFueXJVVDJmeDM0N2Nv0gHfAUFVX3lxTE5xMl91RWZjVG9KcGd3WmpkQ2ZlOE0xMHpfdWEwM21NSFc0ZTIxU0NMdmoxZ015ejVXeWdhbjdKMGkwc0E0Tm4xbjNhSkp5RkViSnY1ekRBbnJDWG41ZUtyZWg4RHBTbFdxdkJkTEg5YzZTVXBhRVQyWXhTaWVzRzk2cU5ORklPQUhtTzB1NENRSkxXV1JNRTNMeDNvVWc1Tmppb1dhamd6U1NpXzdRZWtvSWdaNFM4aUxLSzNkWHNyS3NTQUJFa3RlcW5hRm5tYjlkQW55clVUMmZ4MzQ3Y28?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-11-27T12:43:35Z",
+    "fecha": "2026-12-03T10:30:19Z",
     "fuente": "Panorama Nacional RRHH",
     "categoria": "Mercado",
     "empresa": "Desconocida",
-    "ubicacion": "Xunta de Galicia"
+    "ubicacion": "Nacional"
   },
   {
-    "titulo": "Grupo Dia nombra a Amalia Santallusia nueva directora de recursos humanos - RRHH Press",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkhDaC1Jamc3OGF0WnhCUDNMTW1OMm96aTZXZWYybHp3SFUyUDZIT0Q5emJyMWF0b0hzWmhfaVR4N3BMM1Y2MjdNcHRiUGJXdWdkT1A1TF9fWnFYa1BnYXJfSFRwNlYteU1admpuMk5tTXBxa1F1ZzhxcEZ6T0pjU2pscHY4bnl4aXRwSjFQajFGLWdqVVNYeQ?oc=5",
+    "titulo": "Solo el 43 % de los responsables de recursos humanos en España se siente preparado para la era de la inteligencia artificial - RRHH Press",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS1FnZktWbm13akV6NlVPZjk5OVVVanlWQU56QnJzWS1LaTNxUmlFc2R0TUxSbEdCd19PZjBGR0FxUXRkUHpleUlQWjJQZEd6N3RxeHZjb2RPWTBEZ2JkSE83eWZDMDZqeEV3ZWliTVR0TDB5X3dFb0htQi1RdUZtMFN5WU1aQzN6dmRKeVJzcUtHRlppMGlrSXZxcDE3bWFYRWc?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-11-26T13:32:21Z",
+    "fecha": "2026-12-04T09:15:48Z",
+    "fuente": "Panorama Nacional RRHH",
+    "categoria": "Mercado",
+    "empresa": "Desconocida",
+    "ubicacion": "España"
+  },
+  {
+    "titulo": "Exigen la dimisión del director de Recursos Humanos del SCS por suprimir dos comités de empresa: “Sanidad - Diario de Avisos",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNmtqMWJJem5TWXpKZW5wOVlIamN5bTNURkpiSGNXazAxbVpvY1dsdjZoZ0EzblBHX0dJRFhVa0RuMHJERGdzMFViNVhnUGFXcXhOM3piVU9uck9JMVpfWDlzQXdhVVpmS3dheE1jdjVfSXJQYmF6YUtjdnY1ZGNvTC1FSzNPRkRqaUVoMzQzU2xXTVRaUlpkbDBn0gGfAUFVX3lxTFBZUEVvTXlLY0g1RnQ0c3l1WklFZjU4ZDJsVTVxdnpRV093TU9POXB4bkxrQ1JRWDhXNVdZLTFRNk9ReHpIVlViQzV6RWpfMTFsLWcxNV9oX09Ucm1Pc1ljWE9qQmtiZHFJZ0JJQ2NUWGlxakhHZGpBUTlIeW5lVVhZY2xDc0o5OUoteDRYenM2cUFlMDMyV2gzZEtUQWRSaw?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-01T15:06:57Z",
+    "fuente": "Panorama Nacional RRHH",
+    "categoria": "Mercado",
+    "empresa": "Desconocida",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Sara Flores, técnica de Recursos Humanos: \"No entréis en este oficio por el dinero, os vais a frustrar\" - El Confidencial",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEljR2ladFZQY3Zib0wzUlhRdGpfV0tFMXJJWUc3bG9YUFFFb3JVMzMwYXRzbEpjRndwTXllMzRxY1hlejlBMDhJWmhtR3lRbExaVEMxRFVVQXBrMmZtd0Y0MElLTDM1dkVmZW9Pcm14OUVnZDR3c3FCNDV1dDdKMHhTLXk3NEU5NGMzQkJyU1BSTkpQRzVRS2c3VVhPZWpiWXNBN2syQ1hBbS1JaTM0REtCNTBaU25MbDFoMUpmSmFMS2hpb3lUUw?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-01T11:45:00Z",
     "fuente": "Panorama Nacional RRHH",
     "categoria": "Mercado",
     "empresa": "Desconocida",
@@ -432,52 +444,16 @@ const window_news_data = [
     "ubicacion": "Marketing"
   },
   {
-    "titulo": "Jornada \"Migraciones, Mercado de Trabajo y Protección Social en la Sociedad Digital\" (26-11-2026) - Universidad de Murcia",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQazZSdXFLc1BKcXNIcUtGS2U3RWhiUk96RVlLLU9qWFVXZ3E1Rm1DYnJWWTNveUNEbjRPcTVna2xDdlFKdzNkUlE5TmV5Z2dxbUhyLVJvR0wxcVdZaGtNRkRJNnd4VERvbUNNRHo1eGxSd1VxMFYtcjdZMkhXcWV4Nm9LcDE1b3kwWjBNaGt4REk3eVFCOVBQZVFDTE1CV1BmQmJIdWN6UnBtcGx0MG1nYUV0ajAwaDJpOERCbV9nR3ZRMkt1b2kyTW9ydXd0TnE3RHlNSWNiZjIzZGg2Y1otQTBPVlJqQmE5NWdWY3RlVUNIVFRXVF9rdUpQWkxFYVZM?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T08:00:00Z",
-    "fuente": "Panorama Nacional RRHH",
-    "categoria": "Mercado",
-    "empresa": "Sociedad Digital",
-    "ubicacion": "Universidad de Murcia"
-  },
-  {
-    "titulo": "Sara Flores, técnica de Recursos Humanos: \"No entréis en este oficio por el dinero, os vais a frustrar\" - El Confidencial",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEljR2ladFZQY3Zib0wzUlhRdGpfV0tFMXJJWUc3bG9YUFFFb3JVMzMwYXRzbEpjRndwTXllMzRxY1hlejlBMDhJWmhtR3lRbExaVEMxRFVVQXBrMmZtd0Y0MElLTDM1dkVmZW9Pcm14OUVnZDR3c3FCNDV1dDdKMHhTLXk3NEU5NGMzQkJyU1BSTkpQRzVRS2c3VVhPZWpiWXNBN2syQ1hBbS1JaTM0REtCNTBaU25MbDFoMUpmSmFMS2hpb3lUUw?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-01T11:45:00Z",
-    "fuente": "Panorama Nacional RRHH",
-    "categoria": "Mercado",
-    "empresa": "Desconocida",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Exigen la dimisión del director de Recursos Humanos del SCS por suprimir dos comités de empresa: “Sanidad - Diario de Avisos",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNmtqMWJJem5TWXpKZW5wOVlIamN5bTNURkpiSGNXazAxbVpvY1dsdjZoZ0EzblBHX0dJRFhVa0RuMHJERGdzMFViNVhnUGFXcXhOM3piVU9uck9JMVpfWDlzQXdhVVpmS3dheE1jdjVfSXJQYmF6YUtjdnY1ZGNvTC1FSzNPRkRqaUVoMzQzU2xXTVRaUlpkbDBn0gGfAUFVX3lxTFBZUEVvTXlLY0g1RnQ0c3l1WklFZjU4ZDJsVTVxdnpRV093TU9POXB4bkxrQ1JRWDhXNVdZLTFRNk9ReHpIVlViQzV6RWpfMTFsLWcxNV9oX09Ucm1Pc1ljWE9qQmtiZHFJZ0JJQ2NUWGlxakhHZGpBUTlIeW5lVVhZY2xDc0o5OUoteDRYenM2cUFlMDMyV2gzZEtUQWRSaw?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-01T15:06:57Z",
-    "fuente": "Panorama Nacional RRHH",
-    "categoria": "Mercado",
-    "empresa": "Desconocida",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Los sindicatos sanitarios reclaman más recursos humanos y ejecutar las mejoras pactadas para 2027 - La Voz de Asturias",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMUt2Um45UEtQRGZJT1k4czJJS3JJaGdWR25zbGIwcmlSRXVSekNWX05vOHFTT2tnb2FqaUU0QUd0WGM4MWpoN0JFRWt5cnNDWG03YnZVRWRUMFN2ZFJFaVdEWVQxX3lFRkNwLUxHSnVVZWZFWUJOTFRvRGZ0QV9UN0NPMmI4a3dzVlh0LVJqMlFlblUteTM3UkIwM1ZPQlFFdEJPR1ZiWExKck1wT19pWGo5MTdna2Y0TlZKYzJuYlBLSXFVZ3Nublo5ZUVhdU1iaTdmRFA5ZVdaUnFVbWZjcmFBWENUOThjM2w3Y2JGY0NKaEdlTzdGV9IBlAJBVV95cUxPVmc3NWw4a3ZtZm9uYXUtZWpSbmt0bmdBMi1IdE1iTS1OVTI1cE83RTBPYldLZ0JjWWh3TU42c2FibTRJMXUzQlF1UXhHVnNSenBYeE45SWdUUVpNalB5ZXZkWmRJaldpY3JGVzZ1anlOTWhJODNvZF9HOGlObnF5WVFYM1N2R2g2Yll0TjJSZ1M5TjM1TXlXaTROci1CVzFuLUpQZXdDRHRKQjF1YmZuZElpTGRURW1CQzRGUXFSbUFvTTlfRXpISlhfclZjcEpELVZjSXRKRlVnbG8xcnVsRWFOQXMzNklsZWJXQXN1SFNweTI0R05PWHo3UzJLNmZqVnBjOXg5bFJORjNCanVXSFY0Vk0?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMUt2Um45UEtQRGZJT1k4czJJS3JJaGdWR25zbGIwcmlSRXVSekNWX05vOHFTT2tnb2FqaUU0QUd0WGM4MWpoN0JFRWt5cnNDWG03YnZVRWRUMFN2ZFJFaVdEWVQxX3lFRkNwLUxHSnVVZWZFWUJOTFRvRGZ0QV9UN0NPMmI4a3dzVlh0LVJqMlFlblUteTM3UkIwM1ZPQlFFdEJPR1ZiWExKck1wT19pWGo5MTdna2Y0TlZKYzJuYlBLSXFVZ3Nublo5ZUVhdU1iaTdmRFA5ZVdaUnFVbWZjcmFBWENUOThjM2w3Y2JGY0NKaEdlTzdGV9IBlAJBVV95cUxPVmc3NWw4a3ZtZm9uYXUtZWpSbmt0bmdBMi1IdE1iTS1OVTI1cE83RTBPYldLZ0JjWWh3TU42c2FibTRJMXUzQlF1UXhHVnNSenBYeE45SWdUUVpNalB5ZXZkWmRJaldpY3JGVzZ1anlOTWhJODNvZF9HOGlObnF5WVFYM1N2R2g2Yll0TjJSZ1M5TjM1TXlXaTROci1CVzFuLUpQZXdDRHRKQjF1YmZuZElpTGRURW1CQzRGUXFSbUFvTTlfRXpISlhfclZjcEpELVZjSXRKRlVnbG8xcnVsRWFOQXMzNklsZWJXQXN1SFNweTI0R05PWHo3UzJLNmZqVnBjOXg5bFJORjNCanVXSFY0Vk0?oc=5\" target=\"_blank\">Los sindicatos sanitarios reclaman más recursos humanos y ejecutar las mejoras pactadas para 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">La Voz de Asturias</font>",
+    "titulo": "Zamora invierte casi 300.000 euros en su sistema digital de recursos humanos - Zamora News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUmRqMzBuUTVsVjhGX3RuNVZqc1NGdEktNmFHT0lsTHRCQVBmNDFnMnVTU1BXYTlzdlF3WjYzM1BpeGRmbWd5eE1zMmdoNzlUZE9HS2FpYXVDSzQ4OGJQS1RxaXBZVDFhdm0xSlJuRTBIMU5nSGJQZFFmZXkxcEhnSEV1VHZMOWdoMnJiaFRjLWVrQkY2empHYWYwb0tMYjR5dlVjcUE0SnpjemJTTW56WXhHdkdEU2d0bUR4MWZyZEtvVndh0gHKAUFVX3lxTE1iSm1GWjBUSXE0YmxrMU1iYVZVSURXOFg3VmpqZktUYUUzWVBLUk1BRWtJWi1YWE5DRnpOUUhyYkxjNE5reThEUmN6LXVVMllMUmFkVHlvZmNycGZfMFRpYjNQNi1nU1dlRWpMSjl3anRaQm92UkdKV2FpRmpZeExJZmF5Q3FoNWlwU3BSNWJaTGZ1cU9zVVVuUG8xTW90UTNXYmZUUU04MjFyTWRBOWFCYlRPZ0RrZDBHU1JpSUJWMnZhNGZzSXYxSnc?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOUmRqMzBuUTVsVjhGX3RuNVZqc1NGdEktNmFHT0lsTHRCQVBmNDFnMnVTU1BXYTlzdlF3WjYzM1BpeGRmbWd5eE1zMmdoNzlUZE9HS2FpYXVDSzQ4OGJQS1RxaXBZVDFhdm0xSlJuRTBIMU5nSGJQZFFmZXkxcEhnSEV1VHZMOWdoMnJiaFRjLWVrQkY2empHYWYwb0tMYjR5dlVjcUE0SnpjemJTTW56WXhHdkdEU2d0bUR4MWZyZEtvVndh0gHKAUFVX3lxTE1iSm1GWjBUSXE0YmxrMU1iYVZVSURXOFg3VmpqZktUYUUzWVBLUk1BRWtJWi1YWE5DRnpOUUhyYkxjNE5reThEUmN6LXVVMllMUmFkVHlvZmNycGZfMFRpYjNQNi1nU1dlRWpMSjl3anRaQm92UkdKV2FpRmpZeExJZmF5Q3FoNWlwU3BSNWJaTGZ1cU9zVVVuUG8xTW90UTNXYmZUUU04MjFyTWRBOWFCYlRPZ0RrZDBHU1JpSUJWMnZhNGZzSXYxSnc?oc=5\" target=\"_blank\">Zamora invierte casi 300.000 euros en su sistema digital de recursos humanos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Zamora News</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-30T18:57:49Z",
+    "fecha": "2026-12-03T07:15:47Z",
     "fuente": "Panorama Nacional RRHH",
     "categoria": "Mercado",
-    "empresa": "Voz de Asturias",
-    "ubicacion": "Nacional"
+    "empresa": "Desconocida",
+    "ubicacion": "Zamora"
   },
   {
     "titulo": "Foro Recursos Humanos celebra su Brindis de Navidad el 16 de diciembre - Foro Recursos Humanos",
@@ -492,16 +468,28 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "CSIF pide la dimisión del director general de recursos humanos del SCS tras el fallo firme sobre los comités del banco de sangre - NorteGranCanaria",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWlXdE50Q1hQY2JNQ1NhTG0xQ19uWHA4ZGdNTjBnN3VXS1ZzRndDU1hMNk8wSkFXZVdrMWM4cXlxU3FzZVFubEVTazQyUUxXcmxMY0Z2SE13NFhCOG5rdjVQclNUUGVudS1WY0VuaElZbmdORVFhemVna1EyMnN3em5OZ3hLNG9oaVU4YzJaR180cU9NN2d6a3haY0lnRXZyUk54WkVzb2htb01HU290OXJBVzFKRko3aG5XZ3pVb01fcVpOVXdjLUdfMHRDNFJUUDBNMm9mWW82akVFOXJNdUZvUm9XaUZUQXBhMGtkb2dSM21obnRrX01MNmNOUmtramdxMkVqMA?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWlXdE50Q1hQY2JNQ1NhTG0xQ19uWHA4ZGdNTjBnN3VXS1ZzRndDU1hMNk8wSkFXZVdrMWM4cXlxU3FzZVFubEVTazQyUUxXcmxMY0Z2SE13NFhCOG5rdjVQclNUUGVudS1WY0VuaElZbmdORVFhemVna1EyMnN3em5OZ3hLNG9oaVU4YzJaR180cU9NN2d6a3haY0lnRXZyUk54WkVzb2htb01HU290OXJBVzFKRko3aG5XZ3pVb01fcVpOVXdjLUdfMHRDNFJUUDBNMm9mWW82akVFOXJNdUZvUm9XaUZUQXBhMGtkb2dSM21obnRrX01MNmNOUmtramdxMkVqMA?oc=5\" target=\"_blank\">CSIF pide la dimisión del director general de recursos humanos del SCS tras el fallo firme sobre los comités del banco de sangre</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NorteGranCanaria</font>",
+    "titulo": "NC DENUNCIA TRES AÑOS Y MEDIO DE INMOVILISMO Y DESCOORDINACIÓN EN RECURSOS HUMANOS DE TELDE - Onda Guanche",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUpqclphNWllMHlPSUVKVk9rQ3ZZVzdTMUVUSlRIalVjVlhyb2FWVHNZR2hkVFRLUkNXM1cyLTM4bDdZTjMyNDBUYmVJUFFSZ2JjS1RublhmRElKSG16am1aTGUzMzUtakRDeGhxbmxFclJTWF9TNDdkM0ZIRWFyQVBoU3FrcXRlX2J6eWlibTNmeHJNZXQ2Z0EtUXo1TDlUanJFUTBFZUlBVVkzVE0tWlRrODhBLUk?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUpqclphNWllMHlPSUVKVk9rQ3ZZVzdTMUVUSlRIalVjVlhyb2FWVHNZR2hkVFRLUkNXM1cyLTM4bDdZTjMyNDBUYmVJUFFSZ2JjS1RublhmRElKSG16am1aTGUzMzUtakRDeGhxbmxFclJTWF9TNDdkM0ZIRWFyQVBoU3FrcXRlX2J6eWlibTNmeHJNZXQ2Z0EtUXo1TDlUanJFUTBFZUlBVVkzVE0tWlRrODhBLUk?oc=5\" target=\"_blank\">NC DENUNCIA TRES AÑOS Y MEDIO DE INMOVILISMO Y DESCOORDINACIÓN EN RECURSOS HUMANOS DE TELDE</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Onda Guanche</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T02:05:59Z",
+    "fecha": "2026-12-03T12:48:46Z",
     "fuente": "Panorama Nacional RRHH",
     "categoria": "Mercado",
-    "empresa": "Desconocida",
-    "ubicacion": "NorteGranCanaria"
+    "empresa": "TELDE",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Los sindicatos sanitarios reclaman más recursos humanos y ejecutar las mejoras pactadas para 2027 - La Voz de Asturias",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMUt2Um45UEtQRGZJT1k4czJJS3JJaGdWR25zbGIwcmlSRXVSekNWX05vOHFTT2tnb2FqaUU0QUd0WGM4MWpoN0JFRWt5cnNDWG03YnZVRWRUMFN2ZFJFaVdEWVQxX3lFRkNwLUxHSnVVZWZFWUJOTFRvRGZ0QV9UN0NPMmI4a3dzVlh0LVJqMlFlblUteTM3UkIwM1ZPQlFFdEJPR1ZiWExKck1wT19pWGo5MTdna2Y0TlZKYzJuYlBLSXFVZ3Nublo5ZUVhdU1iaTdmRFA5ZVdaUnFVbWZjcmFBWENUOThjM2w3Y2JGY0NKaEdlTzdGV9IBlAJBVV95cUxPVmc3NWw4a3ZtZm9uYXUtZWpSbmt0bmdBMi1IdE1iTS1OVTI1cE83RTBPYldLZ0JjWWh3TU42c2FibTRJMXUzQlF1UXhHVnNSenBYeE45SWdUUVpNalB5ZXZkWmRJaldpY3JGVzZ1anlOTWhJODNvZF9HOGlObnF5WVFYM1N2R2g2Yll0TjJSZ1M5TjM1TXlXaTROci1CVzFuLUpQZXdDRHRKQjF1YmZuZElpTGRURW1CQzRGUXFSbUFvTTlfRXpISlhfclZjcEpELVZjSXRKRlVnbG8xcnVsRWFOQXMzNklsZWJXQXN1SFNweTI0R05PWHo3UzJLNmZqVnBjOXg5bFJORjNCanVXSFY0Vk0?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMUt2Um45UEtQRGZJT1k4czJJS3JJaGdWR25zbGIwcmlSRXVSekNWX05vOHFTT2tnb2FqaUU0QUd0WGM4MWpoN0JFRWt5cnNDWG03YnZVRWRUMFN2ZFJFaVdEWVQxX3lFRkNwLUxHSnVVZWZFWUJOTFRvRGZ0QV9UN0NPMmI4a3dzVlh0LVJqMlFlblUteTM3UkIwM1ZPQlFFdEJPR1ZiWExKck1wT19pWGo5MTdna2Y0TlZKYzJuYlBLSXFVZ3Nublo5ZUVhdU1iaTdmRFA5ZVdaUnFVbWZjcmFBWENUOThjM2w3Y2JGY0NKaEdlTzdGV9IBlAJBVV95cUxPVmc3NWw4a3ZtZm9uYXUtZWpSbmt0bmdBMi1IdE1iTS1OVTI1cE83RTBPYldLZ0JjWWh3TU42c2FibTRJMXUzQlF1UXhHVnNSenBYeE45SWdUUVpNalB5ZXZkWmRJaldpY3JGVzZ1anlOTWhJODNvZF9HOGlObnF5WVFYM1N2R2g2Yll0TjJSZ1M5TjM1TXlXaTROci1CVzFuLUpQZXdDRHRKQjF1YmZuZElpTGRURW1CQzRGUXFSbUFvTTlfRXpISlhfclZjcEpELVZjSXRKRlVnbG8xcnVsRWFOQXMzNklsZWJXQXN1SFNweTI0R05PWHo3UzJLNmZqVnBjOXg5bFJORjNCanVXSFY0Vk0?oc=5\" target=\"_blank\">Los sindicatos sanitarios reclaman más recursos humanos y ejecutar las mejoras pactadas para 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">La Voz de Asturias</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T08:03:46Z",
+    "fuente": "Panorama Nacional RRHH",
+    "categoria": "Mercado",
+    "empresa": "Voz de Asturias",
+    "ubicacion": "Nacional"
   },
   {
     "titulo": "Amazon recorta cientos de empleos en comercio y recursos humanos - https://fomoera.com/",
@@ -516,16 +504,16 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Mañana se publica la segunda Lista C con los mejores directores de Recursos Humanos de empresas logísticas - CdeComunicacion.es",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV29KMzlleDhuaGZEWkRmM213V0V0VmJkbUlpbGJwZzh6RVNzQ01rODRySGpQQXNUUmlFUS04RmUtSzV5WXM5c1UxS3RRZHBaSjNUdnZzbkJNcHAxN2hhdHNIV1dGSFFodzBzMVI4TndQcmJlM1poQk1TTnZUck94QVp1MmdMR080alZHVHhramFfenVUa2MyRDlBRE14c3VvYjY2djVXUUNiNEl5YV9HMzJKQVhnNTlDNHVkTXZ3Vk4wN2hWRDZLSnRiV1VoWWQxZXJZT2xtMWpaZWVaaEYzQUh6U0pQZGVLVE1lRkpYLWVWRkFGbmNUSjNOMNIBgAJBVV95cUxNS1lSZC1JSnBvdTB2NEJrRnZZMk9DRVUyTk1vMFFjbF9NTFNyRjJPQk40MzJMZlhNMEpxemVWdDlFTzJSWGxVNnFxclFIamlLejd6RUdianZ0TlhhYlZ5N2EtOS1TZmgxN1dNX0QzM2hFSDQyWEVLdFZaXzhBcXpab3BGV0FKMU00RGN1cmZiZnphYWxqajdlRmQ1MEsyYzFDWE9XS0xzZ3EtSmF3RFZxbklfU0c5ck5ZR09qaDhSMkRHY05Xd29MeHVrV1dXUzZFcWNycmJMMnRTczFhcy1wcmhkNV9sbWZzc2NXXzdTZURyQUhXSmRsWm82N3ZiQmQ3?oc=5",
+    "titulo": "CSIF pide la dimisión del director general de recursos humanos del SCS tras el fallo firme sobre los comités del banco de sangre - NorteGranCanaria",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWlXdE50Q1hQY2JNQ1NhTG0xQ19uWHA4ZGdNTjBnN3VXS1ZzRndDU1hMNk8wSkFXZVdrMWM4cXlxU3FzZVFubEVTazQyUUxXcmxMY0Z2SE13NFhCOG5rdjVQclNUUGVudS1WY0VuaElZbmdORVFhemVna1EyMnN3em5OZ3hLNG9oaVU4YzJaR180cU9NN2d6a3haY0lnRXZyUk54WkVzb2htb01HU290OXJBVzFKRko3aG5XZ3pVb01fcVpOVXdjLUdfMHRDNFJUUDBNMm9mWW82akVFOXJNdUZvUm9XaUZUQXBhMGtkb2dSM21obnRrX01MNmNOUmtramdxMkVqMA?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T12:23:28Z",
+    "fecha": "2026-12-02T02:05:59Z",
     "fuente": "Panorama Nacional RRHH",
     "categoria": "Mercado",
     "empresa": "Desconocida",
-    "ubicacion": "Nacional"
+    "ubicacion": "NorteGranCanaria"
   },
   {
     "titulo": "La directora de Recursos Humanos de Merck KGaA ficha por Sanofi - MarketScreener España",
@@ -552,12 +540,12 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "David Guzmán, nuevo director de Recursos Humanos de Universidad Nebrija - Foro Recursos Humanos",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVmZHWk9neHZNcGVNME02WWFXY2ZwaGVfaTdDNk1BVG9xVXdiVHpJUk1rU0h6Ynlqa0hpM2VVNm5Ea3R2WjdfaE4yUVI0c3dwV0s2Vkd6ZHFXM1VhM0FJNFBEeWg5N2hPbWY4N1ZIV1BBa3VyMXM3V2F5RXRmZVBQSmlaSzRvRXR0VTVBMnMwbkFBODRfb0lnLUtKMUlRZjdBdlZZaDh2c0lBRk0?oc=5",
+    "titulo": "Mañana se publica la segunda Lista C con los mejores directores de Recursos Humanos de empresas logísticas - CdeComunicacion.es",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV29KMzlleDhuaGZEWkRmM213V0V0VmJkbUlpbGJwZzh6RVNzQ01rODRySGpQQXNUUmlFUS04RmUtSzV5WXM5c1UxS3RRZHBaSjNUdnZzbkJNcHAxN2hhdHNIV1dGSFFodzBzMVI4TndQcmJlM1poQk1TTnZUck94QVp1MmdMR080alZHVHhramFfenVUa2MyRDlBRE14c3VvYjY2djVXUUNiNEl5YV9HMzJKQVhnNTlDNHVkTXZ3Vk4wN2hWRDZLSnRiV1VoWWQxZXJZT2xtMWpaZWVaaEYzQUh6U0pQZGVLVE1lRkpYLWVWRkFGbmNUSjNOMNIBgAJBVV95cUxNS1lSZC1JSnBvdTB2NEJrRnZZMk9DRVUyTk1vMFFjbF9NTFNyRjJPQk40MzJMZlhNMEpxemVWdDlFTzJSWGxVNnFxclFIamlLejd6RUdianZ0TlhhYlZ5N2EtOS1TZmgxN1dNX0QzM2hFSDQyWEVLdFZaXzhBcXpab3BGV0FKMU00RGN1cmZiZnphYWxqajdlRmQ1MEsyYzFDWE9XS0xzZ3EtSmF3RFZxbklfU0c5ck5ZR09qaDhSMkRHY05Xd29MeHVrV1dXUzZFcWNycmJMMnRTczFhcy1wcmhkNV9sbWZzc2NXXzdTZURyQUhXSmRsWm82N3ZiQmQ3?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-11-27T08:28:25Z",
+    "fecha": "2026-12-02T12:23:28Z",
     "fuente": "Panorama Nacional RRHH",
     "categoria": "Mercado",
     "empresa": "Desconocida",
@@ -576,12 +564,24 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "David Guzmán se incorpora a Universidad Nebrija como Director de RRHH - RRHH Digital",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM3A0dzYwS0lOZTFYNUxLQm1VOU5wZHR6dmFBajZPa1psWkpqRDN2UHVfaGp0QTUyRTlvQlg2X0hHVGY1bWNubFVqZXBPRlR4enhmLUhtellUOTRQYXpMTVBYVjBCYUk5Mi1pOU5RYTU5RWZvYVM5TVBSeXFOTGdXVzhEdlZUQzI0M09hdVJtd1htN1gxbUNfMzRaVE5pS19kbktsYmJEX1ZDT29xUjJLMXhLQjV3ZWlvZEQwT3JhLXctQXpYb0oxSy13?oc=5",
+    "titulo": "Scor nombra a sus responsables de Recursos Humanos y Tecnología - MarketScreener España",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdnFKMmZDeTA4MWw4cExWQXQ1dFJ1VndWcHZvNHFQNTA3TFduaTNKaWhlUzBSbk1QSnIyWjdlaDNJMGFBRlN4LVFiSkFqN0dQR1NwT2NrR3JldUtRMUFZZEMtWFFvSWFpZEgwZ0pqUzV4WkNwTjFwQ3IyZHpOTzNOU1RFb0o5UnNibFZRUVZmdnRYWG9MT2R3OVV2X2pGblhRb25hMWNYYW1JSnJBcmRwMEtwZmdQQ1k5ZnEw?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-11-26T11:20:55Z",
+    "fecha": "2026-12-03T08:16:17Z",
+    "fuente": "Panorama Nacional RRHH",
+    "categoria": "Mercado",
+    "empresa": "Desconocida",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "La directora de Recursos Humanos de Sweco compra acciones por 125.000 SEK - MarketScreener España",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTURiMkFvV2JSTUNoMUVCQ2NEYk1PRTJpdV85YXl2QXNkSkFENTJheDNLYnpHNlVUZDVyQTViNnVfZ2VRQUw1Q0EtQW1XdGgya1RyOGQ5SFM2bUFvX1VMNF8tYy1MMlpydW1PMXJ5N1h2d09GM2Q3N3J1ZmZocWJnbTBhdnpvSE9EUldvX1Bod0czYXcyXzQwa3JiTmlseUdZdHpCUXVHN29acE9CVjJwLTg5c1BOY21LV2ZIblNiRkMtOXFGUEZXSw?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T15:59:14Z",
     "fuente": "Panorama Nacional RRHH",
     "categoria": "Mercado",
     "empresa": "Desconocida",
@@ -624,18 +624,6 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Rostros Humanos que dejan Huella reconoce este lunes a los líderes HR más humanos - Foro Recursos Humanos",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBucERRYVBScmhLTVFrY3NVaEVPSVFmZnd4aG42NXIzNVZlQkxKc2hIa1dxak1BYTA1S3ViTGd1Y3lSR3VLYW1kZjc3UFdDMkdnZnBrSGQ3RnlVMzNuVVJxTFdXZGFKOTh5T2V2M3N4UVQ?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-27T13:44:29Z",
-    "fuente": "Panorama Nacional RRHH",
-    "categoria": "Mercado",
-    "empresa": "Desconocida",
-    "ubicacion": "Huella"
-  },
-  {
     "titulo": "El JEME expone en Toulouse los pilares del modelo de recursos humanos del Ejército de Tierra - Defensa.com",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaXRHWTlra3pEVTJ5NFVWaHAxc2NrRHJwdDEzdk1WbFhDSHZicE9OWllNYXFvc2V1SnJVRWp4RXVELVRPOU0tWlI5aVhWNmsyal9pU1VNelk1Zk1hbFh0LUZkSjlyRUpVamhlTmxIaWZ5Sm9pQ2hUc3ZldkE0dktueWctYnRHX3A1eHp0ZWExcEw2dw?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
@@ -648,22 +636,34 @@ const window_news_data = [
     "ubicacion": "Toulouse"
   },
   {
-    "titulo": "Cambre (A Coruña) moderniza su administración municipal con un nuevo sistema de recursos humanos - El Español",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVWpJN3ZWcExQdzJsNDgyMDdlU3k2QjFveS11dzdRVDRYS0dZMUdMTkNySTVJbmRWQkdUVFkwZ0ttZVgzbzNaVDlZNWFtc19HeDhoRXFtWjZRTi1hQTNLWHpVWE1kdGY4YVlwbzdPM3BUSWpQNFExSFVCbGZvNjVHNkdBZXkwR1BwTjVubjk2NHhMcTJ5dDF4elVXNEN3UnE2aE05eFZuV1JZRGgzZmZSZGt4UlhZRFcxZEQ1c29TVzFjeEoweFVtR2hFYWhkYnBWQks3NFhncUw0TW5rMEllUXkyV0ROeEtrUnfSAe8BQVVfeXFMUHprVk9sTno0aWR4MFB1WTltZlZVek1icTZ1NDVlNkVIRUh2RnczTVFwcnpQNnQzQzZBaTVhNlZfc2ozNV91WFpFQkdZZFJnTnAxb3g3YVlxbVVaUkV5cGgyYjhUMHlzY1IyOHhTLXFBNHo1VkN3WUFnM0IzM0dEMllfTm01WENtVjVVbTJQN1NybG42XzA1MmIzZVpJR2JSX2wzUXo2X1h6YnpYdk9KRXZZX1pVSlc3aElkOE5oVHBlOTkwS1NUaGpBb3JVQ1lUWjlCdkNaMlhrMU1mejlxaEhzalVJSUJHNWF1YldSOG8?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "titulo": "La gigafactoría de Figueruelas busca talento en Unizar: así prepararán a sus futuros profesionales - Aragón Digital",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSWhXcDZ1QW1OWWpBVGphdjJSdHZxSDlrVVY1bnhPV2tPWXAxQWhSbmxMbVJmSy1wNllBOG1pazVuRXBLSEpNaU5xaWRYaENFWE0xSHdrRkp3NnBRdXR4ZnlJeWZVMi1FQkZRbzVfcjlkR3pyR2VuY1ZpbmRZTFhSY29vSG1fYmx6ODRvbFJkbERYM2NfQ1FBbmZFVTZjbzRxd0FDUzc4MnE0NVZWSXAyUFFTWFdCUGlJa2pOcVBPRG0yam5va1ozVzc3YklYeEJhS1lITG1zT3Y4VlNiYWgwbkVKR0IzQVJJMUNuUjRB0gHzAUFVX3lxTE5mUzZMbnA1WFhGV3o2QWNJQWZORm05ZVAxVUZGVU9STm96NjRmV0UxWW9SbUR4Ry12aG1UUlZUaWowRV8zQXhwZlU5TmdpLVBrbmplV09yWmdIWEw3eG84dUZacXg3ZlUzZ1YxS1lDdjJOMFdGQ0VrUHF1TlBJdlFfbFU2TFVqelQ1R2hVQ2JlaGdrOFJpSVdYZG5IVllzX2VDbWZSWVZST3RaOXZrQ3pqUFJabnJpWjAwM3VpM3FUQ0o2QWlhdGtTTG9CNmdCOXN2eU9BaEVfT3FCSVhMSEJWNVdKY2RQNzJKeFhjTXowR1VZRQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSWhXcDZ1QW1OWWpBVGphdjJSdHZxSDlrVVY1bnhPV2tPWXAxQWhSbmxMbVJmSy1wNllBOG1pazVuRXBLSEpNaU5xaWRYaENFWE0xSHdrRkp3NnBRdXR4ZnlJeWZVMi1FQkZRbzVfcjlkR3pyR2VuY1ZpbmRZTFhSY29vSG1fYmx6ODRvbFJkbERYM2NfQ1FBbmZFVTZjbzRxd0FDUzc4MnE0NVZWSXAyUFFTWFdCUGlJa2pOcVBPRG0yam5va1ozVzc3YklYeEJhS1lITG1zT3Y4VlNiYWgwbkVKR0IzQVJJMUNuUjRB0gHzAUFVX3lxTE5mUzZMbnA1WFhGV3o2QWNJQWZORm05ZVAxVUZGVU9STm96NjRmV0UxWW9SbUR4Ry12aG1UUlZUaWowRV8zQXhwZlU5TmdpLVBrbmplV09yWmdIWEw3eG84dUZacXg3ZlUzZ1YxS1lDdjJOMFdGQ0VrUHF1TlBJdlFfbFU2TFVqelQ1R2hVQ2JlaGdrOFJpSVdYZG5IVllzX2VDbWZSWVZST3RaOXZrQ3pqUFJabnJpWjAwM3VpM3FUQ0o2QWlhdGtTTG9CNmdCOXN2eU9BaEVfT3FCSVhMSEJWNVdKY2RQNzJKeFhjTXowR1VZRQ?oc=5\" target=\"_blank\">La gigafactoría de Figueruelas busca talento en Unizar: así prepararán a sus futuros profesionales</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aragón Digital</font>",
+    "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-12-01T12:38:16Z",
+    "fecha": "2026-12-03T18:04:17Z",
     "fuente": "Panorama Nacional RRHH",
     "categoria": "Mercado",
     "empresa": "Desconocida",
-    "ubicacion": "Español"
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Técnico de Recursos Humanos en el Consorcio de Bomberos 2026 - boletinbien.com",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5KU2FtTjFuSmtFWTRMWmU2cnhja1BxUm1WRU05ZkJfUXpwYVVqZUFnQVlTVEU0RFRleVJJbGpUS1pudlZSTXM5VXJmcEt3TDVFd3p1MTJTQ2xlV2c0eWs5V1UtUWpiQktockpOajFINEZpMkczQkhheDB5OVFLNHRYN2JCalpmYVBNbzdORy1EX1Z0TGk5c3I4alhNc2FQRGloa0FYd3pjRGxJVlE?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5KU2FtTjFuSmtFWTRMWmU2cnhja1BxUm1WRU05ZkJfUXpwYVVqZUFnQVlTVEU0RFRleVJJbGpUS1pudlZSTXM5VXJmcEt3TDVFd3p1MTJTQ2xlV2c0eWs5V1UtUWpiQktockpOajFINEZpMkczQkhheDB5OVFLNHRYN2JCalpmYVBNbzdORy1EX1Z0TGk5c3I4alhNc2FQRGloa0FYd3pjRGxJVlE?oc=5\" target=\"_blank\">Técnico de Recursos Humanos en el Consorcio de Bomberos 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">boletinbien.com</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-04T08:38:01Z",
+    "fuente": "Panorama Nacional RRHH",
+    "categoria": "Mercado",
+    "empresa": "Desconocida",
+    "ubicacion": "Consorcio de Bomberos 2026"
   },
   {
     "titulo": "El Ayuntamiento asegura que el tiempo de espera en el padrón ya cumple la ley - elDiario.es",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYzNWSFRmMldTTU5ZRkJuNFRkdjJwWUQ0RzlUTDVOSWRHdG1mMEFjNHBnemJIWm02UWU5VFVuTUFMeXlEbTVWSlpiQnNSSVdEbXo5cjUzaHpweUpFSDIxUGIxSVpIaXZ3RTczVlViRWx6azZydTlRZDBaV2gyOTZ1S0l3d1h5bG9qWkZGX0NCRUdaLUxDVU9USW5Ua21MZ3FYdXVRN25ESU1kTGhuOTBodmdRZ0NlMEYw?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYzNWSFRmMldTTU5ZRkJuNFRkdjJwWUQ0RzlUTDVOSWRHdG1mMEFjNHBnemJIWm02UWU5VFVuTUFMeXlEbTVWSlpiQnNSSVdEbXo5cjUzaHpweUpFSDIxUGIxSVpIaXZ3RTczVlViRWx6azZydTlRZDBaV2gyOTZ1S0l3d1h5bG9qWkZGX0NCRUdaLUxDVU9USW5Ua21MZ3FYdXVRN25ESU1kTGhuOTBodmdRZ0NlMEYw?oc=5\" target=\"_blank\">El Ayuntamiento asegura que el tiempo de espera en el padrón ya cumple la ley</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">elDiario.es</font>",
+    "impacto": "N/A",
     "riesgos": "N/A",
     "fecha": "2026-12-01T10:51:32Z",
     "fuente": "Panorama Nacional RRHH",
@@ -684,6 +684,18 @@ const window_news_data = [
     "ubicacion": "Banco de Sangre de Canarias"
   },
   {
+    "titulo": "Rostros Humanos que dejan Huella: Momentos únicos de una noche para el recuerdo - Foro Recursos Humanos",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mR1ZMbXpybmw1bmxxU3NkUzh3TlhqXzdGUGwzV1NfY2puZkFKUENpeUJYd2wycHpSb28yTWs3YnQ0aHJmcmxlc0Eza21lV1gybnBoMkhkS2VtbzgxeTlmYVBiS3NYRDNld09MbVd6NmlMbzJlcGdJ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1mR1ZMbXpybmw1bmxxU3NkUzh3TlhqXzdGUGwzV1NfY2puZkFKUENpeUJYd2wycHpSb28yTWs3YnQ0aHJmcmxlc0Eza21lV1gybnBoMkhkS2VtbzgxeTlmYVBiS3NYRDNld09MbVd6NmlMbzJlcGdJ?oc=5\" target=\"_blank\">Rostros Humanos que dejan Huella: Momentos únicos de una noche para el recuerdo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Foro Recursos Humanos</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T12:17:56Z",
+    "fuente": "Panorama Nacional RRHH",
+    "categoria": "Mercado",
+    "empresa": "Desconocida",
+    "ubicacion": "Huella"
+  },
+  {
     "titulo": "Personas y empresas que dejan Huella en RRHH: Los 21 Rostros del liderazgo humano - Foro Recursos Humanos",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82Rl8teUNyV0tsOUVHVmZDRk1WcHZmUk1oTWJEZVZnOHNBUktHMmxQakJkZ2NqM2NzcWVOWC1vSUp1b1BFRVZkUmsyMzhuXy1OSWNiNm5fdU9qT0FZOHBNQmdBTUJoUU1zM0FYWlZjUzA5dU5lRXBZejl0UGg?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
@@ -696,27 +708,15 @@ const window_news_data = [
     "ubicacion": "Huella"
   },
   {
-    "titulo": "Concurso de méritos para Recursos Humanos en el Hospital de Cee - boletinbien.com",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkhjY2lqZjVwUTlqZWEybDhzM2c5MExTdDZWMHlUMXd0alU2VGtIb0NxLUdWUndjdlNQcUh3d2pWb2xSaWxRR05BNGlNeENCU2o1eWhCcVUzSUk3cEY1TXQySWhsNk1HbFNvY00yb1M4VU40V0NZRk1kWVVUenh2SEkza0lMeld0OFVKMElXYjhnOEtsV2xvV2ZSTGdLdHBt?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "titulo": "El Miguel Servet busca jefe de Recursos Humanos por libre designación - boletinbien.com",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUFQeHlhTWdHQ0RfZnlDNVNjc3NWMjZZSkpyTHc3aXZyVmRqVVJqT18tQi1UemQzN0tBdmRCeFB5QVBKdDA3MkVVaUQ4bFFxMk5Iak9ETk1ndkxKRUptd1BIcHhDSXNzYlY5XzhVc2tVVVNhWmlpQ2lZazBncm1vUjVLc2tYRnM0NlZoRnVXQklZQmRWNWJBWmdia2tfTjZTNVRFLTYxWWFMLW5yRGRLelhhNnViMk1QaEljTnZR?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUFQeHlhTWdHQ0RfZnlDNVNjc3NWMjZZSkpyTHc3aXZyVmRqVVJqT18tQi1UemQzN0tBdmRCeFB5QVBKdDA3MkVVaUQ4bFFxMk5Iak9ETk1ndkxKRUptd1BIcHhDSXNzYlY5XzhVc2tVVVNhWmlpQ2lZazBncm1vUjVLc2tYRnM0NlZoRnVXQklZQmRWNWJBWmdia2tfTjZTNVRFLTYxWWFMLW5yRGRLelhhNnViMk1QaEljTnZR?oc=5\" target=\"_blank\">El Miguel Servet busca jefe de Recursos Humanos por libre designación</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">boletinbien.com</font>",
+    "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-30T11:23:43Z",
+    "fecha": "2026-12-04T03:41:18Z",
     "fuente": "Panorama Nacional RRHH",
     "categoria": "Mercado",
     "empresa": "Desconocida",
-    "ubicacion": "Hospital de Cee"
-  },
-  {
-    "titulo": "TECNOLOGÍA, LOGÍSTICA Y RECURSOS HUMANOS - Revista Logistec",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1YtS3RFeVBGWUYtZ1hfSmY3RVRnRDhrNVk4Q280VlQxWWJtdEFlOEkwNFpNYTd1Qll2N3NDOEZmNnZVWXRvTXlTTVZaekwwN2xMU1phcFQ0VEtvcEt5RDZyMmJSTkUyYUZtX3R1SktybW5XTlBEUnlTMThLTzh1bmkwUlZzdzNFbnFyWG80Y2RzdXk2RThIeA?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-26T17:33:44Z",
-    "fuente": "Panorama Nacional RRHH",
-    "categoria": "Mercado",
-    "empresa": "TECNOLOGÍA",
     "ubicacion": "Nacional"
   },
   {
@@ -744,28 +744,52 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Entrevista a Carolina González (Manpower): ¿Qué buscan actualmente los candidatos en una empresa? - RRHH Digital",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZEg1V1hrb016TkxLR0dMcDFETXN0dEkzaVpES2sxOHVoWDdFZm9wVFRrQS0ybm00aDNBRS1DaW9SenZQRTdEZkd4cDd3cllRdzBpUzQyUmE2c2tWcnczQkphVVB1dzF0OU1PNDY0dGMtZHQxdWZ0c0ZicjVJM2lEUzBCcl9ZRlNrZkJtU2NPS2IyaHdGNFpkNjAtbzdtRVdvWGEtNlNWNjdSWEVCOUNfNVpjSTJYSTUzU25kVEVtNTQ1cmJ0UHliNXdyVEZFNl83S3QzNUNR?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-30T02:34:22Z",
-    "fuente": "Actualidad ETTs",
-    "categoria": "ETTs",
-    "empresa": "Desconocida",
-    "ubicacion": "Qué"
-  },
-  {
     "titulo": "Fundación Randstad impulsa el empleo inclusivo en Canarias - La Provincia",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmUzcVc3QS01RjB5VUk2WG0zc3poR2tqdFZsLUVDc0l1SFBUUENlVVc0aWg1VEsxenptdkV6cWI5QkptenU0Wmg1Z3pPNlBrWG5DTUhTRkNIQmpkMC12V1dxNDR5aHpiTUFLWW1UVlcxWGxHdnlNX2tXV1A3bnVBMV9LNFdCTkJfMlc4cTQta1BIcWZoWl9TOHNnSGc1dDNCdldWU1ltUFRXWWI20gGyAUFVX3lxTE01NExRM1ZTN0VuVXlJdVctMmRUZEh6bm52ajQtUVJMS1BIUmdCdUFPLUg3RnZ4T0M4WmlySUtYZ1VwcUxTX1dDZUxBNE1hOW40MExFQ0t2VVJtZ2xUX2hENWZSU1ZLZnIxcldiMUpfY2lTOTl3ZEVUb0N3WjRITHlUTThEbm9YTjdjSjZqbEU3NkpXV05BdXU1RFRmY3AxeUZfY1UyNDUxaEwzVmN4eHhWWGc?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmUzcVc3QS01RjB5VUk2WG0zc3poR2tqdFZsLUVDc0l1SFBUUENlVVc0aWg1VEsxenptdkV6cWI5QkptenU0Wmg1Z3pPNlBrWG5DTUhTRkNIQmpkMC12V1dxNDR5aHpiTUFLWW1UVlcxWGxHdnlNX2tXV1A3bnVBMV9LNFdCTkJfMlc4cTQta1BIcWZoWl9TOHNnSGc1dDNCdldWU1ltUFRXWWI20gGyAUFVX3lxTE01NExRM1ZTN0VuVXlJdVctMmRUZEh6bm52ajQtUVJMS1BIUmdCdUFPLUg3RnZ4T0M4WmlySUtYZ1VwcUxTX1dDZUxBNE1hOW40MExFQ0t2VVJtZ2xUX2hENWZSU1ZLZnIxcldiMUpfY2lTOTl3ZEVUb0N3WjRITHlUTThEbm9YTjdjSjZqbEU3NkpXV05BdXU1RFRmY3AxeUZfY1UyNDUxaEwzVmN4eHhWWGc?oc=5\" target=\"_blank\">Fundación Randstad impulsa el empleo inclusivo en Canarias</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">La Provincia</font>",
+    "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-12-03T00:01:09Z",
+    "fecha": "2026-12-03T00:24:06Z",
     "fuente": "Actualidad ETTs",
     "categoria": "ETTs",
     "empresa": "Desconocida",
     "ubicacion": "Canarias"
+  },
+  {
+    "titulo": "Randstad prevé casi 30.695 contratos en Galicia para Navidad, un 10,7% más que en la campaña anterior - GaliciaPress",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ1JrenhqZjVfTUNCbG1KdTRFaHFJNmdhUVlBUmxLVjhLZnRIMTVDaXRLMkxHQVFjdHd5aDgwdEp1aS11V0NBX1A2OHlKWVZoLUVTZEpkN0ltbXowbVZveHE5OGZLUnY3MWRBS2FtYnVIa1VyS0JQalpZbDNXSXdsQllIM0dVUElfVXBJbXAxbHJkaElXN3kzY0hYLU1iR3duN1VFTWFWNVkyei1IdU5Nd0hva05qbmhsSXljY3g2aGZIVTdIUWFNWldlY05mb1JFd3pV?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T15:12:00Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Randstad"
+  },
+  {
+    "titulo": "nuevo SMI 2027, como proporción del salario medio, por CC. AA. - Randstad Research",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsQnpNMDhteDlCZDkwak43aGR1MnRGenBKOW1XajRWU1YzR2tlaUl4am05dG9zQmtxdGpGdzJhakIxeFVkWTAzaF9vNVdfY3JWNDh6S3BhcUVRNlU?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-11-30T23:27:01Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "La campaña de Navidad generará 590.000 contratos, un 9,1% más que el año pasado. - Randstad",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNME96NVVFcXQzVTdiMEF2dzdIMFNzenZiVkRMRC1YbHpqcFJNYnkyU0tpQXZsZGEwVEJZdFdGQS1yazJGc2U0U2c4ZjA4LXZ3ZEYtRnBlTUc3bklNR21zZG5xdklwa0h1QVpXeWlXeC1La1MwR0x6N29FN21KYmZWWjJpQWliMGFWNGxXM0s1TWRqQThyUUx1aVZ0MWZsVTE0cWZYdktrQnpCMTg?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T10:05:48Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Randstad"
   },
   {
     "titulo": "Fundación Adecco reivindica que incluir también debe ser lo normal en el empleo - Heraldo de Aragón",
@@ -780,6 +804,30 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
+    "titulo": "Randstad estima en más de 18.000 los nuevos empleos en la campaña de Navidad - El Nuevo Digital Murcia",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmV4NkZFbllrcGZQOHJTaTRmNmQ1U0x5NzdadENrSFotOURsaC1pY29acmlPUVN6NTBMRFdGRU01aUg5SV9LaXFMYlJRdFpCVGZwX3pBdTdHRUZreDZqTXo5Ti0yQnR1eUs4amRwdV9SeFUxa2RLc3VpdkhCN1BCbmdSVEhUeDh0S0g0RFFQd0w1WUhIakQwcmg2dFV2Y0ZvT3JpMXJCV1NJelRITXRBbGh3RTVkb0E?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T11:46:23Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Randstad"
+  },
+  {
+    "titulo": "Caja Rural del Sur se suma a la campaña de Adecco por el empleo de las personas con discapacidad - El Debate",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORGhyTFBvdk1yMUNHREdaQ2JUY09aaHhvSTh0dzJRNGZMM2Y2ODVuNTI5UmdKVjY3M011WXNSb25telp0UFlicUtJY3ZXdXhyMGhPbWk2T1hLVlVUQnNkZXhBcFZEeXI3ZTc1bzlabGNzVEtjSUF3UTVhTFNzTDBxWDB0SENaRnRTQnNOakhZaEdxbmM4M25oNFRzbGl1STZhNF8zYWVOcGJSLWJMcGp3WnRrUkYyS3NYaUFWQ3dNbVZfaHJpWkZvQi1mTlRPc3JMMUphTHRRNkY4VWfSAeABQVVfeXFMT0pqbkwxUnI2Q2ktUXNMZE90by1zeXl5Z2t5UVFqaW5ISzB3SUM5alZXVWpRbi1rM1J1aXV3WEJ0YmlBVVBYY0JqSkhHU1F5cXJvMkZBbGg2eGI1dTZTTHdnYlZKRGpWd1kyeTd6YlhiMHBnRGUwd0VPaGhQQTdrQ0xjQ0RncGE1Zk5ldDBndkxzODc1NHB5ejUzbVk3b282WmtNTXFaTVI5ZHhzcHZxNzFydTVGaHRmUmpDekhfNkYyc3lhdlRUR3RMcV9lX1NEYUdlRXFmQUtlMEF5a0FrU0k?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T14:49:24Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Rural del Sur"
+  },
+  {
     "titulo": "Fundación Randstad lanza una herramienta que ayuda a las empresas a detectar barreras en los procesos de selección - Servimedia",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVExDVmZPejZkbUQ2dE92WS1PMG5ZS2hxckdJOUpHdlhZOWxNOU96NTQxaVdlcmxWYWVReHZNZkdlX1lCSER6RVNPWDRZLVNYS1dCTTl0c21lTGJpTzF3bC1oNUlqY2poRHB6M0pjVG1WQmhNZWVraXhGQUNYY1p6MndMU0psMURnbDdPendnT3NIUDdfdldWZFFuT3EybVZiM2EydTIxaUdJZm5neDQ3SU1QX3JqOEtiWFZnanZ3dk9RVWpjY2J0YXZXVnNLa3hERVhiYQ?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
@@ -792,10 +840,34 @@ const window_news_data = [
     "ubicacion": "Servimedia"
   },
   {
+    "titulo": "Randstad prevé 7.200 contratos de Navidad en Cantabria - Ifomo Noticias 24h",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeVBQalMzQV81LVlpS29BMjViaUV5MEJPTHpqSml4aGxUWmdNdW9hRE9feHZIRWJNUktlWnFWOXl2UmhlM2VfandGcXZQNU8tQy1NclBBSjB0ZWtneG01UUJfbmdVQW03QjlxLXFzNmMxOVQwSXFFMWpEZF92OVY4dHNxQU1tWHBEd250YU9weVRIeFNkRlZZUlpkNFhfV3ZuTnFiVktVYjBvd1kyZTBGclRnbDQ3UHFSSkgwdEpkTFhlS3M5RThFV0ZqTGMycGlyWDlQR1BJbEp6UdIB3wFBVV95cUxOOWlZSW5ZampMa1VYaGNZMmJkcmc3WXY3bno0ZWZwVjVpSkk1d0dJWGR2QXp0b3Z2dDFDdGRUTHBpUUNzSUJmR2ZTYVY2VHdHMTVuZENtdGxjS2d6Y1F6UFlPcDNxc0xuX2FFcVNQTEoxRWo5LWhBM2l6eExyVVdfUGUxV3RQdEFMN0NuRDJiOGNnN0d5MHd2QmV2Z3dja0hjUkRwUWpqU203eGNZNEpzVXNpa01EVWpEeFJIYlBvZjZTRzFwZER0VnBPUWlrTjBuZER6c0RPSWRxRy0wOHc0?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T10:13:12Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Randstad"
+  },
+  {
+    "titulo": "Eurofred Group y Fundación Adecco promueven la inclusión laboral de las personas con discapacidad - Construnario",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVUVoeXRtdlI0RngtdEZ2SDduSlMtZkljb3lMNTRjMWJlejU1T3pTM1NJd0xfbHpRVE5YVTZBeHdia1FLd3F2RTRtb2FKVTdlLWZpTDh2RGJJQ0hGUFd5UmtjcGFTcWMway1HZVhjZEVDcWJtYUNIT1cxWHZNREUwa0xtaDc4dElYQ3ZMMkwySkswRDIyd2ZyV01HQXZHbkFaMFc0a18xb1hRYk1CT0hWclhtb1dpSVdIRGMzenNlOW9OSHFFSnVmU3NFc0lEdGtncFdGdkNXVQ?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T23:19:53Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Eurofred Group",
+    "ubicacion": "Nacional"
+  },
+  {
     "titulo": "La Generalitat Valenciana premia a la Fundación Adecco por su programa de empleo para víctimas de violencia de género - RRHH Press",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjR0MHg3SnlfbEZzeVFfX1M2OXBnYjBibC1aQlREbl9rS2p6WFhrbk9VOTdhWm04SWhLTnAzVUtpVlNGR3VwTHNvSUJRUHhxV3Q5U24tYXZlaWozbjhBRzYyTmNPdnk3REk4RTlyc1gwcnBaZFVDSk9TM1d4Y2JhU1h4Mk9udi0xTU80V3pJakx6OTE2MGtJNlcyamdxMWNZYzVSM1AxTQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjR0MHg3SnlfbEZzeVFfX1M2OXBnYjBibC1aQlREbl9rS2p6WFhrbk9VOTdhWm04SWhLTnAzVUtpVlNGR3VwTHNvSUJRUHhxV3Q5U24tYXZlaWozbjhBRzYyTmNPdnk3REk4RTlyc1gwcnBaZFVDSk9TM1d4Y2JhU1h4Mk9udi0xTU80V3pJakx6OTE2MGtJNlcyamdxMWNZYzVSM1AxTQ?oc=5\" target=\"_blank\">La Generalitat Valenciana premia a la Fundación Adecco por su programa de empleo para víctimas de violencia de género</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RRHH Press</font>",
-    "impacto": "N/A",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
     "fecha": "2026-11-29T08:58:40Z",
     "fuente": "Actualidad ETTs",
@@ -804,16 +876,16 @@ const window_news_data = [
     "ubicacion": "Generalitat Valenciana"
   },
   {
-    "titulo": "La Fundación Adecco insta a las empresas a promover entornos accesibles e inclusivos durante su Semana de la Discapacidad 2026 - PR Noticias",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUXVjN0YtdWhGa1RhUk10Y1pqbUlFdFBidmpQRVU0VVEtUDlIRGlCN0x2YUtHWUNxVzRIRE1vbXNzRnVfcDlfdjY3MWowY3FzcVZSMTVoc1otY3hpRWxqcmJ5a3JjMGFuc194OXN4RlJCcGVGWWFXSmRlc3hxZEpVc2U2Mm92b0s0M285aFVZVVhiUGh3bVZYZ25LT0RtU0Z2Vms0UFRDRDVkVy1UTWhUME1Gam94WE1ETjdqWFVsZk05aGVlcnRia2lreFF4V0JBMjRYX25KMlFra1diVEtpNnRiVXVVYlVaa0Z2NUZLaThXQXNaTVBfZ0JjRdIB-wFBVV95cUxQUXVjN0YtdWhGa1RhUk10Y1pqbUlFdFBidmpQRVU0VVEtUDlIRGlCN0x2YUtHWUNxVzRIRE1vbXNzRnVfcDlfdjY3MWowY3FzcVZSMTVoc1otY3hpRWxqcmJ5a3JjMGFuc194OXN4RlJCcGVGWWFXSmRlc3hxZEpVc2U2Mm92b0s0M285aFVZVVhiUGh3bVZYZ25LT0RtU0Z2Vms0UFRDRDVkVy1UTWhUME1Gam94WE1ETjdqWFVsZk05aGVlcnRia2lreFF4V0JBMjRYX25KMlFra1diVEtpNnRiVXVVYlVaa0Z2NUZLaThXQXNaTVBfZ0JjRQ?oc=5",
+    "titulo": "Adecco y el Ayuntamiento de La Línea impulsan un programa de formación para facilitar el acceso a 150 oportunidades de empleo en comercio y hostelería - Revista Andalucía Económica",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPY21PbWpqSXotLTV6ZjNmaXRFaWNlbjBsTTZ3ckV0WVBYeEVWdzByTXhaUVNjNzNoc1pjTGtrWVJSdThBd21FQnlCX2U1Q1UxeUZpR1RfQVYwNkxnNjF0RkstTXYtODR5TUFlcnFPR3U2cEJaYjgxRjRIbEotYWhvTDNpWnF0OF9oeDV2emg0N0hiQ3BwY3NpaHZ5eDdXM0ZBa2JrZTdLMEJObTBfdkNpYjRDNmxrVTdLVWlyaDRaT3I2OXNiNW55QTFURm5IVzZndkt0ZzNqdGFjdVo3TkdMWmZVNU1iQWVEQzNLV0pIbmZMRWpVeVRRYTZObkY1a1VZU0tHekNqR1ZoamlNTlJv?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-01T12:32:21Z",
+    "fecha": "2026-12-03T14:16:38Z",
     "fuente": "Actualidad ETTs",
     "categoria": "ETTs",
     "empresa": "Desconocida",
-    "ubicacion": "Nacional"
+    "ubicacion": "Ayuntamiento de La Línea"
   },
   {
     "titulo": "GAMERGY Madrid 2026 impulsa el talento y el empleo en gaming en IFEMA MADRID - IFEMA Madrid",
@@ -828,6 +900,42 @@ const window_news_data = [
     "ubicacion": "Madrid"
   },
   {
+    "titulo": "Eurofred y Fundación Adecco promueven la inclusión laboral de las personas con discapacidad - Interempresas Media",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR00xeHhfR2g1VUZnZm1YUGlmQmZYaDZ3SWU1aFZKQ3U3dlhPM2lyNEx2Y1NBNFpPNEJVVU1Ycno3R2h6eHNqendfaHJTQVBDV0VQUy10cG5pal9MRE1JY2ZXTzMwS3gwcFFiU085QUg5ZC1kdTE1SU1JNlZ1a1UtUlNLTnZKYURjZ19salJ0TWJxeEx2cVo5bllCRjlUSXdiaTl4RlVuNjJiTThvMEFLYXg0dUJHLTR2YkgyZVFGMjBlaDRNYUtGT09UM1JEeFVWeXBVOUx3SQ?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-02T14:00:19Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Sala de prensa - Randstad",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSjRXb1IzdWNnb0tQYjJTaFpLTU5lczE3QkR6YWx6eXAzdENiaTJUTjgxMG1Yc0U1TkNvOHlnX1FCV2c2ZDVYZDB2a01CcFBoVzdaRV9wMjBhS1QtN19xZFF4c0hQWEhEalVhZnluOVJqSGpCT3FlUk1ycnUzaGt3WnV0SnlaUUk5THlIRkdaV1c3djFySVpxVHJNNDZMNFZ6TjZ5QWlmbDVTbkhVM0ZLRS05eExKLUZoYkVv?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-04T10:46:53Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Randstad"
+  },
+  {
+    "titulo": "Fundación Adecco denuncia en su última campaña las barreras laborales de personas con discapacidad - Diario Siglo XXI",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSEh1Z1RhQXh1TXpoX0RQd1NOaVItb3JONEVleFZEWWdkM29tVFI3TVpfRXdGQnV0NG85NzJYOW4wdnFNQ3dQQWJUYUk2Rmdnc1RuZTJvNHJzU2hHN1dRUW5pOGFTLTJrSzd5R0NRSmxOdmxNdTJ4b0VCVjREVXFndHJaVElFcnlaamdPcFdraTJQeFJ0RmhOYUxFdWctV1dKWG9mNHRaUkZncUVjdlZmZEZrbnl5NFpnMml0cXR0MGpReVZPMVctTEJkT0luM0tCcERaRlVKZlUyb0lM?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T09:49:00Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Nacional"
+  },
+  {
     "titulo": "El 'Golf Day' de Eurofirms Foundation reúne más de un centenar de personas para impulsar la inclusión a través del deporte - La Opinión de Murcia",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR2ZQVDBPS2N0NmxiNkJMZnFFZnA0V0NuRmJGdDdEc21BdTgtZXFtaUN2VGxSeFFFS1ZnamEtRE51aHVFemUtUDRVako4MmE2cDBWSDVrOFhzWFpONnh5THE3V0x2MmhGZ0VRWGxJZmtuOGgzXy1oVk53YTkxM0c5SXVta09kblMwelEzOGMyV1JqYTk2YmVnMkI5Vzlpc2JRenN3QmJsOHl2X1JldWp0NDZSazJTby1PNEN4bnBsM1lwMnlwN0EwTFZMQWlHV3VwTVAwYS02Y2J0MWJOdlA4bnpOWE11TXdUV3dBdFNSckNxQ0c1c2Z1c9IB_gFBVV95cUxON1RhVUgyQlNTMHlBenZXU0dINXBpMzNVcUNOZy11TGlDd1dvQWpIQzZrYTd2Q2lTOFVRanViZWtzLUdxOFVwLW9VWkxpajhVZkxaMFkxWEplM2NtcnRUanhISndQT2QxSVQybm1fN2RvcXN6R1lzeVVxMXFIYjhtWjRJQWxBbDNaNjUwWERXcE8yZU1pVnotM2p4enluanNlck1RWGtkZ2tCSGdiSHZUMnM3aHVwcXI1ay1PcDdKWVR6Z2UySUlIeVVrblZlaTVTRUk3VTJNaHhaVHAwR2dmX2h4aFctOUNiRFZjU043ZFI1djhmX0J3Q2xtMTRTUQ?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
@@ -840,12 +948,12 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Eurofred y Fundación Adecco promueven la inclusión laboral de las personas con discapacidad - Interempresas Media",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR00xeHhfR2g1VUZnZm1YUGlmQmZYaDZ3SWU1aFZKQ3U3dlhPM2lyNEx2Y1NBNFpPNEJVVU1Ycno3R2h6eHNqendfaHJTQVBDV0VQUy10cG5pal9MRE1JY2ZXTzMwS3gwcFFiU085QUg5ZC1kdTE1SU1JNlZ1a1UtUlNLTnZKYURjZ19salJ0TWJxeEx2cVo5bllCRjlUSXdiaTl4RlVuNjJiTThvMEFLYXg0dUJHLTR2YkgyZVFGMjBlaDRNYUtGT09UM1JEeFVWeXBVOUx3SQ?oc=5",
+    "titulo": "La Fundación Adecco insta a las empresas a promover entornos accesibles e inclusivos durante su Semana de la Discapacidad 2026 - PR Noticias",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUXVjN0YtdWhGa1RhUk10Y1pqbUlFdFBidmpQRVU0VVEtUDlIRGlCN0x2YUtHWUNxVzRIRE1vbXNzRnVfcDlfdjY3MWowY3FzcVZSMTVoc1otY3hpRWxqcmJ5a3JjMGFuc194OXN4RlJCcGVGWWFXSmRlc3hxZEpVc2U2Mm92b0s0M285aFVZVVhiUGh3bVZYZ25LT0RtU0Z2Vms0UFRDRDVkVy1UTWhUME1Gam94WE1ETjdqWFVsZk05aGVlcnRia2lreFF4V0JBMjRYX25KMlFra1diVEtpNnRiVXVVYlVaa0Z2NUZLaThXQXNaTVBfZ0JjRdIB-wFBVV95cUxQUXVjN0YtdWhGa1RhUk10Y1pqbUlFdFBidmpQRVU0VVEtUDlIRGlCN0x2YUtHWUNxVzRIRE1vbXNzRnVfcDlfdjY3MWowY3FzcVZSMTVoc1otY3hpRWxqcmJ5a3JjMGFuc194OXN4RlJCcGVGWWFXSmRlc3hxZEpVc2U2Mm92b0s0M285aFVZVVhiUGh3bVZYZ25LT0RtU0Z2Vms0UFRDRDVkVy1UTWhUME1Gam94WE1ETjdqWFVsZk05aGVlcnRia2lreFF4V0JBMjRYX25KMlFra1diVEtpNnRiVXVVYlVaa0Z2NUZLaThXQXNaTVBfZ0JjRQ?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T14:00:19Z",
+    "fecha": "2026-12-01T12:32:21Z",
     "fuente": "Actualidad ETTs",
     "categoria": "ETTs",
     "empresa": "Desconocida",
@@ -864,6 +972,18 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
+    "titulo": "Randstad estima que la campaña navideña generará 7.200 contrataciones en Cantabria - El Diario Montañés",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZGk3cTRVck9PZjVZUzFFcnQ5bFlHYXZDRDNrbjE5LXdYR01YRGlZb0szMjh5dTlMVVhPbUFWTEZiN3RDdnlDZVRJbFM0MlYtclhENkprajJxSldxekNrTUNFM3V2ZHp2RGd0LVFCVVVBMFRFYjRCa0J1UFJVZTZnMldqdWZUYjNocXF3d2xzckI2QzJVNXlrV0RzWFItZXVYNFMySDcwM1lMcUZMU3VYclpoT2F1VTBlRWtFNm1idDVjRVAzUDZqVnU1RmNwUQ?oc=5",
+    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
+    "impacto": "Análisis IA no disponible o texto insuficiente.",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T11:57:07Z",
+    "fuente": "Actualidad ETTs",
+    "categoria": "ETTs",
+    "empresa": "Desconocida",
+    "ubicacion": "Randstad"
+  },
+  {
     "titulo": "Una compañía global busca Marketing Specialist en Madrid a través de Manpower España - EXTRADIGITAL",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNXlUZ0tHbHFLNWxfN0JOOUd2NEhkLVNOMmQzUFNHS0VvRjBhQklJYTl6Qnd1MjJOS1VlVUZlWGJuNEdITnMwUllCTFREa2pPakR6b3F5eEVtNFVUX3dseUIzZFgzbmI2MTJPQl9GV0w3UUVOeFpYQlB6NGc2cTBFOXhzTlcySXZMZDBKY1B2SzFLOFNxazBKOW56MFZVeWx5TGtiUGZpLVFkek9mU2lWM1M2NXRndndQZ3BRQ1JrLXE1dw?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
@@ -876,16 +996,16 @@ const window_news_data = [
     "ubicacion": "Madrid"
   },
   {
-    "titulo": "La Estación Experimental del Zaidín y la Fundación Adecco acercan la ciencia a las personas con discapacidad con una visita a la exposición AR-CIDI - Granada Hoy",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3c2Vl9ES1Z1VWFaeHBOWDE4aTc1bG9pWk9tdlFEYUhKNUUxUmZZbkpXSUdlSGVieUc4V3NWcFdrUWw5MXd6Yks5Q1VZUXA3MjFweEFFUHFjOUt0WEJ4d05PYnF1c2ZKaE1sZ1ZfVkVWQVRLMjgtdzk2M0FwLUFwTVBObU40Q3JvSkY5MXJlMlZaMUphNi1PTHJLdy1hclZPOHN4OdIBpAFBVV95cUxPV3c2Vl9ES1Z1VWFaeHBOWDE4aTc1bG9pWk9tdlFEYUhKNUUxUmZZbkpXSUdlSGVieUc4V3NWcFdrUWw5MXd6Yks5Q1VZUXA3MjFweEFFUHFjOUt0WEJ4d05PYnF1c2ZKaE1sZ1ZfVkVWQVRLMjgtdzk2M0FwLUFwTVBObU40Q3JvSkY5MXJlMlZaMUphNi1PTHJLdy1hclZPOHN4OQ?oc=5",
+    "titulo": "La campaña navideña generará en Galicia casi 30.700 contratos, un 10,7 % más, según Randstad - La Voz de Galicia",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTDZIMllZd1k3MmNvOGNpVF83bVQwbFRINlVKNjJHOXFuVEtnQ21YMnF5dk1vRDNGR2tmX3VCaDQzZFJkaXNTYzJPVW9qdmh5eFQ3RGxlTmVPNlkzdkdtNVVKMFhYWHdKWmg0OEt4V0kyRWVxX3BGY0JmeFFha2xpUndldmtGY0dTaUoyX0J3QXpJc1FsYUFpYmp4QWlOVFRoNE55ZjI0RjhtSzE5TTBNcmt3TW1IajRxeVpaTnJ1M0dXOElZYWR1dWVnUHNoaVY0ZjFraTFVQ1pUc0NZTFdvendna3LSAYACQVVfeXFMUE9BcVFSeDdna1AtMkJJcGdVME9LblJBcjRrVGtwUTFYTVY4T3lfcXpLMUhNQXpHX3h5Y3lXTDFDa21NdVVJX21CY2RjRDlLazlDajZYV1k3TUxreHEwRllxQlU4RTFvemV1eU1BUzc5MFFBNVlxNnVHUzRVS2txekNISFIwVXEwWFRMZkVCNFZ5ODRreHJoZ25sREE2WEpya1JGOWJGUWY2MmVNWUZOYXN2N1hMdkFSY3pHYzRYcEN4Qld3eFNJbjZQMWxmREdmYTctbEVySFdWVi1zQmVGZkItNlpDUlRCaFQ4eUVuc210Q1Q3LUc1a1ItdDNYTGYzQQ?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T17:20:42Z",
+    "fecha": "2026-12-03T16:51:07Z",
     "fuente": "Actualidad ETTs",
     "categoria": "ETTs",
-    "empresa": "Estación Experimental",
-    "ubicacion": "Granada"
+    "empresa": "Voz de Galicia",
+    "ubicacion": "Galicia"
   },
   {
     "titulo": "Más de un centenar de personas comparten el golf para promover la inclusión con Eurofirms Foundation - Corresponsables",
@@ -900,16 +1020,16 @@ const window_news_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Adecco prevé que diciembre sume hasta 60.000 afiliados y reduzca el paro en hasta 35.000 personas - Demócrata",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdXg2WjFLN1AtZGpzQk9OUFRTb0RKaGpLRFBjVnBoU19jcDJRcmpHM2dpYUg1OTFVRkxpajhiR2h4OS1WdTF5bHJWdnpNcF90TTFlazhnMGkwbWhPaVNSOEtzcHRpcnlaTDNLSEdrYzlveTdYQUd1dXVOa2pIanNJdWp5Q01PQ0VvUlJSYW05bUdSVTl5UEE3N2NEOXp5akZscEVFYklfbUFzSlUzZnI3QTZ2dEtXaGo1elBBTEFxWU1nZmE5MDZYSHd6ak3SAdIBQVVfeXFMTzg3RjM0bHBQbnZSczZsRHd4S2Q5MTlqazB6YUcwall3bzg5OEc4bDliWF8tT1NqSjlXRzg5eXdVNmxtX05aN3daU3FVSWpBNHZSV2NBeEE5dllGd2xGVGk1Rk45OWNxU0VyX080M2FpZlcxR1I1Vl91b2I1eUFXT1oxTWJqYTFwYkF6c002WDduWkpQUUxDc0ZldV9JVEpESkJfQzdpOG5IeFFfTkxUZTEyenl6UXBUYzJPa0lvOVR2X1RaR3RTM21JbVFSb3FMVE13?oc=5",
+    "titulo": "La Fundació Eurofirms reivindica el talent sense barreres ni prejudicis - Actualitat - La ciutat - Onda Cero",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVWEyblBiQXVHMXItcFdWVnZnUEw4X1FxZGpjMUFodzhrTm0zQlQ1YnA4OE5QMlM3VjBxd2g5c2xma3BfcEwwd3EtMlQ0S2ZYTlNjc1dTbUQ2MUkxZkZPS2xfLXI2NDkzel93Z2pTb01JTlhhMXEzTkZqOUZVSTVZdHZBSWF0YnlwS1dxczdRbXRpdGFab1QtUWR0V0RrRUpzN2c5aXFjVXh1aW1tNnE1UFo5WER0MlplN1FvdWFJdVpQY01iTWx3VHNVY0xzTFVSQVJCWDJoZHhVbXZabXZCUlFrRVgtQkZDRjk2MVFiWmJJSDFSZ0FhdGNtVXU5VV9fN3ZIYUVwSG40Mm5US2lj?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T10:15:24Z",
+    "fecha": "2026-12-03T13:21:05Z",
     "fuente": "Actualidad ETTs",
     "categoria": "ETTs",
     "empresa": "Desconocida",
-    "ubicacion": "Nacional"
+    "ubicacion": "Actualitat"
   },
   {
     "titulo": "Eurofred y Adecco promueven la inclusión laboral de personas con discapacidad - Marrón y Blanco",
@@ -924,135 +1044,39 @@ const window_news_data = [
     "ubicacion": "Marrón"
   },
   {
-    "titulo": "Diciembre cerrará con hasta 60.000 afiliados más y entre 15.000 y 35.000 parados menos, según Adecco - Europa Press",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbDJ2R3o0Qnp5UkFHckx1Wi1nbGtFUjVQdnBuNUJNSXNuTTdCQVpaUWlvcDR3Y0NyU0ZlZXJIVzBkN0kyRzlVZGZDTjIyYmZMMm1JTnlEQkFNaTAzbk1mZDBWckFtNWFCTS1NeFNCZmEyM0RIUXJnQUVzQ3BBU04wbm5ydENXLTVmVElOaE5DQXNfdGh4eHdIalEzMWV1dTZ1cmdtbE5qTXJUSzFvVUV1QVNhUTZxTldtVG9xZmVJWDlodTdNNE1fUC1fS0lvenpwU1J6d1ZFWXIwTENuUGwzalh3?oc=5",
+    "titulo": "La Mancomunidad Hoya de Buñol Chiva y Fundación Adecco presentan el plan de familia y personas con problemas de salud mental - - hoyunclick",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdW9FMVZxS29sNEEzZ3gyTmtVOTJTcVVDcWo3NnhMNVplb0MzQmlwTEtsWW5vd0lZa1lqajQ1NnJsNVVfMk1FSzl1MFkwUHVMNF9aZjlZaFhZU3FKcWxSN0lWaF8zUXZuWmF1cC1Ud0N5cDRPQmtzSHNic2VDS2h4Sjk0SWZteXNOVHB5d1BYRS1GR2RQdnllb01xTFQzRUJFUGYxSEZvN1g2REhWZWhRSEotazhBci1aNnlUSElCRjV5STYtc21MTnJGRXFTNmN6Sk41TU01WC1meVBXbXRZ?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T10:13:26Z",
+    "fecha": "2026-12-04T13:49:56Z",
     "fuente": "Actualidad ETTs",
     "categoria": "ETTs",
     "empresa": "Desconocida",
-    "ubicacion": "Europa"
+    "ubicacion": "Mancomunidad Hoya de Buñol Chiva"
   },
   {
-    "titulo": "España podría cerrar 2026 con un récord de 22,7 millones de ocupados, según Adecco - EFE - Agencia de noticias",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NM09MMnJ4eHNta2RIS0pPNmc1UkV4VEt0MEFieU5ISVZweGFjQkVaVjlfRW9wVTkwanBxd3MzaWlwTTlZaWpveXIwNE9ELVl4THo3b0cwSlQtNHRnV0JXdzA5VThHei1j?oc=5",
+    "titulo": "Semaf denuncia a Redalsa (Adif) ante la Aesf por contratar \"ilegalmente\" a 10 maquinistas a través de una ETT - Europa Press",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVWZyc2d1Y081SnZQUzlDbHFCaUZzQW9pUUsxbFNKaUdudFZqNGdyTHBwQVFlSE5XVUVFYTVOMEdQQzhsdEZHTmNpR2N5YnVvUzdEbTRnMjBiWjVzMHpDYnRqMjQybjY0ajhxX3hlc3pIem5ZWVFSMHVQOUdtUFFvSC01OG13SnJudVRGb2lDMUpxR25uWUZDTV9rZjdIOEJxR2JKeXZFa250UmpFNnJJR3lWWDh4T25oRDgtb0s4V0hJUDh3RFZKdEc3aEJoa2ZQYmRuek84REdNQkR3T1ZIVDhQUzlSa3c2VEg0SVpyUGxDdlNK?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-02T10:40:36Z",
+    "fecha": "2026-12-03T12:31:33Z",
     "fuente": "Actualidad ETTs",
     "categoria": "ETTs",
-    "empresa": "EFE",
-    "ubicacion": "Nacional"
+    "empresa": "ETT",
+    "ubicacion": "Adif"
   },
   {
-    "titulo": "La subida del SMI convierte a España en el primer país de la UE donde supera el 60% del sueldo medio, pero amenaza el empleo joven y de baja cualificación - Infobae",
-    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQNU5Hei0yUkMwbXdkbWlhR1Z0MmhySmppYWxyZkphVW9Db0RBSzQxckZ3SzRQbEt6SlVrUHV5Q2xrV3pKSkpHUVlEV2tUZ0VFTzl3UnktOHJkb0xSWDVBbjZFQ3ZaUVZVVnJFNFlIdVN3UklodS1fMFdBOVN0aTU2VnFRYkhEWEV0TVVxck9IVUFSTXRlZnlRc0dkRzVJMXowYTYzX19RTVJkLW1ZMzRQOHVyN05zVlU3eFZxNUYzQWNXZ1VSRUtVT2Q1VEtUak9uNUZVYjdhMWVTVE1DRDhMRUVBNXBzQkFNVVNJSG8ySk10WHBiblpWdWl5UWRjbU5BS0ljOHNEQ0x5c05UQ1RucXFnLVoxMUFraHVTVU42QTHSAbsCQVVfeXFMUG5zS0RpX1VwRlRnR0tJa1AwTW5Kc2gyZkNYVHB4dnhvQTd5YTRQUlo3VnVIQU52NXRhR25LOHlCQ3lNS1cyWDRwd0cwUk9zWDhBODEwaVMyNjZJUmtleGI5dno3bTEyM1RhMFhXTVZpUFlJQjU1Tm1XQ0t0N3FrMEZrcm9WeFlGZDVXSHAwdUo0elBhLW9ZbXRXUDhsSjRVVDNDVVZSZ3ppWEV0RHZtUEV1VE45QnlHbE83QjVvNmtIaWNpTlluMm1iMU9WX3JhUWhfcld4VmdFdkw2dUY4ZjU5ZTVONXZBZFd4ejNKcGJYWm1uVnI0ajlRLTg2QW5SbWxfdXk5MGFQQlNOcFRlNlljdS1mbFlScGRDS0JUVUtROUFrQXBGM3M5ZG9wU1JndmdmUEVBX0tFbC04?oc=5",
+    "titulo": "Adecco prevé que diciembre sume hasta 60.000 afiliados y reduzca el paro en hasta 35.000 personas - Demócrata",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdXg2WjFLN1AtZGpzQk9OUFRTb0RKaGpLRFBjVnBoU19jcDJRcmpHM2dpYUg1OTFVRkxpajhiR2h4OS1WdTF5bHJWdnpNcF90TTFlazhnMGkwbWhPaVNSOEtzcHRpcnlaTDNLSEdrYzlveTdYQUd1dXVOa2pIanNJdWp5Q01PQ0VvUlJSYW05bUdSVTl5UEE3N2NEOXp5akZscEVFYklfbUFzSlUzZnI3QTZ2dEtXaGo1elBBTEFxWU1nZmE5MDZYSHd6ak3SAdIBQVVfeXFMTzg3RjM0bHBQbnZSczZsRHd4S2Q5MTlqazB6YUcwall3bzg5OEc4bDliWF8tT1NqSjlXRzg5eXdVNmxtX05aN3daU3FVSWpBNHZSV2NBeEE5dllGd2xGVGk1Rk45OWNxU0VyX080M2FpZlcxR1I1Vl91b2I1eUFXT1oxTWJqYTFwYkF6c002WDduWkpQUUxDc0ZldV9JVEpESkJfQzdpOG5IeFFfTkxUZTEyenl6UXBUYzJPa0lvOVR2X1RaR3RTM21JbVFSb3FMVE13?oc=5",
     "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
     "impacto": "Análisis IA no disponible o texto insuficiente.",
     "riesgos": "N/A",
-    "fecha": "2026-12-01T09:26:00Z",
-    "fuente": "Actualidad ETTs",
-    "categoria": "ETTs",
-    "empresa": "SMI",
-    "ubicacion": "Infobae"
-  },
-  {
-    "titulo": "Tener un título universitario ya no garantiza el éxito: Manpower - El Sol de México",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdFdLWmM3NW90Q0RvdktqMGZCelIzRTVZNUFyVkRQVDVlMzhRSkl5NDVKcXhCdnE0T0lSaGlHN1VWWDdYT19HTXlIbFBjdllId1NBeWozNDlVM21ab3pnb2J4bFAtNGRNUzdLdklmcTNSYjJTZm5RUVk4UGpZS19QZDJqb2t1bGd4NVluUTZHYng1bUpfLTBJeXFnazN1OWFXaWNpMFVUVW5tZzBDSVJpZXNoRko?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-11-30T01:10:03Z",
+    "fecha": "2026-12-02T10:15:24Z",
     "fuente": "Actualidad ETTs",
     "categoria": "ETTs",
     "empresa": "Desconocida",
     "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Comfenalco Tolima y Adecco ofertarán 200 puestos de trabajo - El Irreverente",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZi12c2xpZ3ZSTXUxbDJaNzU5X21ZWHhySUJMVTRiTnpBT1hfczhKdUotV2Vvb2hOVEZmWUNDbjZSdzJBMjNlUldNbmVQNGswMEt5YkF5d0pRVFd4dzh0dUlPZ2dlRVBEOFJfekdhM2NYZFVhNUtVcTVUMHhsRktpU3otclRxNlNBd1NDVDNFcWNoZ2NfYmln?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-02T20:17:36Z",
-    "fuente": "Actualidad ETTs",
-    "categoria": "ETTs",
-    "empresa": "Desconocida",
-    "ubicacion": "Comfenalco Tolima"
-  },
-  {
-    "titulo": "Operarios de Bodega Supermercado Copiapó en Randstad - Supermercado Al Día",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTVIza1pBcGNLS19hN1NXTDd0YUljaE05ZlBRXzFtVTNGX0I3Z1JyV3lhc3k2UERSVWNmR2puSGNTUHFoaGFEMmF6R201UlVXaDBaU1phZ2RqUDZvRkFmakdYQTRKd2lpckxGWGtlRDJ2TnAyQkY5QUxrcC15bEhTRzlfZkx2bFQ4OEY2ckN6QkhvZ2hBRzAwenVmWQ?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-01T03:00:00Z",
-    "fuente": "Actualidad ETTs",
-    "categoria": "ETTs",
-    "empresa": "Desconocida",
-    "ubicacion": "Randstad"
-  },
-  {
-    "titulo": "Capacitación Cajeros y Operador de tienda - Supermercado El Monte en Adecco Chile - Supermercado Al Día",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMHRQWUdpdXgtSEZDVXRZVzRtbS1xeUdKNDJUWGp6MWlPaGZ1Q2x4REdpdzh2QzljdjFWazVHUFd3U3ItcVhQTDhpQTV2SzZoZUlJeXljeFVSM1JfNUxRLUp2UDZRZl9taUNWS0NteUpfQWhkbTdyOUpvMnpSTUtmRWpvazFkM205TmtWMEZOU3RyOERPa1Rzc1NuME03dS1EV2R6QWt2YkJ4OEJYaDF0Z29MY0pIOF9xRFdyWjUwSQ?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-02T03:00:00Z",
-    "fuente": "Actualidad ETTs",
-    "categoria": "ETTs",
-    "empresa": "Desconocida",
-    "ubicacion": "Operador"
-  },
-  {
-    "titulo": "Reponedor Nocturno - Supermercado Quinta Normal Ingreso Inmediato en Adecco Chile - Supermercado Al Día",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbi1EQ3RwN244NllvYTRDa1RXTnJXOXRZcGhUXzktLUQ1MERBWHRNcXBRR0Z4OFpfUmZZQnpwSjg2N0pkV0djT3czVlJKb1lUZm5JeU13cjMtVHRpYjlwYXNfdnV6MlBubHNWVzVnZXJBZVNId1V6Rk5HUHhzY1l1c3dJMkV0MlA1SEtYMUNTTlZ4ZXluYnAxWHphYk0zSlJMSDF0LXJlOHVqc1kyLTZuN3JIVENHTThCMXZGMC1TVQ?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-02T03:00:00Z",
-    "fuente": "Actualidad ETTs",
-    "categoria": "ETTs",
-    "empresa": "Desconocida",
-    "ubicacion": "Reponedor"
-  },
-  {
-    "titulo": "Comfenalco Tolima y Adecco ofertarán 200 empleos en Ibagué este jueves - Ecos del Combeima",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUZfdm9VSmI3RzRCY08zcm5xYXFEYW05b2tsakVLd001Tm5jZnhPVUxDYlkxMkxESWlYTFpJUE96Tl9FckpfLUN1SkN0VjFOQmNSakNVQVZwSloxN0RHQkFvY25GeUd1SkRHbzN3NEdrS1EzalVlcmlEMzkwekZNX1BoYTBybzNHZ2pVWkp6U3Rld2VHa01WOHp0OEo4YXhmdkNJNXZQMkllaHllSXRoN1hXaS1CUGV5NjZmUHZn?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-02T22:01:50Z",
-    "fuente": "Actualidad ETTs",
-    "categoria": "ETTs",
-    "empresa": "Desconocida",
-    "ubicacion": "Comfenalco Tolima"
-  },
-  {
-    "titulo": "¡Atención, Ibagué! Comfenalco Tolima y Adecco ofrecerán 200 empleos en jornada de contratación - Tolima Online",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWRpWDdERlVMN05rTjJDQS1PV3ZfN05DYzBCcXhtVkZBRmZvVUc0M2JtelltSk1xZWF1RW5HQTVzQlpQT25ISzJ0Rk9BQ1lmNlZBZ1Q5OFZuRDVwb1RkZmx0ektDN1hiUDZvZm03dVpGUnNITnFBY3NUc1JKT0VLbFN2b25BODRIU3BIOUlyTWxjNTJwUE1KT3hKTWNFTkVzSFlFeG5XVGExQUZuWC02UGpRR2VpcDFz?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-02T20:17:27Z",
-    "fuente": "Actualidad ETTs",
-    "categoria": "ETTs",
-    "empresa": "Tolima Online",
-    "ubicacion": "¡Atención"
-  },
-  {
-    "titulo": "Comfenalco Tolima y Adecco ofertarán 200 empleos este jueves en Ibagué - Don Tamalio",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vLTJsSFB3aHd2ZXl1SWR0Qk0talYtMU5jeHFCOVNtU215SExWczBEUVljbzBTbFFpTHJGR2NpWGFzSm1XTEZkYTZaME9fVEc2YWF5a0hLbHdlZ0ctVW10NWhkcG5vZUtsbFQzMTlNd0NuTWFyeWc?oc=5",
-    "resumen": "Configura la API Key de Gemini en Github Actions para desbloquear la IA.",
-    "impacto": "Análisis IA no disponible o texto insuficiente.",
-    "riesgos": "N/A",
-    "fecha": "2026-12-02T17:29:12Z",
-    "fuente": "Actualidad ETTs",
-    "categoria": "ETTs",
-    "empresa": "Desconocida",
-    "ubicacion": "Comfenalco Tolima"
   }
 ];
