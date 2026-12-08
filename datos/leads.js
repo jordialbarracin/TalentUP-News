@@ -1,5 +1,29 @@
 const window_leads_data = [
   {
+    "titulo": "Urbanismo prepara nueve plazas con 17 vacantes y ofertas de empleo pendientes desde 2021 - Faro de Vigo",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1k1OVJmZlF3TmE1ZFFxelh5UWJjUHI3Yk5wRXNUb3ZHWTRMdlExWEJwQXFLTUgwX3JpTzcxQnh6UE1zQ05WVHlJS3RrNFZUcVJJYUpBcWdla2ZPMEVKVGZqdTFsSzZWOFZIMGQ0LVMxc3ZUWWdDR01lYTBpckNFUDVyM0hxNkRvRUpRM2RsUFdUQjd6WlNMQUNKMNIBoAFBVV95cUxNLWtIeUpTdU5qVDBmbTBWRENsRHB2MTl0dm5rMUJSVlRKZEFuUjNGRzcxYlNmMkdObDhGZ3Q1SkNkbHZkSl92UFpHYXpqMXpaNGthMEpoemhqWTV1SXhwVmo2TGRfQnYwTVBnRUV4NVV0bk9QUDdVeXF6cHZwR3IwTDN1Y1R0RDFUQy1SVE5UT1BLRzhlU2p1VXFfbzJ4X29U?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1k1OVJmZlF3TmE1ZFFxelh5UWJjUHI3Yk5wRXNUb3ZHWTRMdlExWEJwQXFLTUgwX3JpTzcxQnh6UE1zQ05WVHlJS3RrNFZUcVJJYUpBcWdla2ZPMEVKVGZqdTFsSzZWOFZIMGQ0LVMxc3ZUWWdDR01lYTBpckNFUDVyM0hxNkRvRUpRM2RsUFdUQjd6WlNMQUNKMNIBoAFBVV95cUxNLWtIeUpTdU5qVDBmbTBWRENsRHB2MTl0dm5rMUJSVlRKZEFuUjNGRzcxYlNmMkdObDhGZ3Q1SkNkbHZkSl92UFpHYXpqMXpaNGthMEpoemhqWTV1SXhwVmo2TGRfQnYwTVBnRUV4NVV0bk9QUDdVeXF6cHZwR3IwTDN1Y1R0RDFUQy1SVE5UT1BLRzhlU2p1VXFfbzJ4X29U?oc=5\" target=\"_blank\">Urbanismo prepara nueve plazas con 17 vacantes y ofertas de empleo pendientes desde 2021</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Faro de Vigo</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-08T05:31:09Z",
+    "fuente": "Contratación Directa",
+    "categoria": "Contratacion",
+    "empresa": "Desconocida",
+    "ubicacion": "Faro de Vigo"
+  },
+  {
+    "titulo": "Sephora lanza ofertas de empleo en más de 20 ciudades de España: puestos, requisitos y cómo apuntarte - ABC",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaXZKT0JNa1VZLWpwNnZ0anNMWDVJXzltQ3hhS1ZhdDZ4RXdEREEyVElWcnduei1CbmlJODVSNE9WdDBRTEoxUlZVYWJiNVZIQjlNR1lBQWZJaDA2MkxXY05kRWEtZmpmYy16Y1BmLWdWYjlfd2Y5R0t5RDZHeUxEcmthYkxLZUhhM2N1TjJpVjlPWndNQkN2bUUtSWFqcUhLOEpPRVI0b3hkbE1nMUJtaEw4RF9lcGpDSmNCNy02c9IBxAFBVV95cUxNdTl5eGw5RVh2ZmlXVzAzX25YbmZ0YlhKNm9iZDZxSUhKTkFwVUZEXy1WNWZrZE1DZXpLdnV0RDMwOVlpemJCUWt4ZFc4MkdpSXF0cVcyVThHbTROOFdXNXlTdlFoU2Utd281VzBXSDFLdTJSYm1mVC1sY1Q3UHZxRXdWWUI0b25UX3ltQ25RYnNnQWxjMU5SN0RTZTQ5dXo1MEtrQ1E0bThvZllTeVV3UUFRSVEzVUZUaU1QdkZDbG5femVj?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNaXZKT0JNa1VZLWpwNnZ0anNMWDVJXzltQ3hhS1ZhdDZ4RXdEREEyVElWcnduei1CbmlJODVSNE9WdDBRTEoxUlZVYWJiNVZIQjlNR1lBQWZJaDA2MkxXY05kRWEtZmpmYy16Y1BmLWdWYjlfd2Y5R0t5RDZHeUxEcmthYkxLZUhhM2N1TjJpVjlPWndNQkN2bUUtSWFqcUhLOEpPRVI0b3hkbE1nMUJtaEw4RF9lcGpDSmNCNy02c9IBxAFBVV95cUxNdTl5eGw5RVh2ZmlXVzAzX25YbmZ0YlhKNm9iZDZxSUhKTkFwVUZEXy1WNWZrZE1DZXpLdnV0RDMwOVlpemJCUWt4ZFc4MkdpSXF0cVcyVThHbTROOFdXNXlTdlFoU2Utd281VzBXSDFLdTJSYm1mVC1sY1Q3UHZxRXdWWUI0b25UX3ltQ25RYnNnQWxjMU5SN0RTZTQ5dXo1MEtrQ1E0bThvZllTeVV3UUFRSVEzVUZUaU1QdkZDbG5femVj?oc=5\" target=\"_blank\">Sephora lanza ofertas de empleo en más de 20 ciudades de España: puestos, requisitos y cómo apuntarte</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-08T00:22:40Z",
+    "fuente": "Contratación Directa",
+    "categoria": "Contratacion",
+    "empresa": "ABC",
+    "ubicacion": "Sephora"
+  },
+  {
     "titulo": "¿Seguro que está claro qué significar consignar el salario en las ofertas de empleo? - Economist & Jurist",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaF9mMnVVLWcwTHE1UkJVTGdNcVg2Z2dPWGkzYmFvOUlhb2JfVzlPSFhRU3BmbmdhYXpJYmNjSUlPck9pLTFFUXRmcFV0OVNBb01YX2NLbnZiUldXcTdVYmE5cHc1ZXNlRVZoMTJrMXlTdkRhcWRwWFc4U2xDOGk1Rl9JdGRtQ28xOGtfak9CNllBT2ZqSUdCOUYtQ0VuY25sWFNPb0VPQ0lkdTlTNFFCNi1pUTh6bWRsQnVJWkc1Z1dNRFljR0hCSkp2OEV5ZlNoVHBVaXpIQnpUUk9Qb2c?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaF9mMnVVLWcwTHE1UkJVTGdNcVg2Z2dPWGkzYmFvOUlhb2JfVzlPSFhRU3BmbmdhYXpJYmNjSUlPck9pLTFFUXRmcFV0OVNBb01YX2NLbnZiUldXcTdVYmE5cHc1ZXNlRVZoMTJrMXlTdkRhcWRwWFc4U2xDOGk1Rl9JdGRtQ28xOGtfak9CNllBT2ZqSUdCOUYtQ0VuY25sWFNPb0VPQ0lkdTlTNFFCNi1pUTh6bWRsQnVJWkc1Z1dNRFljR0hCSkp2OEV5ZlNoVHBVaXpIQnpUUk9Qb2c?oc=5\" target=\"_blank\">¿Seguro que está claro qué significar consignar el salario en las ofertas de empleo?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Economist & Jurist</font>",
@@ -12,15 +36,15 @@ const window_leads_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Ofertas de empleo de Madrid Trabaja 03.12.2026 - Telemadrid",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUtKZnN1aGllQUNwbnpGY1U5RG12RlFHQWpqOGhNTWZiNnVkQ0JwYnFhcGpOaktSY2lVTzYxNUZibDhlZDhJSEdXS09GZDlGc3dydlFSREU4dVd2VEdaNTdwSFktN3k0dGFMOXFUYnZXNkVJbkpvdFBTUFdZNjBJanplUGhBNi0zZXVBN29XTklXbUE5bExCZktWRWtzYmfSAaQBQVVfeXFMUDhELXRKcThIVlV6b3U0eE83VjVfakNwQ3lRZkptaFNvUS1ENmU3VkVSaDQ3eXI2Mk1od2xneTA5VGVGcTdDbkxWR21UN0dqVDdhb01oSFdGdVk2LS1sZmcxc2JTY0ZFd2c4U3lsRWNJNXg3UmJBSFFRZWxLTXBGLUFpWE01clpyOE55LWJPSFE0TFJMbTlkTXJyMnRZVF9xQXp5eUg?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUtKZnN1aGllQUNwbnpGY1U5RG12RlFHQWpqOGhNTWZiNnVkQ0JwYnFhcGpOaktSY2lVTzYxNUZibDhlZDhJSEdXS09GZDlGc3dydlFSREU4dVd2VEdaNTdwSFktN3k0dGFMOXFUYnZXNkVJbkpvdFBTUFdZNjBJanplUGhBNi0zZXVBN29XTklXbUE5bExCZktWRWtzYmfSAaQBQVVfeXFMUDhELXRKcThIVlV6b3U0eE83VjVfakNwQ3lRZkptaFNvUS1ENmU3VkVSaDQ3eXI2Mk1od2xneTA5VGVGcTdDbkxWR21UN0dqVDdhb01oSFdGdVk2LS1sZmcxc2JTY0ZFd2c4U3lsRWNJNXg3UmJBSFFRZWxLTXBGLUFpWE01clpyOE55LWJPSFE0TFJMbTlkTXJyMnRZVF9xQXp5eUg?oc=5\" target=\"_blank\">Ofertas de empleo de Madrid Trabaja 03.12.2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telemadrid</font>",
+    "titulo": "Ofertas de empleo de Madrid Trabaja 5.12.2026 - Telemadrid",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbnIzSjdsSXZTcUNqNlNPWjhfQmlfTkZlZDdzR2c4TFRzX1BEM1BzenpHajVvQkxMTU5pak5ZOXRtS3VaSXdGdnBQV0hYZXM0czhueDBvT2pEVWpiMTBiT0Vsdm90NFRSdEZpTGEwWGZEMWk3TXYxbUFxNmdZZlNGcGFQMHMtUTV0QU1jaENiOGk4cDZwS3Rtd0NHZVZXUdIBowFBVV95cUxOSDF0MTY1MXhKRG5Bb1ktY0E0M25ldVhMOE91c3hLV040X21ZTzJ1V0hwUDNBUFJQdktQZjJVM3ZhbGp1dmFNSDg5M1dCNE9iOFV2MzNSR3dEQmhReXpQVkkxeVNaYmNvdmhNQXRHTTh5b1l4aWFQUHJOT19obHA3MXNTRkh3c3V2TTgtNGhyMWxhQjZTM0drR2haY1hJRFR2OUhJ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPbnIzSjdsSXZTcUNqNlNPWjhfQmlfTkZlZDdzR2c4TFRzX1BEM1BzenpHajVvQkxMTU5pak5ZOXRtS3VaSXdGdnBQV0hYZXM0czhueDBvT2pEVWpiMTBiT0Vsdm90NFRSdEZpTGEwWGZEMWk3TXYxbUFxNmdZZlNGcGFQMHMtUTV0QU1jaENiOGk4cDZwS3Rtd0NHZVZXUdIBowFBVV95cUxOSDF0MTY1MXhKRG5Bb1ktY0E0M25ldVhMOE91c3hLV040X21ZTzJ1V0hwUDNBUFJQdktQZjJVM3ZhbGp1dmFNSDg5M1dCNE9iOFV2MzNSR3dEQmhReXpQVkkxeVNaYmNvdmhNQXRHTTh5b1l4aWFQUHJOT19obHA3MXNTRkh3c3V2TTgtNGhyMWxhQjZTM0drR2haY1hJRFR2OUhJ?oc=5\" target=\"_blank\">Ofertas de empleo de Madrid Trabaja 5.12.2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telemadrid</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-12-03T09:51:00Z",
+    "fecha": "2026-12-05T09:17:00Z",
     "fuente": "Contratación Directa",
     "categoria": "Contratacion",
-    "empresa": "Telemadrid",
+    "empresa": "Madrid Trabaja 5.12.2026 - Telemadrid",
     "ubicacion": "Nacional"
   },
   {
@@ -46,6 +70,18 @@ const window_leads_data = [
     "categoria": "Contratacion",
     "empresa": "Desconocida",
     "ubicacion": "Murcia"
+  },
+  {
+    "titulo": "244 ofertas de Empleo público en Ayuntamientos de Andalucía (SIN oposición) - Andalucía Orienta",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTzVnYnhsN2M3WDhHbGhDNzFURlZwTXB1SkZDMTQzV3o1alg3NFJBTmZjS2loa1JmYk5JZzVteklaUlpHY2Y1d1dHNU41eVFHN2NxT0NwUjQ0eDRkNDZOZnk0aTRrUTl3b2toM2Z5T1lLSVdFV2FGeDJuM0k?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTzVnYnhsN2M3WDhHbGhDNzFURlZwTXB1SkZDMTQzV3o1alg3NFJBTmZjS2loa1JmYk5JZzVteklaUlpHY2Y1d1dHNU41eVFHN2NxT0NwUjQ0eDRkNDZOZnk0aTRrUTl3b2toM2Z5T1lLSVdFV2FGeDJuM0k?oc=5\" target=\"_blank\">244 ofertas de Empleo público en Ayuntamientos de Andalucía (SIN oposición)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Andalucía Orienta</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-05T07:58:50Z",
+    "fuente": "Contratación Directa",
+    "categoria": "Contratacion",
+    "empresa": "Desconocida",
+    "ubicacion": "Nacional"
   },
   {
     "titulo": "Las ofertas de empleo que exigen conocimientos de IA crecen un 65% - RRHH Digital",
@@ -84,16 +120,16 @@ const window_leads_data = [
     "ubicacion": "Salamanca"
   },
   {
-    "titulo": "244 ofertas de Empleo público en Ayuntamientos de Andalucía (SIN oposición) - Andalucía Orienta",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTzVnYnhsN2M3WDhHbGhDNzFURlZwTXB1SkZDMTQzV3o1alg3NFJBTmZjS2loa1JmYk5JZzVteklaUlpHY2Y1d1dHNU41eVFHN2NxT0NwUjQ0eDRkNDZOZnk0aTRrUTl3b2toM2Z5T1lLSVdFV2FGeDJuM0k?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTzVnYnhsN2M3WDhHbGhDNzFURlZwTXB1SkZDMTQzV3o1alg3NFJBTmZjS2loa1JmYk5JZzVteklaUlpHY2Y1d1dHNU41eVFHN2NxT0NwUjQ0eDRkNDZOZnk0aTRrUTl3b2toM2Z5T1lLSVdFV2FGeDJuM0k?oc=5\" target=\"_blank\">244 ofertas de Empleo público en Ayuntamientos de Andalucía (SIN oposición)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Andalucía Orienta</font>",
+    "titulo": "Estas son las ofertas de empleo para camioneros brasileños en Europa - Diario de Transporte",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnR1S3RxdHg0ODVONjdweE5kY0stazZBY3JVbHViYy0yZWwxTWdOdHNMcVY1ZkNJYW9YVXZEZmRyVk9WOFVGS1VmYlFJS0xjMUxMZ2NMSFZUd3RvRXNOMm52cTJhNHBpQmxXR1F4bzlicERKM2gycTBKSUNSOU5mcjhkaHI1TlNSdjZuS2l2cUhFZWp3NGt6bkZJZW5YUDhqcEhNcF9INElfQk5sc0dRR3pKQ2Q4Ni11WXlaLTdlRHA2Zw?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnR1S3RxdHg0ODVONjdweE5kY0stazZBY3JVbHViYy0yZWwxTWdOdHNMcVY1ZkNJYW9YVXZEZmRyVk9WOFVGS1VmYlFJS0xjMUxMZ2NMSFZUd3RvRXNOMm52cTJhNHBpQmxXR1F4bzlicERKM2gycTBKSUNSOU5mcjhkaHI1TlNSdjZuS2l2cUhFZWp3NGt6bkZJZW5YUDhqcEhNcF9INElfQk5sc0dRR3pKQ2Q4Ni11WXlaLTdlRHA2Zw?oc=5\" target=\"_blank\">Estas son las ofertas de empleo para camioneros brasileños en Europa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario de Transporte</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-12-05T07:58:50Z",
+    "fecha": "2026-12-06T16:34:52Z",
     "fuente": "Contratación Directa",
     "categoria": "Contratacion",
     "empresa": "Desconocida",
-    "ubicacion": "Nacional"
+    "ubicacion": "Europa"
   },
   {
     "titulo": "Seis ofertas de empleo en Vinaròs y Benicarló - Vinaròs News",
@@ -120,72 +156,36 @@ const window_leads_data = [
     "ubicacion": "Cuenca"
   },
   {
-    "titulo": "Estas son las ofertas de empleo para camioneros brasileños en Europa - Diario de Transporte",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnR1S3RxdHg0ODVONjdweE5kY0stazZBY3JVbHViYy0yZWwxTWdOdHNMcVY1ZkNJYW9YVXZEZmRyVk9WOFVGS1VmYlFJS0xjMUxMZ2NMSFZUd3RvRXNOMm52cTJhNHBpQmxXR1F4bzlicERKM2gycTBKSUNSOU5mcjhkaHI1TlNSdjZuS2l2cUhFZWp3NGt6bkZJZW5YUDhqcEhNcF9INElfQk5sc0dRR3pKQ2Q4Ni11WXlaLTdlRHA2Zw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnR1S3RxdHg0ODVONjdweE5kY0stazZBY3JVbHViYy0yZWwxTWdOdHNMcVY1ZkNJYW9YVXZEZmRyVk9WOFVGS1VmYlFJS0xjMUxMZ2NMSFZUd3RvRXNOMm52cTJhNHBpQmxXR1F4bzlicERKM2gycTBKSUNSOU5mcjhkaHI1TlNSdjZuS2l2cUhFZWp3NGt6bkZJZW5YUDhqcEhNcF9INElfQk5sc0dRR3pKQ2Q4Ni11WXlaLTdlRHA2Zw?oc=5\" target=\"_blank\">Estas son las ofertas de empleo para camioneros brasileños en Europa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario de Transporte</font>",
+    "titulo": "Ocho de cada diez ofertas de empleo de Lanbide exigen como máximo seis meses de experiencia - Deia",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUZCT0gwcVdHRVhhb2dDQTI4NzZ3NUVSdC00SGE0UHl3c1dHb0hZSHl6aGY3Wm13WE9vUWdfeFRSZm5JSWNjN1M5TDViYXF2RjFia0dtYU5fQnFWSmFMOEl0T3ZPdkVaSjFJeG04UFlsb1hWYlpoeHR6UmRMcU9LUC1YeW1hMDREUUVkQVlqOHJneVJqUEhiMTZZWUFycDQx0gGmAUFVX3lxTE9nQ2tUekVPR2REVGNfS3hndFd5RXRwN1FJek9OUVBSSHJ3ZkJTbTJGTE5pQ01WRTB5bmdJMVBNbmxQZ1g3djJJVGFtVlp6WVQ2SUYtMHdnVWdxaGZQZW9wVkNfSDNET2JsbW5tc2pmMnlmQnJFbDZiYzg4bUNoQy1jUXYybnNyVWpzbkt1RnYwNG10Qm9RSEZ2bEdjaWxuSjY4TWNDRkE?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUZCT0gwcVdHRVhhb2dDQTI4NzZ3NUVSdC00SGE0UHl3c1dHb0hZSHl6aGY3Wm13WE9vUWdfeFRSZm5JSWNjN1M5TDViYXF2RjFia0dtYU5fQnFWSmFMOEl0T3ZPdkVaSjFJeG04UFlsb1hWYlpoeHR6UmRMcU9LUC1YeW1hMDREUUVkQVlqOHJneVJqUEhiMTZZWUFycDQx0gGmAUFVX3lxTE9nQ2tUekVPR2REVGNfS3hndFd5RXRwN1FJek9OUVBSSHJ3ZkJTbTJGTE5pQ01WRTB5bmdJMVBNbmxQZ1g3djJJVGFtVlp6WVQ2SUYtMHdnVWdxaGZQZW9wVkNfSDNET2JsbW5tc2pmMnlmQnJFbDZiYzg4bUNoQy1jUXYybnNyVWpzbkt1RnYwNG10Qm9RSEZ2bEdjaWxuSjY4TWNDRkE?oc=5\" target=\"_blank\">Ocho de cada diez ofertas de empleo de Lanbide exigen como máximo seis meses de experiencia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deia</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-12-06T16:34:52Z",
-    "fuente": "Contratación Directa",
-    "categoria": "Contratacion",
-    "empresa": "Desconocida",
-    "ubicacion": "Europa"
-  },
-  {
-    "titulo": "Ofertas de empleo en el Noroeste de la Comunidad de Madrid (LXV) - Noroeste Madrid",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPell4VlhQdDlta2VPNF9mUG5naUJJdld3aEMtVnlNMXdXT3VOZ2tRUXFKSVlHTU9BckZYVkxMUUFiMGdHN25xc3daTDg1bTE1ZlVaQkd4X2E0LVFaZ3RYYzRxUWV0RGoxalNVeXMteUVVLUlvS0I4amNCdXRNVmJSdDRhWnd0RHlRNDZOVm41VU9UZzlHRXRCNHRXT3NYNWRHd2lDbA?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPell4VlhQdDlta2VPNF9mUG5naUJJdld3aEMtVnlNMXdXT3VOZ2tRUXFKSVlHTU9BckZYVkxMUUFiMGdHN25xc3daTDg1bTE1ZlVaQkd4X2E0LVFaZ3RYYzRxUWV0RGoxalNVeXMteUVVLUlvS0I4amNCdXRNVmJSdDRhWnd0RHlRNDZOVm41VU9UZzlHRXRCNHRXT3NYNWRHd2lDbA?oc=5\" target=\"_blank\">Ofertas de empleo en el Noroeste de la Comunidad de Madrid (LXV)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Noroeste Madrid</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-12-07T05:51:42Z",
-    "fuente": "Contratación Directa",
-    "categoria": "Contratacion",
-    "empresa": "Desconocida",
-    "ubicacion": "Noroeste de la Comunidad de Madrid"
-  },
-  {
-    "titulo": "La Navidad trae más trabajo a Catalunya: las contrataciones crecerán casi un 9% - El Nacional.cat",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaFFhQ2NKRC0wZXU3SmwzMlJmNjdZQTZWVXh3TFFLdThsNG1veUxNcUp2WXpOeFcwZ29QbkY4Zi1JOUZrTDVOSEdzczRtaW1CQktkdWQxTS1hLWFLNU1xem43SHIxYUFaRHI4ZzdkS0dtRFVRX294cmJwS1Z0R2ViVURsTUVhQnRudTJOQkJLUHNIY2N1NzloTEl6amI0UEJjcG96dTM1SHVleUhsZF9Wb3NraFhva090UXlXT19aOWZWX28ybVBsdndSX1c?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNaFFhQ2NKRC0wZXU3SmwzMlJmNjdZQTZWVXh3TFFLdThsNG1veUxNcUp2WXpOeFcwZ29QbkY4Zi1JOUZrTDVOSEdzczRtaW1CQktkdWQxTS1hLWFLNU1xem43SHIxYUFaRHI4ZzdkS0dtRFVRX294cmJwS1Z0R2ViVURsTUVhQnRudTJOQkJLUHNIY2N1NzloTEl6amI0UEJjcG96dTM1SHVleUhsZF9Wb3NraFhva090UXlXT19aOWZWX28ybVBsdndSX1c?oc=5\" target=\"_blank\">La Navidad trae más trabajo a Catalunya: las contrataciones crecerán casi un 9%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Nacional.cat</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-12-03T10:47:44Z",
-    "fuente": "Contratación Directa",
-    "categoria": "Contratacion",
-    "empresa": "Nacional.cat",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Ofertas de empleo de Madrid Trabaja 04.12.2026 - Telemadrid",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWhMcnBYNWZLQnRySmRUaVluTlNGTEpUUXV0b3lDeVJrbm91ZTVMLTE0ZEw4U25nbFgyb1dtQjlfZWNrVXdwbFBFS2Z0emV0RkVfMnlYTjhBbzVtWEpjbzdoZURNVHpOUVlpXzlkTGRfazB0cUJhU1FNc0JRVkZ3eUQtM0Z4VGtpZDJaSzlRMC1OWDlvcDQtNVpvb9IBoAFBVV95cUxQVUZfNzlOVTZnVHhxR0VqOU91bTMxUjRMLUswSi1IX3NuZkpBb3R5Qm9XYUNoaElDcDQxVGlMaTlEb1ROQWtaZDFyZnE1NWM0OHVwRG90UHdRTW9RN2d1ZjBUVjZxNlJTT3J3WjU2YkJncFdaZUhXdFYzR0RFLUVYOUxBNFR0c0lmcUdlUXlXajZlbWNBMjRWVlBaWlVOTGpM?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWhMcnBYNWZLQnRySmRUaVluTlNGTEpUUXV0b3lDeVJrbm91ZTVMLTE0ZEw4U25nbFgyb1dtQjlfZWNrVXdwbFBFS2Z0emV0RkVfMnlYTjhBbzVtWEpjbzdoZURNVHpOUVlpXzlkTGRfazB0cUJhU1FNc0JRVkZ3eUQtM0Z4VGtpZDJaSzlRMC1OWDlvcDQtNVpvb9IBoAFBVV95cUxQVUZfNzlOVTZnVHhxR0VqOU91bTMxUjRMLUswSi1IX3NuZkpBb3R5Qm9XYUNoaElDcDQxVGlMaTlEb1ROQWtaZDFyZnE1NWM0OHVwRG90UHdRTW9RN2d1ZjBUVjZxNlJTT3J3WjU2YkJncFdaZUhXdFYzR0RFLUVYOUxBNFR0c0lmcUdlUXlXajZlbWNBMjRWVlBaWlVOTGpM?oc=5\" target=\"_blank\">Ofertas de empleo de Madrid Trabaja 04.12.2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telemadrid</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-12-04T11:18:00Z",
-    "fuente": "Contratación Directa",
-    "categoria": "Contratacion",
-    "empresa": "Desconocida",
-    "ubicacion": "Telemadrid"
-  },
-  {
-    "titulo": "218 ofertas de empleo en Andalucía (SAE): 4 de diciembre de 2026 - Andalucía Orienta",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92WlJRaTRaOFVvc1B5cEtDTHAwQnhhZ2hHeC1haHF1VEozR2xQWml6bVJqOWtaZFNad0NJYlZwa1VFQ005aHppOVZObWpxS25ob0FQbFdSTFBobjdMRDd4RjVrdWIyUnFWM283aTR3SWtxQ0Q1azQzNGlWbw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE92WlJRaTRaOFVvc1B5cEtDTHAwQnhhZ2hHeC1haHF1VEozR2xQWml6bVJqOWtaZFNad0NJYlZwa1VFQ005aHppOVZObWpxS25ob0FQbFdSTFBobjdMRDd4RjVrdWIyUnFWM283aTR3SWtxQ0Q1azQzNGlWbw?oc=5\" target=\"_blank\">218 ofertas de empleo en Andalucía (SAE): 4 de diciembre de 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Andalucía Orienta</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-12-04T07:33:02Z",
+    "fecha": "2026-12-08T13:15:06Z",
     "fuente": "Contratación Directa",
     "categoria": "Contratacion",
     "empresa": "Desconocida",
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Política Social inaugura el nuevo Centro de Formación y Empleo de Aidemar para personas con discapacidad en San Javier - CARM.es",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1pHUDRSaTRWSXc5Mzd1cnFQcTRKS2FUdXlNY205ZHdnUzBKeERQRUp5UWtPU1RmRTJUN3VwbV9jZVVPTU5DSE5uOWRVTGtac2F1Y3dwM1FjVklYSDY1enZiQTdxMlRXaFFpd0FsTllUdTllM0E2eHpONVgyUl96djhn?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1pHUDRSaTRWSXc5Mzd1cnFQcTRKS2FUdXlNY205ZHdnUzBKeERQRUp5UWtPU1RmRTJUN3VwbV9jZVVPTU5DSE5uOWRVTGtac2F1Y3dwM1FjVklYSDY1enZiQTdxMlRXaFFpd0FsTllUdTllM0E2eHpONVgyUl96djhn?oc=5\" target=\"_blank\">Política Social inaugura el nuevo Centro de Formación y Empleo de Aidemar para personas con discapacidad en San Javier</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CARM.es</font>",
+    "titulo": "Ofertas de empleo de Madrid Trabaja 02.12.2026 - Telemadrid",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd29IaHRjZjhHUHdXcjJFbkdNaEpnU05NZ0xkTC1STHU0cnJMZTYxOXV5QW1tSl9kWkU4NUpGZkFlUEJlMkxNVTAtdTZFbE5BampjNDlZb29sNkNrcnJvQzhNUWpIbVh3WWFSenFwd09lYnZKUDNtTlFyUFFqYk9sRmdXeV8xSnpIM0VXdGVPQmFyTXIyZHVyNGp4RG05Uk3SAaQBQVVfeXFMUG1xZHdSVjFVMVNpaHpmUnFMcGJCUnVLZDJWbU8wRVFLYXpRcERWOFhrTlFxNTdZcHduOTFwOUttVWpuMWRtcFVsUm9Cd1E2M1g3Y0tXT2JsV1p6aE1NcUtZSGtqOTB1UmVfNzM1THFXd1VkV1M2b3BmdVU2b2M1ZWhsNVBqcWx2SjJRMkR5cWNrN0NJUVg0aVNZaG9Jd3ZvRWFMOWE?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOd29IaHRjZjhHUHdXcjJFbkdNaEpnU05NZ0xkTC1STHU0cnJMZTYxOXV5QW1tSl9kWkU4NUpGZkFlUEJlMkxNVTAtdTZFbE5BampjNDlZb29sNkNrcnJvQzhNUWpIbVh3WWFSenFwd09lYnZKUDNtTlFyUFFqYk9sRmdXeV8xSnpIM0VXdGVPQmFyTXIyZHVyNGp4RG05Uk3SAaQBQVVfeXFMUG1xZHdSVjFVMVNpaHpmUnFMcGJCUnVLZDJWbU8wRVFLYXpRcERWOFhrTlFxNTdZcHduOTFwOUttVWpuMWRtcFVsUm9Cd1E2M1g3Y0tXT2JsV1p6aE1NcUtZSGtqOTB1UmVfNzM1THFXd1VkV1M2b3BmdVU2b2M1ZWhsNVBqcWx2SjJRMkR5cWNrN0NJUVg0aVNZaG9Jd3ZvRWFMOWE?oc=5\" target=\"_blank\">Ofertas de empleo de Madrid Trabaja 02.12.2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telemadrid</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-12-04T10:30:42Z",
+    "fecha": "2026-12-02T09:49:00Z",
+    "fuente": "Contratación Directa",
+    "categoria": "Contratacion",
+    "empresa": "Telemadrid",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Política Social inaugura el nuevo Centro de Formación y Empleo de Aidemar para personas con discapacidad en San Javier - Murcia Actualidad",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTVlhaldvUDFBdm5adUJkUDhjek1zV1dzVE9GYWJFWHFIbzdLRVpCZE1iQi1SY0d1SjY4THlobllnbVFhd0hmeUhaNjUxTmltVUVJTlpCd1B5eXZWZGVTZ3NSc0xZLWpHaTVmb0JTRUlkS1gyX2dibFNyR1FuMTJ2WVU5M2Y1anR2SXAyS3JFMDlxQjYyVzJHaU9xTlVYX2lFVG9qWThaaXdkR3BvQnJKNklNdFZVZUYtMHQ4akVwZk84Skg3ZmdQblNZTEhFemRNSUtGNjhkQ0NzcndTV1JyUjAteF9YMVZzd2ZPVkxyaklNcjA?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTVlhaldvUDFBdm5adUJkUDhjek1zV1dzVE9GYWJFWHFIbzdLRVpCZE1iQi1SY0d1SjY4THlobllnbVFhd0hmeUhaNjUxTmltVUVJTlpCd1B5eXZWZGVTZ3NSc0xZLWpHaTVmb0JTRUlkS1gyX2dibFNyR1FuMTJ2WVU5M2Y1anR2SXAyS3JFMDlxQjYyVzJHaU9xTlVYX2lFVG9qWThaaXdkR3BvQnJKNklNdFZVZUYtMHQ4akVwZk84Skg3ZmdQblNZTEhFemRNSUtGNjhkQ0NzcndTV1JyUjAteF9YMVZzd2ZPVkxyaklNcjA?oc=5\" target=\"_blank\">Política Social inaugura el nuevo Centro de Formación y Empleo de Aidemar para personas con discapacidad en San Javier</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Murcia Actualidad</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-04T10:33:04Z",
     "fuente": "Nuevas Aperturas",
     "categoria": "Aperturas",
     "empresa": "Desconocida",
@@ -228,6 +228,18 @@ const window_leads_data = [
     "ubicacion": "Comunidad Valenciana"
   },
   {
+    "titulo": "Burger King inaugura su nuevo restaurante en Lalín con una plantilla de 30 trabajadores - Faro de Vigo",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHlucFQ1ZEMtQ05EWmh2RkVnNmVOZmZEaFNCb0NobnZKX1JJdjdqRXpFOXNyRUp0QmE1dnVULWpkSDNzcDRxdlRLeTZ6OEUwTkpIaU4yM25rMVZ1QUhaVml4U1U4V212RW9jbFRnQ3ZzQ1BDZ2pKYkFfY0pTcjA5N3lnWTZieUNUcENKWC1OMTFYRmtsTkVGbzNvRHU0Nks4ZVUyZjl0SFo4a2pOdTh1M9IBtgFBVV95cUxOMFlTVEtsX0dMemMzc1gwMzNUQzctUEkwd1djV04zWjVEUnU2NE1mdXhFSlBCN3BnRW0yRm1wRm15NjlKOGNzV2hOc3Q4WkJRbHdPNmV5Z3B5YlJPV0pnX1VWbHN5QTAtakx1bTZoR0ZVLWh5OTFBLVpkV0x6MllqVVVyTTU4aXpzaXR4RlRsYWIwcEdNUjFWRzFkLWtaSU41TVBKMTVNNXd2VHh5aVhYNVdTNm5aUQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHlucFQ1ZEMtQ05EWmh2RkVnNmVOZmZEaFNCb0NobnZKX1JJdjdqRXpFOXNyRUp0QmE1dnVULWpkSDNzcDRxdlRLeTZ6OEUwTkpIaU4yM25rMVZ1QUhaVml4U1U4V212RW9jbFRnQ3ZzQ1BDZ2pKYkFfY0pTcjA5N3lnWTZieUNUcENKWC1OMTFYRmtsTkVGbzNvRHU0Nks4ZVUyZjl0SFo4a2pOdTh1M9IBtgFBVV95cUxOMFlTVEtsX0dMemMzc1gwMzNUQzctUEkwd1djV04zWjVEUnU2NE1mdXhFSlBCN3BnRW0yRm1wRm15NjlKOGNzV2hOc3Q4WkJRbHdPNmV5Z3B5YlJPV0pnX1VWbHN5QTAtakx1bTZoR0ZVLWh5OTFBLVpkV0x6MllqVVVyTTU4aXpzaXR4RlRsYWIwcEdNUjFWRzFkLWtaSU41TVBKMTVNNXd2VHh5aVhYNVdTNm5aUQ?oc=5\" target=\"_blank\">Burger King inaugura su nuevo restaurante en Lalín con una plantilla de 30 trabajadores</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Faro de Vigo</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-11-30T08:00:00Z",
+    "fuente": "Nuevas Aperturas",
+    "categoria": "Aperturas",
+    "empresa": "Burger King",
+    "ubicacion": "Lalín"
+  },
+  {
     "titulo": "Cáritas abrirá una nueva tienda en Teruel para crear empleo y fomentar la economía circular - COPE",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPb2trS2hWcml6Y09TWXBwWTBxRUZVZ1dWUnNDdUdWWDJIckl4M0FHMkJOYS1SSnQ1bERaUVBJT0pDb0hhWENWQkIwQ3BjY3dyUGp0TDM5SThYUktnVGhpVkFPN2hnZm5tTVZHMnhTMlN4aTZCT3dCS0xTbVJOTHl1aFZuZjBaT2lGU3FCWTc3cVEzQVBsOXdGNHNzU0JTc2lFdFlmOWxDMEF2bllYQ0VlVGFpLWswVDYzbkJocHdsblRoSEJzSkhIRjRaTXhmcFM0ZnJpMDFZOFJWS214ZEp4WVZCZEhWTkd1Q21kZ3UwcG8xSjBGX1BoMNIB_gFBVV95cUxPS3RPV1FOSWZSeFBNTThMLTd6UG5iV0hlMWpKVUZaR1M3V0tFdi1XcHk0aldZUkl1THhnaGpJTUd5RmtTQnNZeGxEX3UtdVA2MDFxd25mLXhscjYyczJlenZZeHRJSFgyUDhyZ0dYaVR2cUc2dFh6TnE4ODFTQ2ZBX3UtOEIwUG1nT3FaVFpRUkM3X3dDVTFzQ01fZzU1WVBuY2l4a3F3UDhQaWJIQlQ0WTRLR1c4MnFUZ2FxazRHTVpCcXJWVjV3SnMzQmRvVmFVZUJPSVhaYzJtSGNiekJaWlk2N0lPVThRNDh0ejU1Z2VCZ1V1ckE4eFpsS0taUQ?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPb2trS2hWcml6Y09TWXBwWTBxRUZVZ1dWUnNDdUdWWDJIckl4M0FHMkJOYS1SSnQ1bERaUVBJT0pDb0hhWENWQkIwQ3BjY3dyUGp0TDM5SThYUktnVGhpVkFPN2hnZm5tTVZHMnhTMlN4aTZCT3dCS0xTbVJOTHl1aFZuZjBaT2lGU3FCWTc3cVEzQVBsOXdGNHNzU0JTc2lFdFlmOWxDMEF2bllYQ0VlVGFpLWswVDYzbkJocHdsblRoSEJzSkhIRjRaTXhmcFM0ZnJpMDFZOFJWS214ZEp4WVZCZEhWTkd1Q21kZ3UwcG8xSjBGX1BoMNIB_gFBVV95cUxPS3RPV1FOSWZSeFBNTThMLTd6UG5iV0hlMWpKVUZaR1M3V0tFdi1XcHk0aldZUkl1THhnaGpJTUd5RmtTQnNZeGxEX3UtdVA2MDFxd25mLXhscjYyczJlenZZeHRJSFgyUDhyZ0dYaVR2cUc2dFh6TnE4ODFTQ2ZBX3UtOEIwUG1nT3FaVFpRUkM3X3dDVTFzQ01fZzU1WVBuY2l4a3F3UDhQaWJIQlQ0WTRLR1c4MnFUZ2FxazRHTVpCcXJWVjV3SnMzQmRvVmFVZUJPSVhaYzJtSGNiekJaWlk2N0lPVThRNDh0ejU1Z2VCZ1V1ckE4eFpsS0taUQ?oc=5\" target=\"_blank\">Cáritas abrirá una nueva tienda en Teruel para crear empleo y fomentar la economía circular</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">COPE</font>",
@@ -238,18 +250,6 @@ const window_leads_data = [
     "categoria": "Aperturas",
     "empresa": "COPE",
     "ubicacion": "Teruel"
-  },
-  {
-    "titulo": "Burger King inaugura su nuevo restaurante en Lalín con una plantilla de 30 trabajadores - Faro de Vigo",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHlucFQ1ZEMtQ05EWmh2RkVnNmVOZmZEaFNCb0NobnZKX1JJdjdqRXpFOXNyRUp0QmE1dnVULWpkSDNzcDRxdlRLeTZ6OEUwTkpIaU4yM25rMVZ1QUhaVml4U1U4V212RW9jbFRnQ3ZzQ1BDZ2pKYkFfY0pTcjA5N3lnWTZieUNUcENKWC1OMTFYRmtsTkVGbzNvRHU0Nks4ZVUyZjl0SFo4a2pOdTh1M9IBtgFBVV95cUxOMFlTVEtsX0dMemMzc1gwMzNUQzctUEkwd1djV04zWjVEUnU2NE1mdXhFSlBCN3BnRW0yRm1wRm15NjlKOGNzV2hOc3Q4WkJRbHdPNmV5Z3B5YlJPV0pnX1VWbHN5QTAtakx1bTZoR0ZVLWh5OTFBLVpkV0x6MllqVVVyTTU4aXpzaXR4RlRsYWIwcEdNUjFWRzFkLWtaSU41TVBKMTVNNXd2VHh5aVhYNVdTNm5aUQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHlucFQ1ZEMtQ05EWmh2RkVnNmVOZmZEaFNCb0NobnZKX1JJdjdqRXpFOXNyRUp0QmE1dnVULWpkSDNzcDRxdlRLeTZ6OEUwTkpIaU4yM25rMVZ1QUhaVml4U1U4V212RW9jbFRnQ3ZzQ1BDZ2pKYkFfY0pTcjA5N3lnWTZieUNUcENKWC1OMTFYRmtsTkVGbzNvRHU0Nks4ZVUyZjl0SFo4a2pOdTh1M9IBtgFBVV95cUxOMFlTVEtsX0dMemMzc1gwMzNUQzctUEkwd1djV04zWjVEUnU2NE1mdXhFSlBCN3BnRW0yRm1wRm15NjlKOGNzV2hOc3Q4WkJRbHdPNmV5Z3B5YlJPV0pnX1VWbHN5QTAtakx1bTZoR0ZVLWh5OTFBLVpkV0x6MllqVVVyTTU4aXpzaXR4RlRsYWIwcEdNUjFWRzFkLWtaSU41TVBKMTVNNXd2VHh5aVhYNVdTNm5aUQ?oc=5\" target=\"_blank\">Burger King inaugura su nuevo restaurante en Lalín con una plantilla de 30 trabajadores</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Faro de Vigo</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-11-30T18:15:41Z",
-    "fuente": "Nuevas Aperturas",
-    "categoria": "Aperturas",
-    "empresa": "Burger King",
-    "ubicacion": "Lalín"
   },
   {
     "titulo": "Lidl llega a Ordes con una nueva tienda que emplea a 18 personas - Diario de Santiago",
@@ -288,16 +288,16 @@ const window_leads_data = [
     "ubicacion": "Canarias"
   },
   {
-    "titulo": "Los helados de Lucciano’s llegan a África con una apertura en Casablanca - Revista Emprendedores",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlRMcG0tbDFOdUJjTXhvX1I5MjVFTXNvUmJqbzYyN0hsYUNIRVUzTi14dnVld0JVRTV4cmc4dEpIbDlJNjZEME53Yzd0enA3czJ1NTFIa3h1eURacXg2QlI0aVNzMUV1dl9IdzJaOWR2S2JrRDliWmR4NnkxQVdLNXM1aFpxNThoSEh1TjlhRVEzQjNFa1NkZ3pocU00bWNGajJwVTlaSUltVE1SanY2YWtFWW5yU3UxZzNEbjdLNEJtcVBjMXYyMlNRcDQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlRMcG0tbDFOdUJjTXhvX1I5MjVFTXNvUmJqbzYyN0hsYUNIRVUzTi14dnVld0JVRTV4cmc4dEpIbDlJNjZEME53Yzd0enA3czJ1NTFIa3h1eURacXg2QlI0aVNzMUV1dl9IdzJaOWR2S2JrRDliWmR4NnkxQVdLNXM1aFpxNThoSEh1TjlhRVEzQjNFa1NkZ3pocU00bWNGajJwVTlaSUltVE1SanY2YWtFWW5yU3UxZzNEbjdLNEJtcVBjMXYyMlNRcDQ?oc=5\" target=\"_blank\">Los helados de Lucciano’s llegan a África con una apertura en Casablanca</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista Emprendedores</font>",
+    "titulo": "La nueva fábrica de Pilatus en Carmona prevé 350 empleos directos y una inversión de 99 millones - Diario de Sevilla",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN01teHpmSVFBaW5VUzlSQXdsdUplNDhRWkV0ZG12WVRfVGNlQW05RHB3VmtXOHl4bzFTcjlZYThTVXg5eHFXZXRvNFZZMWw5aVBPVkxtcHk1Zk9tb1pLZmsyM2pOOVZKWXFjUGlXNDY0UkpwS1l4amU0TExvYW9QSXJxTTA5RUxMVlI2TWhlWEjSAZYBQVVfeXFMUENXQlBLZGtiOEptcFo1NktDamw1emhwLWVMNmVTY2tQVzdVWUdfZTNLcnZwLURGamE4Um1DbG9RdlQ5UU9MaVh2M0x1TlNfZmF4NVI5OVRnQUdzVmpyZWlJMEJyYURmNmg2cS1DRTloWG1YSmdNbjlpN19qWnpHNXVMN0prTC1aMlhHdVR3em9KcXZ1cUtB?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQN01teHpmSVFBaW5VUzlSQXdsdUplNDhRWkV0ZG12WVRfVGNlQW05RHB3VmtXOHl4bzFTcjlZYThTVXg5eHFXZXRvNFZZMWw5aVBPVkxtcHk1Zk9tb1pLZmsyM2pOOVZKWXFjUGlXNDY0UkpwS1l4amU0TExvYW9QSXJxTTA5RUxMVlI2TWhlWEjSAZYBQVVfeXFMUENXQlBLZGtiOEptcFo1NktDamw1emhwLWVMNmVTY2tQVzdVWUdfZTNLcnZwLURGamE4Um1DbG9RdlQ5UU9MaVh2M0x1TlNfZmF4NVI5OVRnQUdzVmpyZWlJMEJyYURmNmg2cS1DRTloWG1YSmdNbjlpN19qWnpHNXVMN0prTC1aMlhHdVR3em9KcXZ1cUtB?oc=5\" target=\"_blank\">La nueva fábrica de Pilatus en Carmona prevé 350 empleos directos y una inversión de 99 millones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario de Sevilla</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-26T08:00:00Z",
+    "fecha": "2026-12-05T09:08:39Z",
     "fuente": "Nuevas Aperturas",
     "categoria": "Aperturas",
-    "empresa": "Lucciano’s",
-    "ubicacion": "África"
+    "empresa": "Pilatus",
+    "ubicacion": "Carmona"
   },
   {
     "titulo": "🚨 Apertura de mercado: OpenAI reaviva las dudas sobre IA antes del dato de empleo - XTB.com",
@@ -312,16 +312,16 @@ const window_leads_data = [
     "ubicacion": "Nacional"
   },
   {
-    "titulo": "Mango Teen abrirá en Talavera y busca trabajadores - Cover Talavera",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHcXJkS05JOGNLbm5wWGNlbW1WcllpWUV1ZFRjM2NKUTNzdWV1V1k4YXQ1T1ROM3ZUTWZvTFhCRThRTldiMWNfeTc1ZnMza0IxNnJsYkNLa0pSRlp0U2tNSlJGdE9UZHl6QUUyZkp1WTdZeENBT2dGRTRpNHlRZw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBHcXJkS05JOGNLbm5wWGNlbW1WcllpWUV1ZFRjM2NKUTNzdWV1V1k4YXQ1T1ROM3ZUTWZvTFhCRThRTldiMWNfeTc1ZnMza0IxNnJsYkNLa0pSRlp0U2tNSlJGdE9UZHl6QUUyZkp1WTdZeENBT2dGRTRpNHlRZw?oc=5\" target=\"_blank\">Mango Teen abrirá en Talavera y busca trabajadores</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cover Talavera</font>",
+    "titulo": "Dia abre una nueva tienda en la Comunitat - Las Provincias",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYjBDbFBnTDIwNzlVWnV5MnV1eDZmLUZuM1dLQkVreW1wSW5OMDJ5aWUyenZralhjY3p6a3l6bTdwUEo0VnUwdGxZRFBwU0JXOGh0TTgyN2ZDQTdJSEM0SWFGMWd5X0dodkcta1lOOEhpMU1qNTFaMWZONnBLcExSMnZIQ0dyY2VVZ2xwYVA0UHhVcnlGRFpJ0gGcAUFVX3lxTE95akdNZUM4WVNhbTd4S3pNMzZiSFR4TG82Zm5nb0k0SXNLeVVFeVRsZmhOVFJWU29kU3FVSHBhaENfYm02UnVia0NvbmxPNjF5VjFLNU94RGk5eGJFeFlvUld1LXV1dGg1OWtycTF0M0dVNmJfLUl1WVZVOWhFb00zUmVnd0hyV0I0ekpUX054U1RYX3RfVmtzQ2ZETg?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOYjBDbFBnTDIwNzlVWnV5MnV1eDZmLUZuM1dLQkVreW1wSW5OMDJ5aWUyenZralhjY3p6a3l6bTdwUEo0VnUwdGxZRFBwU0JXOGh0TTgyN2ZDQTdJSEM0SWFGMWd5X0dodkcta1lOOEhpMU1qNTFaMWZONnBLcExSMnZIQ0dyY2VVZ2xwYVA0UHhVcnlGRFpJ0gGcAUFVX3lxTE95akdNZUM4WVNhbTd4S3pNMzZiSFR4TG82Zm5nb0k0SXNLeVVFeVRsZmhOVFJWU29kU3FVSHBhaENfYm02UnVia0NvbmxPNjF5VjFLNU94RGk5eGJFeFlvUld1LXV1dGg1OWtycTF0M0dVNmJfLUl1WVZVOWhFb00zUmVnd0hyV0I0ekpUX054U1RYX3RfVmtzQ2ZETg?oc=5\" target=\"_blank\">Dia abre una nueva tienda en la Comunitat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Las Provincias</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-11-28T11:00:00Z",
+    "fecha": "2026-12-01T00:13:32Z",
     "fuente": "Nuevas Aperturas",
     "categoria": "Aperturas",
-    "empresa": "Mango Teen",
-    "ubicacion": "Talavera"
+    "empresa": "Desconocida",
+    "ubicacion": "Comunitat"
   },
   {
     "titulo": "Lidl inaugura una tienda en Ordes, sumando seis aperturas en Galicia este año - Que Franquicia",
@@ -336,40 +336,28 @@ const window_leads_data = [
     "ubicacion": "Ordes"
   },
   {
-    "titulo": "La nueva fábrica de Pilatus en Carmona prevé 350 empleos directos y una inversión de 99 millones - Diario de Sevilla",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN01teHpmSVFBaW5VUzlSQXdsdUplNDhRWkV0ZG12WVRfVGNlQW05RHB3VmtXOHl4bzFTcjlZYThTVXg5eHFXZXRvNFZZMWw5aVBPVkxtcHk1Zk9tb1pLZmsyM2pOOVZKWXFjUGlXNDY0UkpwS1l4amU0TExvYW9QSXJxTTA5RUxMVlI2TWhlWEjSAZYBQVVfeXFMUENXQlBLZGtiOEptcFo1NktDamw1emhwLWVMNmVTY2tQVzdVWUdfZTNLcnZwLURGamE4Um1DbG9RdlQ5UU9MaVh2M0x1TlNfZmF4NVI5OVRnQUdzVmpyZWlJMEJyYURmNmg2cS1DRTloWG1YSmdNbjlpN19qWnpHNXVMN0prTC1aMlhHdVR3em9KcXZ1cUtB?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQN01teHpmSVFBaW5VUzlSQXdsdUplNDhRWkV0ZG12WVRfVGNlQW05RHB3VmtXOHl4bzFTcjlZYThTVXg5eHFXZXRvNFZZMWw5aVBPVkxtcHk1Zk9tb1pLZmsyM2pOOVZKWXFjUGlXNDY0UkpwS1l4amU0TExvYW9QSXJxTTA5RUxMVlI2TWhlWEjSAZYBQVVfeXFMUENXQlBLZGtiOEptcFo1NktDamw1emhwLWVMNmVTY2tQVzdVWUdfZTNLcnZwLURGamE4Um1DbG9RdlQ5UU9MaVh2M0x1TlNfZmF4NVI5OVRnQUdzVmpyZWlJMEJyYURmNmg2cS1DRTloWG1YSmdNbjlpN19qWnpHNXVMN0prTC1aMlhHdVR3em9KcXZ1cUtB?oc=5\" target=\"_blank\">La nueva fábrica de Pilatus en Carmona prevé 350 empleos directos y una inversión de 99 millones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario de Sevilla</font>",
+    "titulo": "Los helados de Lucciano’s llegan a África con una apertura en Casablanca - Revista Emprendedores",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlRMcG0tbDFOdUJjTXhvX1I5MjVFTXNvUmJqbzYyN0hsYUNIRVUzTi14dnVld0JVRTV4cmc4dEpIbDlJNjZEME53Yzd0enA3czJ1NTFIa3h1eURacXg2QlI0aVNzMUV1dl9IdzJaOWR2S2JrRDliWmR4NnkxQVdLNXM1aFpxNThoSEh1TjlhRVEzQjNFa1NkZ3pocU00bWNGajJwVTlaSUltVE1SanY2YWtFWW5yU3UxZzNEbjdLNEJtcVBjMXYyMlNRcDQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlRMcG0tbDFOdUJjTXhvX1I5MjVFTXNvUmJqbzYyN0hsYUNIRVUzTi14dnVld0JVRTV4cmc4dEpIbDlJNjZEME53Yzd0enA3czJ1NTFIa3h1eURacXg2QlI0aVNzMUV1dl9IdzJaOWR2S2JrRDliWmR4NnkxQVdLNXM1aFpxNThoSEh1TjlhRVEzQjNFa1NkZ3pocU00bWNGajJwVTlaSUltVE1SanY2YWtFWW5yU3UxZzNEbjdLNEJtcVBjMXYyMlNRcDQ?oc=5\" target=\"_blank\">Los helados de Lucciano’s llegan a África con una apertura en Casablanca</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista Emprendedores</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-12-05T09:08:39Z",
+    "fecha": "2026-11-26T08:00:00Z",
     "fuente": "Nuevas Aperturas",
     "categoria": "Aperturas",
-    "empresa": "Pilatus",
-    "ubicacion": "Carmona"
+    "empresa": "Lucciano’s",
+    "ubicacion": "África"
   },
   {
-    "titulo": "Wall Street apunta a una apertura cautelosa antes del dato de empleo ante el temor por la IA - MarketScreener España",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMkNVSGVJOExDQVVYUjdKdFo3cnNwSXg5SGNXOUlYU2NwZ1pRMmVCZWVsSVRDR0FsdExNSXllS21aQlZHYmRRVFdreGkzLVNkc2cxT1BDSnFzajN1THR1TnFnR2hkWmkya1lmNXZHVmdTVkdpejRoZC1MYW91SkNoeGpwMnJCb2s1V0dWb2dzVE5tcWZ3dTlLY3cyTWxGckNXdV9GYVhoUTExa2lPbVQtY0FlcUVKSUhCUVhORld0bUFSaV90UEVwc0ZMN0JLVFFONWo0blNvX2p1U3Z5Tm8wRWRJT2MyNkh2UEYw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMkNVSGVJOExDQVVYUjdKdFo3cnNwSXg5SGNXOUlYU2NwZ1pRMmVCZWVsSVRDR0FsdExNSXllS21aQlZHYmRRVFdreGkzLVNkc2cxT1BDSnFzajN1THR1TnFnR2hkWmkya1lmNXZHVmdTVkdpejRoZC1MYW91SkNoeGpwMnJCb2s1V0dWb2dzVE5tcWZ3dTlLY3cyTWxGckNXdV9GYVhoUTExa2lPbVQtY0FlcUVKSUhCUVhORld0bUFSaV90UEVwc0ZMN0JLVFFONWo0blNvX2p1U3Z5Tm8wRWRJT2MyNkh2UEYw?oc=5\" target=\"_blank\">Wall Street apunta a una apertura cautelosa antes del dato de empleo ante el temor por la IA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketScreener España</font>",
+    "titulo": "Mango Teen abrirá en Talavera y busca trabajadores - Cover Talavera",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHcXJkS05JOGNLbm5wWGNlbW1WcllpWUV1ZFRjM2NKUTNzdWV1V1k4YXQ1T1ROM3ZUTWZvTFhCRThRTldiMWNfeTc1ZnMza0IxNnJsYkNLa0pSRlp0U2tNSlJGdE9UZHl6QUUyZkp1WTdZeENBT2dGRTRpNHlRZw?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBHcXJkS05JOGNLbm5wWGNlbW1WcllpWUV1ZFRjM2NKUTNzdWV1V1k4YXQ1T1ROM3ZUTWZvTFhCRThRTldiMWNfeTc1ZnMza0IxNnJsYkNLa0pSRlp0U2tNSlJGdE9UZHl6QUUyZkp1WTdZeENBT2dGRTRpNHlRZw?oc=5\" target=\"_blank\">Mango Teen abrirá en Talavera y busca trabajadores</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cover Talavera</font>",
     "impacto": "N/A",
     "riesgos": "N/A",
-    "fecha": "2026-12-04T06:02:20Z",
+    "fecha": "2026-11-28T11:00:00Z",
     "fuente": "Nuevas Aperturas",
     "categoria": "Aperturas",
-    "empresa": "Desconocida",
-    "ubicacion": "Wall Street"
-  },
-  {
-    "titulo": "Cabify prepara un ERE para hasta 130 empleados en España - EL PAÍS",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTZZN081RzQ5VktjUm5nVF9XN2NBZWN5azJpQ1BWVjNNWWtVQmJvekRCb0pjRlpLTVMxSWFmMklDdU8xeXpuV1ZjeFRCNm1xWTJOOWpOUnBhaTYxQzd0WW1kTTVWQW9kMGJQVG4zbHdiZmpDV05JY0pBX0duZmQtNC1FNHo3V0FTU2V4Y2dnOExveDRXSURtMm45eEh0OU1zRHfSAbYBQVVfeXFMT0N3RDJOcVNNWkFpNHp2ZkRBaVViM0tIOVN1M3F0di1XMFhybFpZNTlZMjZzZW1qWE9zdG9tQWdCZVFVd3RQZ3dQY1VqV19CVV9pdTFoS0tTa2RZbzRxWnktSi00aFg2UmJFNnRWXzNRejAyZGxlOE5acDllRmxCanNTUTV5NnY1X0U0NFdwcFIxT3o2MnRBZ05weVFJVG9kaHNDX0ZtcDlXWE1oRzcxLUlxTGtxdHc?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTZZN081RzQ5VktjUm5nVF9XN2NBZWN5azJpQ1BWVjNNWWtVQmJvekRCb0pjRlpLTVMxSWFmMklDdU8xeXpuV1ZjeFRCNm1xWTJOOWpOUnBhaTYxQzd0WW1kTTVWQW9kMGJQVG4zbHdiZmpDV05JY0pBX0duZmQtNC1FNHo3V0FTU2V4Y2dnOExveDRXSURtMm45eEh0OU1zRHfSAbYBQVVfeXFMT0N3RDJOcVNNWkFpNHp2ZkRBaVViM0tIOVN1M3F0di1XMFhybFpZNTlZMjZzZW1qWE9zdG9tQWdCZVFVd3RQZ3dQY1VqV19CVV9pdTFoS0tTa2RZbzRxWnktSi00aFg2UmJFNnRWXzNRejAyZGxlOE5acDllRmxCanNTUTV5NnY1X0U0NFdwcFIxT3o2MnRBZ05weVFJVG9kaHNDX0ZtcDlXWE1oRzcxLUlxTGtxdHc?oc=5\" target=\"_blank\">Cabify prepara un ERE para hasta 130 empleados en España</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EL PAÍS</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-12-04T08:27:49Z",
-    "fuente": "Alertas de Reestructuración",
-    "categoria": "Reestructuracion",
-    "empresa": "Cabify",
-    "ubicacion": "España"
+    "empresa": "Mango Teen",
+    "ubicacion": "Talavera"
   },
   {
     "titulo": "El Banco Santander plantea 2.308 despidos en el ERE de sus filiales tecnológicas - RTVE.es",
@@ -382,6 +370,18 @@ const window_leads_data = [
     "categoria": "Reestructuracion",
     "empresa": "Banco Santander",
     "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "Cabify prepara un ERE para hasta 130 empleados en España - EL PAÍS",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTZZN081RzQ5VktjUm5nVF9XN2NBZWN5azJpQ1BWVjNNWWtVQmJvekRCb0pjRlpLTVMxSWFmMklDdU8xeXpuV1ZjeFRCNm1xWTJOOWpOUnBhaTYxQzd0WW1kTTVWQW9kMGJQVG4zbHdiZmpDV05JY0pBX0duZmQtNC1FNHo3V0FTU2V4Y2dnOExveDRXSURtMm45eEh0OU1zRHfSAbYBQVVfeXFMT0N3RDJOcVNNWkFpNHp2ZkRBaVViM0tIOVN1M3F0di1XMFhybFpZNTlZMjZzZW1qWE9zdG9tQWdCZVFVd3RQZ3dQY1VqV19CVV9pdTFoS0tTa2RZbzRxWnktSi00aFg2UmJFNnRWXzNRejAyZGxlOE5acDllRmxCanNTUTV5NnY1X0U0NFdwcFIxT3o2MnRBZ05weVFJVG9kaHNDX0ZtcDlXWE1oRzcxLUlxTGtxdHc?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTZZN081RzQ5VktjUm5nVF9XN2NBZWN5azJpQ1BWVjNNWWtVQmJvekRCb0pjRlpLTVMxSWFmMklDdU8xeXpuV1ZjeFRCNm1xWTJOOWpOUnBhaTYxQzd0WW1kTTVWQW9kMGJQVG4zbHdiZmpDV05JY0pBX0duZmQtNC1FNHo3V0FTU2V4Y2dnOExveDRXSURtMm45eEh0OU1zRHfSAbYBQVVfeXFMT0N3RDJOcVNNWkFpNHp2ZkRBaVViM0tIOVN1M3F0di1XMFhybFpZNTlZMjZzZW1qWE9zdG9tQWdCZVFVd3RQZ3dQY1VqV19CVV9pdTFoS0tTa2RZbzRxWnktSi00aFg2UmJFNnRWXzNRejAyZGxlOE5acDllRmxCanNTUTV5NnY1X0U0NFdwcFIxT3o2MnRBZ05weVFJVG9kaHNDX0ZtcDlXWE1oRzcxLUlxTGtxdHc?oc=5\" target=\"_blank\">Cabify prepara un ERE para hasta 130 empleados en España</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EL PAÍS</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-04T08:27:49Z",
+    "fuente": "Alertas de Reestructuración",
+    "categoria": "Reestructuracion",
+    "empresa": "Cabify",
+    "ubicacion": "España"
   },
   {
     "titulo": "Santander plantea un recorte de 2.308 empleos en el ERE de sus filiales tecnológicas - Expansión",
@@ -432,6 +432,18 @@ const window_leads_data = [
     "ubicacion": "Nacional"
   },
   {
+    "titulo": "Cabify España comunica un ERE de hasta 130 empleados para simplificar estructura y ante el reto tecnológico - Europa Press",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcERTNkV0MlNCTnp1cGQ5b0JaYlZSNjlMVWdpZ1NaOXBQQl9fRVdGTEdZNDBMVWZQSFJLUjgycmdnejV4dkZweHZ2aEhjVU14MDQwUjMzeGp6cXpScXFZdXMzVklNYjZzR1k3Zy1vNXVYNnJvc1R5YWtaY3lIdkRhMkVscGhmMFMxT1htTkx3cWtITlRzOXpCWTNyNnZDVUxKSkFHRWpwaU5JM1NKazBsNjZaMS00ZEJxSkVMS3Y2OFYzWi1XNGlkOVVMMHVUVkZ0VnFiazNvX2JlTXZ4Rk8xVmxuVklRSENWY0oxQWJrSQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcERTNkV0MlNCTnp1cGQ5b0JaYlZSNjlMVWdpZ1NaOXBQQl9fRVdGTEdZNDBMVWZQSFJLUjgycmdnejV4dkZweHZ2aEhjVU14MDQwUjMzeGp6cXpScXFZdXMzVklNYjZzR1k3Zy1vNXVYNnJvc1R5YWtaY3lIdkRhMkVscGhmMFMxT1htTkx3cWtITlRzOXpCWTNyNnZDVUxKSkFHRWpwaU5JM1NKazBsNjZaMS00ZEJxSkVMS3Y2OFYzWi1XNGlkOVVMMHVUVkZ0VnFiazNvX2JlTXZ4Rk8xVmxuVklRSENWY0oxQWJrSQ?oc=5\" target=\"_blank\">Cabify España comunica un ERE de hasta 130 empleados para simplificar estructura y ante el reto tecnológico</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Europa Press</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T15:43:46Z",
+    "fuente": "Alertas de Reestructuración",
+    "categoria": "Reestructuracion",
+    "empresa": "ERE",
+    "ubicacion": "Cabify España"
+  },
+  {
     "titulo": "Banco Santander plantea a los sindicatos 2.308 despidos en el ERE de las filiales tecnológicas - El Economista",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMS1XQ2JUODliZU1ralYyanRPc09KdldEYnhwNWlOWnU0OVM0N29haGhJZDI3RXVXZU9mc2s5ZDlpQ01jVkJZeUhFODZmRGxKejZFREZmdlB0ZzV6S21sbDJoMC1Jem5lTVJzNmtOeU5NMGFydUZGNlpIdkFyM09MYmNZMEozMW1rV05zQ0xXN05WRC1PV2Z0b1A0dmJ0SG41NmQyT3ZYR2pFeHdMS0tnWUMxdWZNTW9JMVR3TWRCcXhVMHF1RGpWT2xzOFdMSkY4SEFvNGNaTjFfc3p5VTczLWl2Z1NHajVMZHBsN2NPQUpuLVNtX2piVtIB4wFBVV95cUxNU0NMQ0lMaExBbG5sLUhMQWRoeDNGZ21uUk04bVJiTlRhWmtISEU0MHZKMjdPSHNaQ0M4RnNyY2RWS1YtUlpkWENETm1vUXZRbnlFWFh2dDN6M2Y3NWl2dHlINU1UQkJYTzhoYm1RNHRSWUdFOC1vREZKS29fR0tMbm43dkx6RnFTSVk5bEhkdDl5M0luSWdTWHBIVGM3VWdrbmNMaVFLRVRzUE1vWUJJOXpKSFZHWm1Ha2NFem5KLVRtX09INjFtNUhWb2o0cmt4MDFUQ0xYamNJczFNSjNySzJ6bw?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMS1XQ2JUODliZU1ralYyanRPc09KdldEYnhwNWlOWnU0OVM0N29haGhJZDI3RXVXZU9mc2s5ZDlpQ01jVkJZeUhFODZmRGxKejZFREZmdlB0ZzV6S21sbDJoMC1Jem5lTVJzNmtOeU5NMGFydUZGNlpIdkFyM09MYmNZMEozMW1rV05zQ0xXN05WRC1PV2Z0b1A0dmJ0SG41NmQyT3ZYR2pFeHdMS0tnWUMxdWZNTW9JMVR3TWRCcXhVMHF1RGpWT2xzOFdMSkY4SEFvNGNaTjFfc3p5VTczLWl2Z1NHajVMZHBsN2NPQUpuLVNtX2piVtIB4wFBVV95cUxNU0NMQ0lMaExBbG5sLUhMQWRoeDNGZ21uUk04bVJiTlRhWmtISEU0MHZKMjdPSHNaQ0M4RnNyY2RWS1YtUlpkWENETm1vUXZRbnlFWFh2dDN6M2Y3NWl2dHlINU1UQkJYTzhoYm1RNHRSWUdFOC1vREZKS29fR0tMbm43dkx6RnFTSVk5bEhkdDl5M0luSWdTWHBIVGM3VWdrbmNMaVFLRVRzUE1vWUJJOXpKSFZHWm1Ha2NFem5KLVRtX09INjFtNUhWb2o0cmt4MDFUQ0xYamNJczFNSjNySzJ6bw?oc=5\" target=\"_blank\">Banco Santander plantea a los sindicatos 2.308 despidos en el ERE de las filiales tecnológicas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Economista</font>",
@@ -456,6 +468,18 @@ const window_leads_data = [
     "ubicacion": "Nacional"
   },
   {
+    "titulo": "CCOO reclama la retirada del ERE a Vicens Vives y convoca nuevas movilizaciones - CCOO CAT",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWYyNUo1el81cjhhdXBzRjVKSVlVb1VCOXVUQkxnbzVlM0NRVlFRY05hN0VnN0ZGM093dWcwY2wwbXpCejZZWTlHOVZtQW9MSmJOSWhtakZmRWNISE9RZkY5OGlXS2xLZjB2NEZWam5TQXI4NXdsdWMxSzlDcld4WG9MSWpuTzRsOE9wR1AxU0kwSm1rdndNWmxnUVI2MjNHZ2N3MF9NRmN6WWstVjFpS0xR?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWYyNUo1el81cjhhdXBzRjVKSVlVb1VCOXVUQkxnbzVlM0NRVlFRY05hN0VnN0ZGM093dWcwY2wwbXpCejZZWTlHOVZtQW9MSmJOSWhtakZmRWNISE9RZkY5OGlXS2xLZjB2NEZWam5TQXI4NXdsdWMxSzlDcld4WG9MSWpuTzRsOE9wR1AxU0kwSm1rdndNWmxnUVI2MjNHZ2N3MF9NRmN6WWstVjFpS0xR?oc=5\" target=\"_blank\">CCOO reclama la retirada del ERE a Vicens Vives y convoca nuevas movilizaciones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CCOO CAT</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-01T13:00:26Z",
+    "fuente": "Alertas de Reestructuración",
+    "categoria": "Reestructuracion",
+    "empresa": "CCOO",
+    "ubicacion": "Nacional"
+  },
+  {
     "titulo": "Banco Santander plantea un ERE para 2.308 trabajadores de sus filiales tecnológicas - 20 Minutos",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMU1venhQSzlqaHpCZ05xTE12czFoWER5SlotcTJNeWZuWEg0My1MY3dJNzFuZnIxcWlNM1F2SDBQaS1TZDZRT0w0MVp1eGo0Mk52OXhiVV91RTBzVl9hRnEtY1hvcXZKNXVtRDJHdEhpUDR1MzNCQ0h4ZHdJWEZLcXVQeVN6Ukl0anZYWTBIY0phbWh6dEhwWmRKb0g3NThKR3hDQWdTMA?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPMU1venhQSzlqaHpCZ05xTE12czFoWER5SlotcTJNeWZuWEg0My1MY3dJNzFuZnIxcWlNM1F2SDBQaS1TZDZRT0w0MVp1eGo0Mk52OXhiVV91RTBzVl9hRnEtY1hvcXZKNXVtRDJHdEhpUDR1MzNCQ0h4ZHdJWEZLcXVQeVN6Ukl0anZYWTBIY0phbWh6dEhwWmRKb0g3NThKR3hDQWdTMA?oc=5\" target=\"_blank\">Banco Santander plantea un ERE para 2.308 trabajadores de sus filiales tecnológicas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">20 Minutos</font>",
@@ -465,30 +489,6 @@ const window_leads_data = [
     "fuente": "Alertas de Reestructuración",
     "categoria": "Reestructuracion",
     "empresa": "Banco Santander",
-    "ubicacion": "Nacional"
-  },
-  {
-    "titulo": "Cabify España comunica un ERE de hasta 130 empleados para simplificar estructura y ante el reto tecnológico - Europa Press",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcERTNkV0MlNCTnp1cGQ5b0JaYlZSNjlMVWdpZ1NaOXBQQl9fRVdGTEdZNDBMVWZQSFJLUjgycmdnejV4dkZweHZ2aEhjVU14MDQwUjMzeGp6cXpScXFZdXMzVklNYjZzR1k3Zy1vNXVYNnJvc1R5YWtaY3lIdkRhMkVscGhmMFMxT1htTkx3cWtITlRzOXpCWTNyNnZDVUxKSkFHRWpwaU5JM1NKazBsNjZaMS00ZEJxSkVMS3Y2OFYzWi1XNGlkOVVMMHVUVkZ0VnFiazNvX2JlTXZ4Rk8xVmxuVklRSENWY0oxQWJrSQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcERTNkV0MlNCTnp1cGQ5b0JaYlZSNjlMVWdpZ1NaOXBQQl9fRVdGTEdZNDBMVWZQSFJLUjgycmdnejV4dkZweHZ2aEhjVU14MDQwUjMzeGp6cXpScXFZdXMzVklNYjZzR1k3Zy1vNXVYNnJvc1R5YWtaY3lIdkRhMkVscGhmMFMxT1htTkx3cWtITlRzOXpCWTNyNnZDVUxKSkFHRWpwaU5JM1NKazBsNjZaMS00ZEJxSkVMS3Y2OFYzWi1XNGlkOVVMMHVUVkZ0VnFiazNvX2JlTXZ4Rk8xVmxuVklRSENWY0oxQWJrSQ?oc=5\" target=\"_blank\">Cabify España comunica un ERE de hasta 130 empleados para simplificar estructura y ante el reto tecnológico</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Europa Press</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-12-03T15:43:46Z",
-    "fuente": "Alertas de Reestructuración",
-    "categoria": "Reestructuracion",
-    "empresa": "ERE",
-    "ubicacion": "Cabify España"
-  },
-  {
-    "titulo": "Marc Vidal, sobre el ERE del Banco Santander: \"Lo que escaseará en el mercado laboral no es la capacidad técnica, sino el criterio, saber qué hay que hacer y dar la cara cuando algo sale mal\" - COPE",
-    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNbVFRdnU4OFJuRmxWZ01DQjZtOHFIUHJrZ09VeDRNSFBEUld2djNKeGwzanpjeHJUem81Q3N5bnpBcmlIemJjSHgzd0Y3Wk43VUZMdktxSm5saWpZSE9UUjRnTGtVYVNvaUloNjRaQ2x0VmRfRWpOTTZJX1JjM015VlRsQTVMdHk1Yk5lcGRKWnAwYWZvX1oyZXRJNThaNXhEclpjeHZPX2RTY2tMbU11Z01GbTl1ZHVidHBNcC1kSGxqeXgtMlJIeVRTZWFscUl2SFhlUlc5WDRiMTkyWDhYZmctZjFQbnNaVUl0UGxCTlBISFotYkx3VEJlZVlPeTlaa3ltR3RhOEVVNUVfQlN1S0tVTGlYdVJEQTJWeHVFeFJLRUpDQ0NwSkVXajBtR3hPM1NLd9IBugJBVV95cUxQQkNseXBIN2hVYTVTRjluMkNLRlhua0lBRFpaeGpQdFFtNk1xX1hNeXlIakdSbkxTajRtUS1ibWh4SUhzamo5QzdKSWphV3V4b3FvNWN2QVVROE1JbThSVW5ZeTFjcHRvZ3ktMmdzYWhadzg1Q3BfQmQ0ajloZlJTYmFpMjhQYzBiZU5oOEtsS0FqbEVrbjJtSHdhaW9DU0NHNmk5Zk5xTHhLQmxqX3hmUmhJSC1COGZoWEdnZG8tTFFzRkU2WktHRldISEtCTzFvWHVsOThLRl9nTWVhcmdiYWp0Nmh6Vy1mYUxMbHJlWjM2bk43eDZPVnZvcjNPQVczclFPUG5rbG40VERubEdlUUZLcGRMeDczNUN1elpGZFF1SVpXMDQ1VThBMkhLSUpmdGVWWHNmYTFEUQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitAJBVV95cUxNbVFRdnU4OFJuRmxWZ01DQjZtOHFIUHJrZ09VeDRNSFBEUld2djNKeGwzanpjeHJUem81Q3N5bnpBcmlIemJjSHgzd0Y3Wk43VUZMdktxSm5saWpZSE9UUjRnTGtVYVNvaUloNjRaQ2x0VmRfRWpOTTZJX1JjM015VlRsQTVMdHk1Yk5lcGRKWnAwYWZvX1oyZXRJNThaNXhEclpjeHZPX2RTY2tMbU11Z01GbTl1ZHVidHBNcC1kSGxqeXgtMlJIeVRTZWFscUl2SFhlUlc5WDRiMTkyWDhYZmctZjFQbnNaVUl0UGxCTlBISFotYkx3VEJlZVlPeTlaa3ltR3RhOEVVNUVfQlN1S0tVTGlYdVJEQTJWeHVFeFJLRUpDQ0NwSkVXajBtR3hPM1NLd9IBugJBVV95cUxQQkNseXBIN2hVYTVTRjluMkNLRlhua0lBRFpaeGpQdFFtNk1xX1hNeXlIakdSbkxTajRtUS1ibWh4SUhzamo5QzdKSWphV3V4b3FvNWN2QVVROE1JbThSVW5ZeTFjcHRvZ3ktMmdzYWhadzg1Q3BfQmQ0ajloZlJTYmFpMjhQYzBiZU5oOEtsS0FqbEVrbjJtSHdhaW9DU0NHNmk5Zk5xTHhLQmxqX3hmUmhJSC1COGZoWEdnZG8tTFFzRkU2WktHRldISEtCTzFvWHVsOThLRl9nTWVhcmdiYWp0Nmh6Vy1mYUxMbHJlWjM2bk43eDZPVnZvcjNPQVczclFPUG5rbG40VERubEdlUUZLcGRMeDczNUN1elpGZFF1SVpXMDQ1VThBMkhLSUpmdGVWWHNmYTFEUQ?oc=5\" target=\"_blank\">Marc Vidal, sobre el ERE del Banco Santander: \"Lo que escaseará en el mercado laboral no es la capacidad técnica, sino el criterio, saber qué hay que hacer y dar la cara cuando algo sale mal\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">COPE</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-12-03T05:50:10Z",
-    "fuente": "Alertas de Reestructuración",
-    "categoria": "Reestructuracion",
-    "empresa": "ERE",
     "ubicacion": "Nacional"
   },
   {
@@ -504,30 +504,6 @@ const window_leads_data = [
     "ubicacion": "Santander"
   },
   {
-    "titulo": "El Santander plantea un ERE de 2.308 empleados en su filial tecnológica - Vozpopuli",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbkxqdzlNbWhFXzlVc0NTNkVrRnNUXzhEY2tVcE9uSVBJTDlkNTM2OXNFSjZtZ3R5X2pyT3FCTThrVXFTV2FJejQ1MEJqNF83UWNPNV80Q2duRk1CVDhFV3NWV05tM3JhaER6Sk5JU2YwdF9LeTBrZmhzcHVtSzlxNVdhckV3cWpwclZBemhHX0k1d0tzS2pjN1cxLVFrWVNJYnVVMm96Y2NfWTd1OUgxeUpBREk4YjBB0gG-AUFVX3lxTE9KZGlKUXRBMUJDcTlsWThUd3pIN1NKTUkyNThLMVhOTnNsbDVsYkdhUmozWEpmNDN0THY0VGdPRm5rQUdLYmU2X3MwbnVwUzhqN1FFMFA0dFRxcnhFdFczQnh5UnBNdE83QlIwZFBGeWVJLTZlQVZDeUVraUs5eEFWdlBCZ2ktTUtoNjVOdHRpcHVnOU5OQ3ZWcHNqbncwLVJoQ2hIT3B2cUxHZkQ0dXRxWm5tbUVxMlc1SlZZc0E?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbkxqdzlNbWhFXzlVc0NTNkVrRnNUXzhEY2tVcE9uSVBJTDlkNTM2OXNFSjZtZ3R5X2pyT3FCTThrVXFTV2FJejQ1MEJqNF83UWNPNV80Q2duRk1CVDhFV3NWV05tM3JhaER6Sk5JU2YwdF9LeTBrZmhzcHVtSzlxNVdhckV3cWpwclZBemhHX0k1d0tzS2pjN1cxLVFrWVNJYnVVMm96Y2NfWTd1OUgxeUpBREk4YjBB0gG-AUFVX3lxTE9KZGlKUXRBMUJDcTlsWThUd3pIN1NKTUkyNThLMVhOTnNsbDVsYkdhUmozWEpmNDN0THY0VGdPRm5rQUdLYmU2X3MwbnVwUzhqN1FFMFA0dFRxcnhFdFczQnh5UnBNdE83QlIwZFBGeWVJLTZlQVZDeUVraUs5eEFWdlBCZ2ktTUtoNjVOdHRpcHVnOU5OQ3ZWcHNqbncwLVJoQ2hIT3B2cUxHZkQ0dXRxWm5tbUVxMlc1SlZZc0E?oc=5\" target=\"_blank\">El Santander plantea un ERE de 2.308 empleados en su filial tecnológica</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vozpopuli</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-12-01T13:30:03Z",
-    "fuente": "Alertas de Reestructuración",
-    "categoria": "Reestructuracion",
-    "empresa": "ERE",
-    "ubicacion": "Santander"
-  },
-  {
-    "titulo": "CCOO reclama la retirada del ERE a Vicens Vives y convoca nuevas movilizaciones - CCOO CAT",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWYyNUo1el81cjhhdXBzRjVKSVlVb1VCOXVUQkxnbzVlM0NRVlFRY05hN0VnN0ZGM093dWcwY2wwbXpCejZZWTlHOVZtQW9MSmJOSWhtakZmRWNISE9RZkY5OGlXS2xLZjB2NEZWam5TQXI4NXdsdWMxSzlDcld4WG9MSWpuTzRsOE9wR1AxU0kwSm1rdndNWmxnUVI2MjNHZ2N3MF9NRmN6WWstVjFpS0xR?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWYyNUo1el81cjhhdXBzRjVKSVlVb1VCOXVUQkxnbzVlM0NRVlFRY05hN0VnN0ZGM093dWcwY2wwbXpCejZZWTlHOVZtQW9MSmJOSWhtakZmRWNISE9RZkY5OGlXS2xLZjB2NEZWam5TQXI4NXdsdWMxSzlDcld4WG9MSWpuTzRsOE9wR1AxU0kwSm1rdndNWmxnUVI2MjNHZ2N3MF9NRmN6WWstVjFpS0xR?oc=5\" target=\"_blank\">CCOO reclama la retirada del ERE a Vicens Vives y convoca nuevas movilizaciones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CCOO CAT</font>",
-    "impacto": "N/A",
-    "riesgos": "N/A",
-    "fecha": "2026-12-01T13:00:26Z",
-    "fuente": "Alertas de Reestructuración",
-    "categoria": "Reestructuracion",
-    "empresa": "CCOO",
-    "ubicacion": "Nacional"
-  },
-  {
     "titulo": "Hydro plantea un ERTE que afectará a los más de 200 trabajadores de la planta de Miranda - El Correo",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjFUQ0xCMkJEdi0wcXF4RmtReGEtSUs2V0dMZUljU0hEQlRweGRHS2RRaFJFQzNmQ3J2QzJXYVBvVU05eEVQTEo5eVg5dWVuR0lKMEkxbXNzUUpvX0RhdGR1UkNEekFrZ2h0Uk16ZHpiTHdYWEpBRGdRUUF0WThJT29aa3BRYTJKQ0o4OUFYeE1UMmRxSHM5QUdvdDE2cXhLaVNleGVXRXRaazDSAbABQVVfeXFMT0Fnd1pHSWlNLWs1U3hTSnVnUDR2VHpLcGxCcFRYc0xpU0oxSEktR2JkdW9JSF9XMEtVdGYzVFdPOFNlRG9sT0FfTUU5REZGNWp4b2lweGxGWG1EdllnX1RYbjIteFNYVXhsbzRYWElEVEtqMkZiVV9PYmUtVGI0VVJlcHAxbTNFVm5RMHpfbHduV2VCdjNDbTZ6QTVaV1RyYmw3YW9rSkxUZE1IZDMyTHU?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjFUQ0xCMkJEdi0wcXF4RmtReGEtSUs2V0dMZUljU0hEQlRweGRHS2RRaFJFQzNmQ3J2QzJXYVBvVU05eEVQTEo5eVg5dWVuR0lKMEkxbXNzUUpvX0RhdGR1UkNEekFrZ2h0Uk16ZHpiTHdYWEpBRGdRUUF0WThJT29aa3BRYTJKQ0o4OUFYeE1UMmRxSHM5QUdvdDE2cXhLaVNleGVXRXRaazDSAbABQVVfeXFMT0Fnd1pHSWlNLWs1U3hTSnVnUDR2VHpLcGxCcFRYc0xpU0oxSEktR2JkdW9JSF9XMEtVdGYzVFdPOFNlRG9sT0FfTUU5REZGNWp4b2lweGxGWG1EdllnX1RYbjIteFNYVXhsbzRYWElEVEtqMkZiVV9PYmUtVGI0VVJlcHAxbTNFVm5RMHpfbHduV2VCdjNDbTZ6QTVaV1RyYmw3YW9rSkxUZE1IZDMyTHU?oc=5\" target=\"_blank\">Hydro plantea un ERTE que afectará a los más de 200 trabajadores de la planta de Miranda</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Correo</font>",
@@ -538,5 +514,29 @@ const window_leads_data = [
     "categoria": "Reestructuracion",
     "empresa": "ERTE",
     "ubicacion": "Miranda"
+  },
+  {
+    "titulo": "Marc Vidal, sobre el ERE del Banco Santander: \"Lo que escaseará en el mercado laboral no es la capacidad técnica, sino el criterio, saber qué hay que hacer y dar la cara cuando algo sale mal\" - COPE",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNbVFRdnU4OFJuRmxWZ01DQjZtOHFIUHJrZ09VeDRNSFBEUld2djNKeGwzanpjeHJUem81Q3N5bnpBcmlIemJjSHgzd0Y3Wk43VUZMdktxSm5saWpZSE9UUjRnTGtVYVNvaUloNjRaQ2x0VmRfRWpOTTZJX1JjM015VlRsQTVMdHk1Yk5lcGRKWnAwYWZvX1oyZXRJNThaNXhEclpjeHZPX2RTY2tMbU11Z01GbTl1ZHVidHBNcC1kSGxqeXgtMlJIeVRTZWFscUl2SFhlUlc5WDRiMTkyWDhYZmctZjFQbnNaVUl0UGxCTlBISFotYkx3VEJlZVlPeTlaa3ltR3RhOEVVNUVfQlN1S0tVTGlYdVJEQTJWeHVFeFJLRUpDQ0NwSkVXajBtR3hPM1NLd9IBugJBVV95cUxQQkNseXBIN2hVYTVTRjluMkNLRlhua0lBRFpaeGpQdFFtNk1xX1hNeXlIakdSbkxTajRtUS1ibWh4SUhzamo5QzdKSWphV3V4b3FvNWN2QVVROE1JbThSVW5ZeTFjcHRvZ3ktMmdzYWhadzg1Q3BfQmQ0ajloZlJTYmFpMjhQYzBiZU5oOEtsS0FqbEVrbjJtSHdhaW9DU0NHNmk5Zk5xTHhLQmxqX3hmUmhJSC1COGZoWEdnZG8tTFFzRkU2WktHRldISEtCTzFvWHVsOThLRl9nTWVhcmdiYWp0Nmh6Vy1mYUxMbHJlWjM2bk43eDZPVnZvcjNPQVczclFPUG5rbG40VERubEdlUUZLcGRMeDczNUN1elpGZFF1SVpXMDQ1VThBMkhLSUpmdGVWWHNmYTFEUQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitAJBVV95cUxNbVFRdnU4OFJuRmxWZ01DQjZtOHFIUHJrZ09VeDRNSFBEUld2djNKeGwzanpjeHJUem81Q3N5bnpBcmlIemJjSHgzd0Y3Wk43VUZMdktxSm5saWpZSE9UUjRnTGtVYVNvaUloNjRaQ2x0VmRfRWpOTTZJX1JjM015VlRsQTVMdHk1Yk5lcGRKWnAwYWZvX1oyZXRJNThaNXhEclpjeHZPX2RTY2tMbU11Z01GbTl1ZHVidHBNcC1kSGxqeXgtMlJIeVRTZWFscUl2SFhlUlc5WDRiMTkyWDhYZmctZjFQbnNaVUl0UGxCTlBISFotYkx3VEJlZVlPeTlaa3ltR3RhOEVVNUVfQlN1S0tVTGlYdVJEQTJWeHVFeFJLRUpDQ0NwSkVXajBtR3hPM1NLd9IBugJBVV95cUxQQkNseXBIN2hVYTVTRjluMkNLRlhua0lBRFpaeGpQdFFtNk1xX1hNeXlIakdSbkxTajRtUS1ibWh4SUhzamo5QzdKSWphV3V4b3FvNWN2QVVROE1JbThSVW5ZeTFjcHRvZ3ktMmdzYWhadzg1Q3BfQmQ0ajloZlJTYmFpMjhQYzBiZU5oOEtsS0FqbEVrbjJtSHdhaW9DU0NHNmk5Zk5xTHhLQmxqX3hmUmhJSC1COGZoWEdnZG8tTFFzRkU2WktHRldISEtCTzFvWHVsOThLRl9nTWVhcmdiYWp0Nmh6Vy1mYUxMbHJlWjM2bk43eDZPVnZvcjNPQVczclFPUG5rbG40VERubEdlUUZLcGRMeDczNUN1elpGZFF1SVpXMDQ1VThBMkhLSUpmdGVWWHNmYTFEUQ?oc=5\" target=\"_blank\">Marc Vidal, sobre el ERE del Banco Santander: \"Lo que escaseará en el mercado laboral no es la capacidad técnica, sino el criterio, saber qué hay que hacer y dar la cara cuando algo sale mal\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">COPE</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-03T05:50:10Z",
+    "fuente": "Alertas de Reestructuración",
+    "categoria": "Reestructuracion",
+    "empresa": "ERE",
+    "ubicacion": "Nacional"
+  },
+  {
+    "titulo": "El Santander plantea un ERE de 2.308 empleados en su filial tecnológica - Vozpopuli",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbkxqdzlNbWhFXzlVc0NTNkVrRnNUXzhEY2tVcE9uSVBJTDlkNTM2OXNFSjZtZ3R5X2pyT3FCTThrVXFTV2FJejQ1MEJqNF83UWNPNV80Q2duRk1CVDhFV3NWV05tM3JhaER6Sk5JU2YwdF9LeTBrZmhzcHVtSzlxNVdhckV3cWpwclZBemhHX0k1d0tzS2pjN1cxLVFrWVNJYnVVMm96Y2NfWTd1OUgxeUpBREk4YjBB0gG-AUFVX3lxTE9KZGlKUXRBMUJDcTlsWThUd3pIN1NKTUkyNThLMVhOTnNsbDVsYkdhUmozWEpmNDN0THY0VGdPRm5rQUdLYmU2X3MwbnVwUzhqN1FFMFA0dFRxcnhFdFczQnh5UnBNdE83QlIwZFBGeWVJLTZlQVZDeUVraUs5eEFWdlBCZ2ktTUtoNjVOdHRpcHVnOU5OQ3ZWcHNqbncwLVJoQ2hIT3B2cUxHZkQ0dXRxWm5tbUVxMlc1SlZZc0E?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbkxqdzlNbWhFXzlVc0NTNkVrRnNUXzhEY2tVcE9uSVBJTDlkNTM2OXNFSjZtZ3R5X2pyT3FCTThrVXFTV2FJejQ1MEJqNF83UWNPNV80Q2duRk1CVDhFV3NWV05tM3JhaER6Sk5JU2YwdF9LeTBrZmhzcHVtSzlxNVdhckV3cWpwclZBemhHX0k1d0tzS2pjN1cxLVFrWVNJYnVVMm96Y2NfWTd1OUgxeUpBREk4YjBB0gG-AUFVX3lxTE9KZGlKUXRBMUJDcTlsWThUd3pIN1NKTUkyNThLMVhOTnNsbDVsYkdhUmozWEpmNDN0THY0VGdPRm5rQUdLYmU2X3MwbnVwUzhqN1FFMFA0dFRxcnhFdFczQnh5UnBNdE83QlIwZFBGeWVJLTZlQVZDeUVraUs5eEFWdlBCZ2ktTUtoNjVOdHRpcHVnOU5OQ3ZWcHNqbncwLVJoQ2hIT3B2cUxHZkQ0dXRxWm5tbUVxMlc1SlZZc0E?oc=5\" target=\"_blank\">El Santander plantea un ERE de 2.308 empleados en su filial tecnológica</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vozpopuli</font>",
+    "impacto": "N/A",
+    "riesgos": "N/A",
+    "fecha": "2026-12-01T13:30:03Z",
+    "fuente": "Alertas de Reestructuración",
+    "categoria": "Reestructuracion",
+    "empresa": "ERE",
+    "ubicacion": "Santander"
   }
 ];
